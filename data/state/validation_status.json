@@ -30,12 +30,6 @@
     "index": 95
   },
   {
-    "country_id": "ky",
-    "checked_at": "2026-08-28T10:20:38Z",
-    "ip_availability_ratio%": 80.00,
-    "index": 37
-  },
-  {
     "country_id": "dj",
     "checked_at": "2026-08-28T19:51:08Z",
     "ip_availability_ratio%": 100.00,
@@ -1318,5 +1312,11 @@
     "checked_at": "2026-11-28T06:57:39Z",
     "ip_availability_ratio%": 0.00,
     "index": 28
+  },
+  {
+    "country_id": "ky",
+    "checked_at": "2026-11-28T16:34:52Z",
+    "ip_availability_ratio%": 80.00,
+    "index": 37
   }
 ]
