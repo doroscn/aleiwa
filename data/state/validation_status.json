@@ -30,12 +30,6 @@
     "index": 95
   },
   {
-    "country_id": "sv",
-    "checked_at": "2026-08-29T00:17:42Z",
-    "ip_availability_ratio%": 64.00,
-    "index": 59
-  },
-  {
     "country_id": "pf",
     "checked_at": "2026-08-29T06:20:15Z",
     "ip_availability_ratio%": 100.00,
@@ -1318,5 +1312,11 @@
     "checked_at": "2026-11-28T22:18:38Z",
     "ip_availability_ratio%": 100.00,
     "index": 53
+  },
+  {
+    "country_id": "sv",
+    "checked_at": "2026-11-29T06:24:44Z",
+    "ip_availability_ratio%": 52.00,
+    "index": 59
   }
 ]
