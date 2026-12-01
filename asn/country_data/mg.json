@@ -1,16 +1,17 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/10/2026",
+  "Date": "29/11/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":37054,"Description":"Telecom Malagasy - Telecom Malagasy","CC":"MG","Users":2911843,"Percent of CC Pop":64.21,"Percent of Internet":0.0698,"Samples":390941},
-{"rank":2,"AS":37037,"Description":"Orange Madagascar - Orange Madagascar","CC":"MG","Users":1421122,"Percent of CC Pop":31.34,"Percent of Internet":0.0341,"Samples":193636},
-{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"MG","Users":843251,"Percent of CC Pop":18.59,"Percent of Internet":0.0202,"Samples":115362},
-{"rank":4,"AS":37303,"Description":"Airtel Madagascar - Airtel Madagascar","CC":"MG","Users":410128,"Percent of CC Pop":9.04,"Percent of Internet":0.0098,"Samples":54908},
-{"rank":5,"AS":328411,"Description":"Gulfsat Madagascar - Gulfsat Madagascar","CC":"MG","Users":119270,"Percent of CC Pop":2.63,"Percent of Internet":0.0029,"Samples":16398},
-{"rank":6,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"MG","Users":3309,"Percent of CC Pop":0.07,"Percent of Internet":0.0001,"Samples":195},
-{"rank":7,"AS":37608,"Description":"iRENALA - iRENALA","CC":"MG","Users":2905,"Percent of CC Pop":0.06,"Percent of Internet":0.0001,"Samples":156},
-{"rank":8,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"MG","Users":2690,"Percent of CC Pop":0.06,"Percent of Internet":0.0001,"Samples":87}
+{"rank":1,"AS":37054,"Description":"","CC":"MG","Users":2961435,"Percent of CC Pop":65.30,"Percent of Internet":0.0710,"Samples":417974},
+{"rank":2,"AS":37037,"Description":"","CC":"MG","Users":1469622,"Percent of CC Pop":32.40,"Percent of Internet":0.0352,"Samples":210868},
+{"rank":3,"AS":14593,"Description":"","CC":"MG","Users":832094,"Percent of CC Pop":18.35,"Percent of Internet":0.0199,"Samples":119501},
+{"rank":4,"AS":37303,"Description":"","CC":"MG","Users":426758,"Percent of CC Pop":9.41,"Percent of Internet":0.0102,"Samples":60025},
+{"rank":5,"AS":328411,"Description":"","CC":"MG","Users":123156,"Percent of CC Pop":2.72,"Percent of Internet":0.0030,"Samples":17798},
+{"rank":6,"AS":13335,"Description":"","CC":"MG","Users":3242,"Percent of CC Pop":0.07,"Percent of Internet":0.0001,"Samples":278},
+{"rank":7,"AS":37608,"Description":"","CC":"MG","Users":2991,"Percent of CC Pop":0.07,"Percent of Internet":0.0001,"Samples":104},
+{"rank":8,"AS":212238,"Description":"","CC":"MG","Users":2539,"Percent of CC Pop":0.06,"Percent of Internet":0.0001,"Samples":86},
+{"rank":9,"AS":36183,"Description":"","CC":"MG","Users":1028,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":12}
   ]
 }

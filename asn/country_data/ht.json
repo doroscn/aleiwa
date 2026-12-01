@@ -1,15 +1,17 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/10/2026",
+  "Date": "29/11/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":52260,"Description":"AS52260 - Telecommunications de Haiti (Teleco)","CC":"HT","Users":836300,"Percent of CC Pop":59.04,"Percent of Internet":0.0200,"Samples":1423855},
-{"rank":2,"AS":27653,"Description":"AS27653 - Alpha Communications Network","CC":"HT","Users":461334,"Percent of CC Pop":32.57,"Percent of Internet":0.0111,"Samples":788285},
-{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"HT","Users":186891,"Percent of CC Pop":13.19,"Percent of Internet":0.0045,"Samples":319791},
-{"rank":4,"AS":27759,"Description":"AS27759 - ACCESS HAITI S.A.","CC":"HT","Users":38975,"Percent of CC Pop":2.75,"Percent of Internet":0.0009,"Samples":66033},
-{"rank":5,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"HT","Users":391,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":451},
-{"rank":6,"AS":263685,"Description":"AS263685 - SOGEBANK","CC":"HT","Users":120,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":29},
-{"rank":7,"AS":271897,"Description":"AS271897 - UNIBANK S.A.","CC":"HT","Users":108,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":28}
+{"rank":1,"AS":52260,"Description":"AS52260 - Telecommunications de Haiti (Teleco)","CC":"HT","Users":827302,"Percent of CC Pop":58.40,"Percent of Internet":0.0198,"Samples":1551950},
+{"rank":2,"AS":27653,"Description":"AS27653 - Alpha Communications Network","CC":"HT","Users":473713,"Percent of CC Pop":33.44,"Percent of Internet":0.0114,"Samples":885313},
+{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"HT","Users":191358,"Percent of CC Pop":13.51,"Percent of Internet":0.0046,"Samples":358758},
+{"rank":4,"AS":27759,"Description":"AS27759 - ACCESS HAITI S.A.","CC":"HT","Users":37804,"Percent of CC Pop":2.67,"Percent of Internet":0.0009,"Samples":69519},
+{"rank":5,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"HT","Users":407,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":665},
+{"rank":6,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"HT","Users":102,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":21},
+{"rank":7,"AS":263685,"Description":"AS263685 - SOGEBANK","CC":"HT","Users":100,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":29},
+{"rank":8,"AS":62651,"Description":"NETPROTECT-DP - Strong Technology, LLC.","CC":"HT","Users":96,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":10},
+{"rank":9,"AS":271897,"Description":"AS271897 - UNIBANK S.A.","CC":"HT","Users":87,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":33}
   ]
 }

@@ -1,22 +1,21 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/10/2026",
+  "Date": "29/11/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":14813,"Description":"BB-COLUMBUS - Columbus Telecommunications (Barbados) Limited","CC":"BB","Users":168783,"Percent of CC Pop":67.73,"Percent of Internet":0.0040,"Samples":551727},
-{"rank":2,"AS":35900,"Description":"DIGI-BDS-ASN - Digicel Barbados Ltd","CC":"BB","Users":75825,"Percent of CC Pop":30.43,"Percent of Internet":0.0018,"Samples":249647},
-{"rank":3,"AS":46408,"Description":"COLUMBUS-COMMUNICATION-SVG - Columbus Communication St. Vincent and the Grenadines Ltd.","CC":"BB","Users":2650,"Percent of CC Pop":1.06,"Percent of Internet":0.0001,"Samples":199},
-{"rank":4,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"BB","Users":1350,"Percent of CC Pop":0.54,"Percent of Internet":0.0000,"Samples":4347},
-{"rank":5,"AS":11139,"Description":"CWC-ROC-11139 - Cable & Wireless Dominica","CC":"BB","Users":795,"Percent of CC Pop":0.32,"Percent of Internet":0.0000,"Samples":2560},
-{"rank":6,"AS":31794,"Description":"CARIBANK - Caribbean Development Bank","CC":"BB","Users":555,"Percent of CC Pop":0.22,"Percent of Internet":0.0000,"Samples":100},
-{"rank":7,"AS":33582,"Description":"DIGICEL-OECS - Digicel St.Lucia Ltd","CC":"BB","Users":526,"Percent of CC Pop":0.21,"Percent of Internet":0.0000,"Samples":1601},
-{"rank":8,"AS":55033,"Description":"UWI-CH-ASN1 - University of the West Indies","CC":"BB","Users":253,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":474},
-{"rank":9,"AS":396304,"Description":"ANU-DIGI - Antigua Wireless ventures Ltd","CC":"BB","Users":210,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":101},
-{"rank":10,"AS":13150,"Description":"CATON - CATO NETWORKS LTD","CC":"BB","Users":126,"Percent of CC Pop":0.05,"Percent of Internet":0.0000,"Samples":145},
-{"rank":11,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"BB","Users":91,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":187},
-{"rank":12,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"BB","Users":69,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":38},
-{"rank":13,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"BB","Users":55,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":72},
-{"rank":14,"AS":55256,"Description":"NETSKOPE - Netskope Inc","CC":"BB","Users":54,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":18}
+{"rank":1,"AS":14813,"Description":"BB-COLUMBUS - Columbus Telecommunications (Barbados) Limited","CC":"BB","Users":170341,"Percent of CC Pop":68.35,"Percent of Internet":0.0041,"Samples":567496},
+{"rank":2,"AS":35900,"Description":"DIGI-BDS-ASN - Digicel Barbados Ltd","CC":"BB","Users":74426,"Percent of CC Pop":29.87,"Percent of Internet":0.0018,"Samples":248429},
+{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"BB","Users":1895,"Percent of CC Pop":0.76,"Percent of Internet":0.0000,"Samples":6606},
+{"rank":4,"AS":11139,"Description":"CWC-ROC-11139 - Cable & Wireless Dominica","CC":"BB","Users":692,"Percent of CC Pop":0.28,"Percent of Internet":0.0000,"Samples":2201},
+{"rank":5,"AS":33582,"Description":"DIGICEL-OECS - Digicel St.Lucia Ltd","CC":"BB","Users":505,"Percent of CC Pop":0.20,"Percent of Internet":0.0000,"Samples":1562},
+{"rank":6,"AS":55033,"Description":"UWI-CH-ASN1 - University of the West Indies","CC":"BB","Users":348,"Percent of CC Pop":0.14,"Percent of Internet":0.0000,"Samples":779},
+{"rank":7,"AS":31794,"Description":"CARIBANK - Caribbean Development Bank","CC":"BB","Users":344,"Percent of CC Pop":0.14,"Percent of Internet":0.0000,"Samples":109},
+{"rank":8,"AS":396304,"Description":"ANU-DIGI - Antigua Wireless ventures Ltd","CC":"BB","Users":212,"Percent of CC Pop":0.09,"Percent of Internet":0.0000,"Samples":103},
+{"rank":9,"AS":13150,"Description":"CATON - CATO NETWORKS LTD","CC":"BB","Users":121,"Percent of CC Pop":0.05,"Percent of Internet":0.0000,"Samples":204},
+{"rank":10,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"BB","Users":97,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":223},
+{"rank":11,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"BB","Users":71,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":38},
+{"rank":12,"AS":55256,"Description":"NETSKOPE - Netskope Inc","CC":"BB","Users":65,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":21},
+{"rank":13,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"BB","Users":60,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":89}
   ]
 }

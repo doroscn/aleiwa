@@ -1,13 +1,14 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/10/2026",
+  "Date": "29/11/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":15433,"Description":"Tism - Telecom Italia San Marino S.p.A","CC":"SM","Users":16716,"Percent of CC Pop":89.57,"Percent of Internet":0.0004,"Samples":54907},
-{"rank":2,"AS":196874,"Description":"TELENET-RSM - Telenet S.r.l.","CC":"SM","Users":1681,"Percent of CC Pop":9.01,"Percent of Internet":0.0000,"Samples":5360},
-{"rank":3,"AS":213557,"Description":"Underscore - Underscore S.r.l.","CC":"SM","Users":245,"Percent of CC Pop":1.31,"Percent of Internet":0.0000,"Samples":62},
-{"rank":4,"AS":212841,"Description":"SM-AASS - A.A.S.S. Azienda Autonoma di Stato per i Servizi Pubblici","CC":"SM","Users":103,"Percent of CC Pop":0.55,"Percent of Internet":0.0000,"Samples":83},
-{"rank":5,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"SM","Users":45,"Percent of CC Pop":0.24,"Percent of Internet":0.0000,"Samples":21}
+{"rank":1,"AS":15433,"Description":"","CC":"SM","Users":16803,"Percent of CC Pop":90.04,"Percent of Internet":0.0004,"Samples":52273},
+{"rank":2,"AS":196874,"Description":"","CC":"SM","Users":1590,"Percent of CC Pop":8.52,"Percent of Internet":0.0000,"Samples":4864},
+{"rank":3,"AS":213557,"Description":"","CC":"SM","Users":307,"Percent of CC Pop":1.65,"Percent of Internet":0.0000,"Samples":59},
+{"rank":4,"AS":212841,"Description":"","CC":"SM","Users":104,"Percent of CC Pop":0.56,"Percent of Internet":0.0000,"Samples":77},
+{"rank":5,"AS":39759,"Description":"","CC":"SM","Users":77,"Percent of CC Pop":0.41,"Percent of Internet":0.0000,"Samples":12},
+{"rank":6,"AS":13335,"Description":"","CC":"SM","Users":42,"Percent of CC Pop":0.23,"Percent of Internet":0.0000,"Samples":20}
   ]
 }

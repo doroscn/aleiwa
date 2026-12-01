@@ -1,14 +1,14 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/10/2026",
+  "Date": "29/11/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":38800,"Description":"DIGICELSAMOA-WS-AS-AP - Digicel Samoa Ltd","CC":"WS","Users":55559,"Percent of CC Pop":67.93,"Percent of Internet":0.0013,"Samples":71476},
-{"rank":2,"AS":17993,"Description":"VODAFONESAMOA-AS-AP - Vodafone Samoa Limited","CC":"WS","Users":33310,"Percent of CC Pop":40.73,"Percent of Internet":0.0008,"Samples":43502},
-{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"WS","Users":11117,"Percent of CC Pop":13.59,"Percent of Internet":0.0003,"Samples":14478},
-{"rank":4,"AS":139679,"Description":"OEC-AS-AP - Office of the Electoral Commission","CC":"WS","Users":426,"Percent of CC Pop":0.52,"Percent of Internet":0.0000,"Samples":69},
-{"rank":5,"AS":38227,"Description":"CSLSAMOA-WS-AS-AP - Computer Services Limited (CSL)","CC":"WS","Users":250,"Percent of CC Pop":0.31,"Percent of Internet":0.0000,"Samples":121},
-{"rank":6,"AS":153053,"Description":"LTSCL-AS-AP - Lesamoa.net","CC":"WS","Users":131,"Percent of CC Pop":0.16,"Percent of Internet":0.0000,"Samples":37}
+{"rank":1,"AS":38800,"Description":"","CC":"WS","Users":56800,"Percent of CC Pop":69.44,"Percent of Internet":0.0014,"Samples":71860},
+{"rank":2,"AS":17993,"Description":"","CC":"WS","Users":32467,"Percent of CC Pop":39.69,"Percent of Internet":0.0008,"Samples":41087},
+{"rank":3,"AS":14593,"Description":"","CC":"WS","Users":11654,"Percent of CC Pop":14.25,"Percent of Internet":0.0003,"Samples":14980},
+{"rank":4,"AS":38227,"Description":"","CC":"WS","Users":284,"Percent of CC Pop":0.35,"Percent of Internet":0.0000,"Samples":129},
+{"rank":5,"AS":153053,"Description":"","CC":"WS","Users":245,"Percent of CC Pop":0.30,"Percent of Internet":0.0000,"Samples":59},
+{"rank":6,"AS":139679,"Description":"","CC":"WS","Users":111,"Percent of CC Pop":0.14,"Percent of Internet":0.0000,"Samples":11}
   ]
 }

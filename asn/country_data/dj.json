@@ -1,13 +1,13 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/10/2026",
+  "Date": "29/11/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":30990,"Description":"DJIBOUTI TELECOM S.A. - DJIBOUTI TELECOM S.A.","CC":"DJ","Users":1374982,"Percent of CC Pop":127.89,"Percent of Internet":0.0329,"Samples":255122},
-{"rank":2,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"DJ","Users":7871,"Percent of CC Pop":0.73,"Percent of Internet":0.0002,"Samples":1471},
-{"rank":3,"AS":329140,"Description":"Afrifiber SAS - Afrifiber SAS","CC":"DJ","Users":6224,"Percent of CC Pop":0.58,"Percent of Internet":0.0001,"Samples":1173},
-{"rank":4,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"DJ","Users":1429,"Percent of CC Pop":0.13,"Percent of Internet":0.0000,"Samples":78},
-{"rank":5,"AS":327831,"Description":"Djibouti Data Center SARL - Djibouti Data Center SARL","CC":"DJ","Users":1312,"Percent of CC Pop":0.12,"Percent of Internet":0.0000,"Samples":26}
+{"rank":1,"AS":30990,"Description":"DJIBOUTI TELECOM S.A. - DJIBOUTI TELECOM S.A.","CC":"DJ","Users":1407891,"Percent of CC Pop":130.96,"Percent of Internet":0.0337,"Samples":259134},
+{"rank":2,"AS":329140,"Description":"Afrifiber SAS - Afrifiber SAS","CC":"DJ","Users":6231,"Percent of CC Pop":0.58,"Percent of Internet":0.0001,"Samples":1170},
+{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"DJ","Users":4744,"Percent of CC Pop":0.44,"Percent of Internet":0.0001,"Samples":791},
+{"rank":4,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"DJ","Users":1308,"Percent of CC Pop":0.12,"Percent of Internet":0.0000,"Samples":99},
+{"rank":5,"AS":327831,"Description":"Djibouti Data Center SARL - Djibouti Data Center SARL","CC":"DJ","Users":866,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":17}
   ]
 }

@@ -1,15 +1,15 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/10/2026",
+  "Date": "29/11/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":8818,"Description":"UNSPECIFIED - Tusass A/S","CC":"GL","Users":40427,"Percent of CC Pop":99.90,"Percent of Internet":0.0010,"Samples":163526},
-{"rank":2,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"GL","Users":431,"Percent of CC Pop":1.07,"Percent of Internet":0.0000,"Samples":775},
-{"rank":3,"AS":209854,"Description":"Cyberzonehub - Cyberzone S.A.","CC":"GL","Users":136,"Percent of CC Pop":0.34,"Percent of Internet":0.0000,"Samples":218},
-{"rank":4,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"GL","Users":112,"Percent of CC Pop":0.28,"Percent of Internet":0.0000,"Samples":193},
-{"rank":5,"AS":9009,"Description":"M247 - M247 Europe SRL","CC":"GL","Users":102,"Percent of CC Pop":0.25,"Percent of Internet":0.0000,"Samples":356},
-{"rank":6,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"GL","Users":44,"Percent of CC Pop":0.11,"Percent of Internet":0.0000,"Samples":29},
-{"rank":7,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"GL","Users":39,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":10}
+{"rank":1,"AS":8818,"Description":"UNSPECIFIED - Tusass A/S","CC":"GL","Users":40485,"Percent of CC Pop":100.04,"Percent of Internet":0.0010,"Samples":174389},
+{"rank":2,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"GL","Users":350,"Percent of CC Pop":0.86,"Percent of Internet":0.0000,"Samples":860},
+{"rank":3,"AS":209854,"Description":"Cyberzonehub - Cyberzone S.A.","CC":"GL","Users":100,"Percent of CC Pop":0.25,"Percent of Internet":0.0000,"Samples":226},
+{"rank":4,"AS":9009,"Description":"M247 - M247 Europe SRL","CC":"GL","Users":93,"Percent of CC Pop":0.23,"Percent of Internet":0.0000,"Samples":371},
+{"rank":5,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"GL","Users":76,"Percent of CC Pop":0.19,"Percent of Internet":0.0000,"Samples":132},
+{"rank":6,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"GL","Users":45,"Percent of CC Pop":0.11,"Percent of Internet":0.0000,"Samples":10},
+{"rank":7,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"GL","Users":39,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":22}
   ]
 }

@@ -1,21 +1,23 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/10/2026",
+  "Date": "29/11/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":6758,"Description":"AS6758 - Monaco Telecom S.A.","CC":"MC","Users":34137,"Percent of CC Pop":86.52,"Percent of Internet":0.0008,"Samples":52062},
-{"rank":2,"AS":215730,"Description":"H2NEXUS-AS - H2NEXUS CLOUD SERVICES - FZCO","CC":"MC","Users":936,"Percent of CC Pop":2.37,"Percent of Internet":0.0000,"Samples":833},
-{"rank":3,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"MC","Users":697,"Percent of CC Pop":1.77,"Percent of Internet":0.0000,"Samples":967},
-{"rank":4,"AS":62651,"Description":"NETPROTECT-DP - Strong Technology, LLC.","CC":"MC","Users":658,"Percent of CC Pop":1.67,"Percent of Internet":0.0000,"Samples":258},
-{"rank":5,"AS":62240,"Description":"Clouvider - Clouvider Limited","CC":"MC","Users":369,"Percent of CC Pop":0.94,"Percent of Internet":0.0000,"Samples":408},
-{"rank":6,"AS":137409,"Description":"GSLNETWORKS-AS-AP - GSL Networks Pty LTD","CC":"MC","Users":290,"Percent of CC Pop":0.74,"Percent of Internet":0.0000,"Samples":95},
-{"rank":7,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"MC","Users":276,"Percent of CC Pop":0.70,"Percent of Internet":0.0000,"Samples":247},
-{"rank":8,"AS":12463,"Description":"ASN-SBM - S.A. des Bains de Mer et du Cercle des Etrangers a Monaco","CC":"MC","Users":155,"Percent of CC Pop":0.39,"Percent of Internet":0.0000,"Samples":24},
-{"rank":9,"AS":9009,"Description":"M247 - M247 Europe SRL","CC":"MC","Users":147,"Percent of CC Pop":0.37,"Percent of Internet":0.0000,"Samples":147},
-{"rank":10,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"MC","Users":146,"Percent of CC Pop":0.37,"Percent of Internet":0.0000,"Samples":77},
-{"rank":11,"AS":215994,"Description":"cmb-monaco - CMB Monaco SAM","CC":"MC","Users":119,"Percent of CC Pop":0.30,"Percent of Internet":0.0000,"Samples":11},
-{"rank":12,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"MC","Users":107,"Percent of CC Pop":0.27,"Percent of Internet":0.0000,"Samples":31},
-{"rank":13,"AS":203061,"Description":"itproximus - UAB code200","CC":"MC","Users":98,"Percent of CC Pop":0.25,"Percent of Internet":0.0000,"Samples":18}
+{"rank":1,"AS":6758,"Description":"","CC":"MC","Users":34165,"Percent of CC Pop":86.59,"Percent of Internet":0.0008,"Samples":52260},
+{"rank":2,"AS":15169,"Description":"","CC":"MC","Users":1525,"Percent of CC Pop":3.87,"Percent of Internet":0.0000,"Samples":45},
+{"rank":3,"AS":62651,"Description":"","CC":"MC","Users":867,"Percent of CC Pop":2.20,"Percent of Internet":0.0000,"Samples":452},
+{"rank":4,"AS":212238,"Description":"","CC":"MC","Users":857,"Percent of CC Pop":2.17,"Percent of Internet":0.0000,"Samples":1226},
+{"rank":5,"AS":3215,"Description":"","CC":"MC","Users":390,"Percent of CC Pop":0.99,"Percent of Internet":0.0000,"Samples":15},
+{"rank":6,"AS":62240,"Description":"","CC":"MC","Users":382,"Percent of CC Pop":0.97,"Percent of Internet":0.0000,"Samples":429},
+{"rank":7,"AS":215730,"Description":"","CC":"MC","Users":382,"Percent of CC Pop":0.97,"Percent of Internet":0.0000,"Samples":282},
+{"rank":8,"AS":13335,"Description":"","CC":"MC","Users":370,"Percent of CC Pop":0.94,"Percent of Internet":0.0000,"Samples":166},
+{"rank":9,"AS":137409,"Description":"","CC":"MC","Users":278,"Percent of CC Pop":0.70,"Percent of Internet":0.0000,"Samples":124},
+{"rank":10,"AS":14593,"Description":"","CC":"MC","Users":267,"Percent of CC Pop":0.68,"Percent of Internet":0.0000,"Samples":240},
+{"rank":11,"AS":36183,"Description":"","CC":"MC","Users":150,"Percent of CC Pop":0.38,"Percent of Internet":0.0000,"Samples":35},
+{"rank":12,"AS":12463,"Description":"","CC":"MC","Users":144,"Percent of CC Pop":0.36,"Percent of Internet":0.0000,"Samples":16},
+{"rank":13,"AS":9009,"Description":"","CC":"MC","Users":137,"Percent of CC Pop":0.35,"Percent of Internet":0.0000,"Samples":139},
+{"rank":14,"AS":203061,"Description":"","CC":"MC","Users":130,"Percent of CC Pop":0.33,"Percent of Internet":0.0000,"Samples":35},
+{"rank":15,"AS":215994,"Description":"","CC":"MC","Users":121,"Percent of CC Pop":0.31,"Percent of Internet":0.0000,"Samples":11}
   ]
 }

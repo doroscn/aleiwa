@@ -1,15 +1,15 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/10/2026",
+  "Date": "29/11/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":202087,"Description":"AJSEGIB-AS - GIBFIBRE LTD","CC":"GI","Users":13580,"Percent of CC Pop":35.84,"Percent of Internet":0.0003,"Samples":32135},
-{"rank":2,"AS":8301,"Description":"GIBTELECOMNET - Gibtelecom Ltd.","CC":"GI","Users":12856,"Percent of CC Pop":33.93,"Percent of Internet":0.0003,"Samples":30172},
-{"rank":3,"AS":34803,"Description":"BGL - Broadband Gibraltar Limited","CC":"GI","Users":10828,"Percent of CC Pop":28.58,"Percent of Internet":0.0003,"Samples":26026},
-{"rank":4,"AS":205248,"Description":"TRIAR - Netassist International EOOD","CC":"GI","Users":595,"Percent of CC Pop":1.57,"Percent of Internet":0.0000,"Samples":722},
-{"rank":5,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"GI","Users":153,"Percent of CC Pop":0.40,"Percent of Internet":0.0000,"Samples":159},
-{"rank":6,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"GI","Users":115,"Percent of CC Pop":0.30,"Percent of Internet":0.0000,"Samples":58},
-{"rank":7,"AS":196775,"Description":"BAY-MANAGEMENT - Entain Corporate Services Limited","CC":"GI","Users":69,"Percent of CC Pop":0.18,"Percent of Internet":0.0000,"Samples":29}
+{"rank":1,"AS":202087,"Description":"AJSEGIB-AS - GIBFIBRE LTD","CC":"GI","Users":14245,"Percent of CC Pop":37.59,"Percent of Internet":0.0003,"Samples":32450},
+{"rank":2,"AS":8301,"Description":"GIBTELECOMNET - Gibtelecom Ltd.","CC":"GI","Users":13067,"Percent of CC Pop":34.48,"Percent of Internet":0.0003,"Samples":29422},
+{"rank":3,"AS":34803,"Description":"BGL - Broadband Gibraltar Limited","CC":"GI","Users":10292,"Percent of CC Pop":27.16,"Percent of Internet":0.0002,"Samples":23979},
+{"rank":4,"AS":205248,"Description":"TRIAR - Netassist International EOOD","CC":"GI","Users":741,"Percent of CC Pop":1.96,"Percent of Internet":0.0000,"Samples":496},
+{"rank":5,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"GI","Users":135,"Percent of CC Pop":0.36,"Percent of Internet":0.0000,"Samples":93},
+{"rank":6,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"GI","Users":130,"Percent of CC Pop":0.34,"Percent of Internet":0.0000,"Samples":136},
+{"rank":7,"AS":196775,"Description":"BAY-MANAGEMENT - Entain Corporate Services Limited","CC":"GI","Users":68,"Percent of CC Pop":0.18,"Percent of Internet":0.0000,"Samples":30}
   ]
 }

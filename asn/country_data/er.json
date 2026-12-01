@@ -1,10 +1,11 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/10/2026",
+  "Date": "29/11/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"ER","Users":49245,"Percent of CC Pop":93.54,"Percent of Internet":0.0012,"Samples":2211},
-{"rank":2,"AS":30987,"Description":"Eritrea Telecommunication Service corporation (EriTel) - Eritrea Telecommunication Service corporation (EriTel)","CC":"ER","Users":19192,"Percent of CC Pop":36.46,"Percent of Internet":0.0005,"Samples":206}
+{"rank":1,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"ER","Users":51118,"Percent of CC Pop":97.10,"Percent of Internet":0.0012,"Samples":1769},
+{"rank":2,"AS":30987,"Description":"Eritrea Telecommunication Service corporation (EriTel) - Eritrea Telecommunication Service corporation (EriTel)","CC":"ER","Users":17748,"Percent of CC Pop":33.71,"Percent of Internet":0.0004,"Samples":156},
+{"rank":3,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"ER","Users":17516,"Percent of CC Pop":33.27,"Percent of Internet":0.0004,"Samples":10}
   ]
 }

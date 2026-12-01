@@ -1,20 +1,21 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/10/2026",
+  "Date": "29/11/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":8681,"Description":"JT - JT (Jersey) Limited","CC":"JE","Users":33893,"Percent of CC Pop":35.44,"Percent of Internet":0.0008,"Samples":125893},
-{"rank":2,"AS":8680,"Description":"SURE-International-Limited - Sure (Guernsey) Limited","CC":"JE","Users":19524,"Percent of CC Pop":20.42,"Percent of Internet":0.0005,"Samples":72164},
-{"rank":3,"AS":13208,"Description":"NEWTELSOLUTIONS-AS - Newtel Limited","CC":"JE","Users":9119,"Percent of CC Pop":9.54,"Percent of Internet":0.0002,"Samples":33908},
-{"rank":4,"AS":61143,"Description":"JERSEY-AIRTEL - Jersey Airtel Limited","CC":"JE","Users":1398,"Percent of CC Pop":1.46,"Percent of Internet":0.0000,"Samples":1456},
-{"rank":5,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"JE","Users":600,"Percent of CC Pop":0.63,"Percent of Internet":0.0000,"Samples":1231},
-{"rank":6,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"JE","Users":79,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":26},
-{"rank":7,"AS":211875,"Description":"GOJ - Government of Jersey","CC":"JE","Users":75,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":47},
-{"rank":8,"AS":137409,"Description":"GSLNETWORKS-AS-AP - GSL Networks Pty LTD","CC":"JE","Users":74,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":83},
-{"rank":9,"AS":62240,"Description":"Clouvider - Clouvider Limited","CC":"JE","Users":72,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":77},
-{"rank":10,"AS":62651,"Description":"NETPROTECT-DP - Strong Technology, LLC.","CC":"JE","Users":64,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":19},
-{"rank":11,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"JE","Users":54,"Percent of CC Pop":0.06,"Percent of Internet":0.0000,"Samples":111},
-{"rank":12,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"JE","Users":48,"Percent of CC Pop":0.05,"Percent of Internet":0.0000,"Samples":50}
+{"rank":1,"AS":8681,"Description":"","CC":"JE","Users":34482,"Percent of CC Pop":36.06,"Percent of Internet":0.0008,"Samples":119492},
+{"rank":2,"AS":8680,"Description":"","CC":"JE","Users":20491,"Percent of CC Pop":21.43,"Percent of Internet":0.0005,"Samples":70704},
+{"rank":3,"AS":13208,"Description":"","CC":"JE","Users":7967,"Percent of CC Pop":8.33,"Percent of Internet":0.0002,"Samples":28228},
+{"rank":4,"AS":212238,"Description":"","CC":"JE","Users":679,"Percent of CC Pop":0.71,"Percent of Internet":0.0000,"Samples":1174},
+{"rank":5,"AS":61143,"Description":"","CC":"JE","Users":184,"Percent of CC Pop":0.19,"Percent of Internet":0.0000,"Samples":76},
+{"rank":6,"AS":62240,"Description":"","CC":"JE","Users":145,"Percent of CC Pop":0.15,"Percent of Internet":0.0000,"Samples":137},
+{"rank":7,"AS":211875,"Description":"","CC":"JE","Users":101,"Percent of CC Pop":0.11,"Percent of Internet":0.0000,"Samples":89},
+{"rank":8,"AS":54113,"Description":"","CC":"JE","Users":77,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":16},
+{"rank":9,"AS":14593,"Description":"","CC":"JE","Users":74,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":27},
+{"rank":10,"AS":13335,"Description":"","CC":"JE","Users":74,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":148},
+{"rank":11,"AS":137409,"Description":"","CC":"JE","Users":68,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":69},
+{"rank":12,"AS":62651,"Description":"","CC":"JE","Users":65,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":19},
+{"rank":13,"AS":36183,"Description":"","CC":"JE","Users":63,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":84}
   ]
 }

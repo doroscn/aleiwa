@@ -1,16 +1,16 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/10/2026",
+  "Date": "29/11/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":45891,"Description":"SBT-AS-AP - Solomon Telekom Co Ltd","CC":"SB","Users":84848,"Percent of CC Pop":90.69,"Percent of Internet":0.0020,"Samples":82592},
-{"rank":2,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"SB","Users":21483,"Percent of CC Pop":22.96,"Percent of Internet":0.0005,"Samples":20856},
-{"rank":3,"AS":132468,"Description":"SATSOL-NET-SB - SATSOL LIMITED","CC":"SB","Users":2731,"Percent of CC Pop":2.92,"Percent of Internet":0.0001,"Samples":2721},
-{"rank":4,"AS":134525,"Description":"SBT-AS-AP - Solomon Telekom Co Ltd","CC":"SB","Users":920,"Percent of CC Pop":0.98,"Percent of Internet":0.0000,"Samples":534},
-{"rank":5,"AS":139609,"Description":"SISCC-AS-AP - Solomon Islands Submarine Cable Company","CC":"SB","Users":676,"Percent of CC Pop":0.72,"Percent of Internet":0.0000,"Samples":408},
-{"rank":6,"AS":135409,"Description":"KBSPL-AS-AP - Kacific Broadband Satellites Pte Ltd","CC":"SB","Users":417,"Percent of CC Pop":0.45,"Percent of Internet":0.0000,"Samples":35},
-{"rank":7,"AS":132462,"Description":"BEMOBILESI-AS-AP - Bemobile Solomon Islands Ltd","CC":"SB","Users":282,"Percent of CC Pop":0.30,"Percent of Internet":0.0000,"Samples":56},
-{"rank":8,"AS":150349,"Description":"PVEL-AS-AP - Pacific Vaizeds Enterprise Ltd","CC":"SB","Users":121,"Percent of CC Pop":0.13,"Percent of Internet":0.0000,"Samples":10}
+{"rank":1,"AS":45891,"Description":"","CC":"SB","Users":85748,"Percent of CC Pop":91.65,"Percent of Internet":0.0021,"Samples":80537},
+{"rank":2,"AS":14593,"Description":"","CC":"SB","Users":21584,"Percent of CC Pop":23.07,"Percent of Internet":0.0005,"Samples":20301},
+{"rank":3,"AS":132468,"Description":"","CC":"SB","Users":2362,"Percent of CC Pop":2.52,"Percent of Internet":0.0001,"Samples":2261},
+{"rank":4,"AS":134525,"Description":"","CC":"SB","Users":1631,"Percent of CC Pop":1.74,"Percent of Internet":0.0000,"Samples":887},
+{"rank":5,"AS":139609,"Description":"","CC":"SB","Users":521,"Percent of CC Pop":0.56,"Percent of Internet":0.0000,"Samples":318},
+{"rank":6,"AS":135409,"Description":"","CC":"SB","Users":341,"Percent of CC Pop":0.36,"Percent of Internet":0.0000,"Samples":13},
+{"rank":7,"AS":139277,"Description":"","CC":"SB","Users":245,"Percent of CC Pop":0.26,"Percent of Internet":0.0000,"Samples":13},
+{"rank":8,"AS":150349,"Description":"","CC":"SB","Users":222,"Percent of CC Pop":0.24,"Percent of Internet":0.0000,"Samples":14}
   ]
 }

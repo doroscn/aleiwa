@@ -1,19 +1,20 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/10/2026",
+  "Date": "29/11/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":29256,"Description":"INT-PDN-STE-AS - Syrian Telecommunication Private Closed Joint Stock Company","CC":"SY","Users":4926827,"Percent of CC Pop":73.28,"Percent of Internet":0.1181,"Samples":3866707},
-{"rank":2,"AS":48065,"Description":"Syriatel-AS - Syriatel Mobile Telecom","CC":"SY","Users":1411974,"Percent of CC Pop":21.00,"Percent of Internet":0.0338,"Samples":1096830},
-{"rank":3,"AS":216472,"Description":"HS-SYR - High Speed For Internet Services L.L.C","CC":"SY","Users":1239572,"Percent of CC Pop":18.44,"Percent of Internet":0.0297,"Samples":1005286},
-{"rank":4,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"SY","Users":1120613,"Percent of CC Pop":16.67,"Percent of Internet":0.0269,"Samples":886908},
-{"rank":5,"AS":201550,"Description":"EXT-PDN-STE-AS - Syrian Telecommunication Private Closed Joint Stock Company","CC":"SY","Users":923866,"Percent of CC Pop":13.74,"Percent of Internet":0.0221,"Samples":712049},
-{"rank":6,"AS":214707,"Description":"Rcell - RCell LLC","CC":"SY","Users":703764,"Percent of CC Pop":10.47,"Percent of Internet":0.0169,"Samples":554315},
-{"rank":7,"AS":29386,"Description":"EXT-PDN-STE-AS - Syrian Telecommunication Private Closed Joint Stock Company","CC":"SY","Users":64446,"Percent of CC Pop":0.96,"Percent of Internet":0.0015,"Samples":22962},
-{"rank":8,"AS":203862,"Description":"FiberSpeed - Fiberspeed Ltd","CC":"SY","Users":63015,"Percent of CC Pop":0.94,"Percent of Internet":0.0015,"Samples":8717},
-{"rank":9,"AS":34984,"Description":"TELLCOM-AS - Superonline Iletisim Hizmetleri A.S.","CC":"SY","Users":13039,"Percent of CC Pop":0.19,"Percent of Internet":0.0003,"Samples":10257},
-{"rank":10,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"SY","Users":5800,"Percent of CC Pop":0.09,"Percent of Internet":0.0001,"Samples":4311},
-{"rank":11,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"SY","Users":747,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":117}
+{"rank":1,"AS":29256,"Description":"","CC":"SY","Users":4822426,"Percent of CC Pop":71.72,"Percent of Internet":0.1156,"Samples":3567969},
+{"rank":2,"AS":48065,"Description":"","CC":"SY","Users":1547016,"Percent of CC Pop":23.01,"Percent of Internet":0.0371,"Samples":1131966},
+{"rank":3,"AS":216472,"Description":"","CC":"SY","Users":1247966,"Percent of CC Pop":18.56,"Percent of Internet":0.0299,"Samples":973143},
+{"rank":4,"AS":201550,"Description":"","CC":"SY","Users":1123009,"Percent of CC Pop":16.70,"Percent of Internet":0.0269,"Samples":823102},
+{"rank":5,"AS":14593,"Description":"","CC":"SY","Users":979198,"Percent of CC Pop":14.56,"Percent of Internet":0.0235,"Samples":732373},
+{"rank":6,"AS":214707,"Description":"","CC":"SY","Users":656151,"Percent of CC Pop":9.76,"Percent of Internet":0.0157,"Samples":488498},
+{"rank":7,"AS":29386,"Description":"","CC":"SY","Users":65941,"Percent of CC Pop":0.98,"Percent of Internet":0.0016,"Samples":35197},
+{"rank":8,"AS":203862,"Description":"","CC":"SY","Users":63703,"Percent of CC Pop":0.95,"Percent of Internet":0.0015,"Samples":20149},
+{"rank":9,"AS":210557,"Description":"","CC":"SY","Users":12614,"Percent of CC Pop":0.19,"Percent of Internet":0.0003,"Samples":225},
+{"rank":10,"AS":34984,"Description":"","CC":"SY","Users":7642,"Percent of CC Pop":0.11,"Percent of Internet":0.0002,"Samples":5723},
+{"rank":11,"AS":13335,"Description":"","CC":"SY","Users":6568,"Percent of CC Pop":0.10,"Percent of Internet":0.0002,"Samples":4726},
+{"rank":12,"AS":212238,"Description":"","CC":"SY","Users":620,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":176}
   ]
 }

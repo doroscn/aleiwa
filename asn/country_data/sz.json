@@ -1,18 +1,18 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/10/2026",
+  "Date": "29/11/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":327765,"Description":"Swazi MTN Ltd - Swazi MTN Ltd","CC":"SZ","Users":187518,"Percent of CC Pop":47.21,"Percent of Internet":0.0045,"Samples":208203},
-{"rank":2,"AS":328169,"Description":"Swazi Mobile Limited - Swazi Mobile Limited","CC":"SZ","Users":149963,"Percent of CC Pop":37.76,"Percent of Internet":0.0036,"Samples":164577},
-{"rank":3,"AS":19711,"Description":"SWAZILAND PTC - SWAZILAND PTC","CC":"SZ","Users":51372,"Percent of CC Pop":12.93,"Percent of Internet":0.0012,"Samples":55012},
-{"rank":4,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"SZ","Users":22126,"Percent of CC Pop":5.57,"Percent of Internet":0.0005,"Samples":23742},
-{"rank":5,"AS":327750,"Description":"JENNY INTERNET (PTY) LTD - JENNY INTERNET (PTY) LTD","CC":"SZ","Users":20964,"Percent of CC Pop":5.28,"Percent of Internet":0.0005,"Samples":22563},
-{"rank":6,"AS":328628,"Description":"Wanderport Swaziland - Wanderport Swaziland","CC":"SZ","Users":1904,"Percent of CC Pop":0.48,"Percent of Internet":0.0000,"Samples":2088},
-{"rank":7,"AS":32398,"Description":"Real Image Internet - Real Image Internet","CC":"SZ","Users":1404,"Percent of CC Pop":0.35,"Percent of Internet":0.0000,"Samples":1424},
-{"rank":8,"AS":329710,"Description":"Micro IT Solutions (Proprietary) Limited - Micro IT Solutions (Proprietary) Limited","CC":"SZ","Users":910,"Percent of CC Pop":0.23,"Percent of Internet":0.0000,"Samples":227},
-{"rank":9,"AS":329095,"Description":"AFRIMETRO INVESTMENTS (PROPRIETARY) LIMITED - AFRIMETRO INVESTMENTS (PROPRIETARY) LIMITED","CC":"SZ","Users":515,"Percent of CC Pop":0.13,"Percent of Internet":0.0000,"Samples":383},
-{"rank":10,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"SZ","Users":397,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":229}
+{"rank":1,"AS":327765,"Description":"","CC":"SZ","Users":200434,"Percent of CC Pop":50.46,"Percent of Internet":0.0048,"Samples":230130},
+{"rank":2,"AS":328169,"Description":"","CC":"SZ","Users":146725,"Percent of CC Pop":36.94,"Percent of Internet":0.0035,"Samples":168545},
+{"rank":3,"AS":19711,"Description":"","CC":"SZ","Users":46739,"Percent of CC Pop":11.77,"Percent of Internet":0.0011,"Samples":52834},
+{"rank":4,"AS":14593,"Description":"","CC":"SZ","Users":20425,"Percent of CC Pop":5.14,"Percent of Internet":0.0005,"Samples":22808},
+{"rank":5,"AS":327750,"Description":"","CC":"SZ","Users":20383,"Percent of CC Pop":5.13,"Percent of Internet":0.0005,"Samples":23061},
+{"rank":6,"AS":328628,"Description":"","CC":"SZ","Users":1831,"Percent of CC Pop":0.46,"Percent of Internet":0.0000,"Samples":2072},
+{"rank":7,"AS":32398,"Description":"","CC":"SZ","Users":1286,"Percent of CC Pop":0.32,"Percent of Internet":0.0000,"Samples":1393},
+{"rank":8,"AS":329710,"Description":"","CC":"SZ","Users":547,"Percent of CC Pop":0.14,"Percent of Internet":0.0000,"Samples":200},
+{"rank":9,"AS":329095,"Description":"","CC":"SZ","Users":484,"Percent of CC Pop":0.12,"Percent of Internet":0.0000,"Samples":363},
+{"rank":10,"AS":13335,"Description":"","CC":"SZ","Users":467,"Percent of CC Pop":0.12,"Percent of Internet":0.0000,"Samples":342}
   ]
 }
