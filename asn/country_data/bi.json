@@ -1,0 +1,16 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":327799,"Description":"VIETTEL BURUNDI SA - VIETTEL BURUNDI SA","CC":"BI","Users":849029,"Percent of CC Pop":113.77,"Percent of Internet":0.0203,"Samples":588602},
+{"rank":2,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"BI","Users":38659,"Percent of CC Pop":5.18,"Percent of Internet":0.0009,"Samples":26742},
+{"rank":3,"AS":37336,"Description":"Econet - Leo SA - Econet - Leo SA","CC":"BI","Users":14258,"Percent of CC Pop":1.91,"Percent of Internet":0.0003,"Samples":9851},
+{"rank":4,"AS":37545,"Description":"Burundi Backbone System SM - Burundi Backbone System SM","CC":"BI","Users":8489,"Percent of CC Pop":1.14,"Percent of Internet":0.0002,"Samples":5894},
+{"rank":5,"AS":25429,"Description":"CBINET-AS - CBINET Burundi","CC":"BI","Users":6467,"Percent of CC Pop":0.87,"Percent of Internet":0.0002,"Samples":4595},
+{"rank":6,"AS":37429,"Description":"SPIDERNET SPRL BURUNDI - SPIDERNET SPRL BURUNDI","CC":"BI","Users":1550,"Percent of CC Pop":0.21,"Percent of Internet":0.0000,"Samples":1009},
+{"rank":7,"AS":327798,"Description":"BURUNDI EDUCATION AND RESEARCH NETWORK - BERNET - BURUNDI EDUCATION AND RESEARCH NETWORK - BERNET","CC":"BI","Users":1243,"Percent of CC Pop":0.17,"Percent of Internet":0.0000,"Samples":662},
+{"rank":8,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"BI","Users":795,"Percent of CC Pop":0.11,"Percent of Internet":0.0000,"Samples":465}
+  ]
+}

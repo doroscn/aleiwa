@@ -1,0 +1,27 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":8346,"Description":"SONATEL - IDDQD-AS","CC":"SN","Users":5770165,"Percent of CC Pop":93.51,"Percent of Internet":0.1383,"Samples":7676222},
+{"rank":2,"AS":37649,"Description":"SAGA AFRICA HOLDINGS LIMITED - SAGA AFRICA HOLDINGS LIMITED","CC":"SN","Users":776532,"Percent of CC Pop":12.58,"Percent of Internet":0.0186,"Samples":1048143},
+{"rank":3,"AS":37559,"Description":"Orange Bissau - Orange Bissau","CC":"SN","Users":355560,"Percent of CC Pop":5.76,"Percent of Internet":0.0085,"Samples":484764},
+{"rank":4,"AS":37196,"Description":"Expresso Senegal SA - Expresso Senegal SA","CC":"SN","Users":247202,"Percent of CC Pop":4.01,"Percent of Internet":0.0059,"Samples":335274},
+{"rank":5,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"SN","Users":239147,"Percent of CC Pop":3.88,"Percent of Internet":0.0057,"Samples":317427},
+{"rank":6,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"SN","Users":18681,"Percent of CC Pop":0.30,"Percent of Internet":0.0004,"Samples":25131},
+{"rank":7,"AS":198949,"Description":"Radware - Radware Ltd","CC":"SN","Users":3174,"Percent of CC Pop":0.05,"Percent of Internet":0.0001,"Samples":1277},
+{"rank":8,"AS":328148,"Description":"Agence De l'Informatique de l'Etat - Agence De l'Informatique de l'Etat","CC":"SN","Users":2285,"Percent of CC Pop":0.04,"Percent of Internet":0.0001,"Samples":2052},
+{"rank":9,"AS":327809,"Description":"ARC Informatique - ARC Informatique","CC":"SN","Users":2259,"Percent of CC Pop":0.04,"Percent of Internet":0.0001,"Samples":2970},
+{"rank":10,"AS":328259,"Description":"WAW SAS - WAW SAS","CC":"SN","Users":2242,"Percent of CC Pop":0.04,"Percent of Internet":0.0001,"Samples":2931},
+{"rank":11,"AS":15169,"Description":"GOOGLE - Google LLC","CC":"SN","Users":687,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":28},
+{"rank":12,"AS":329407,"Description":"Universite Cheikh Anta DIOP de DAKAR - Universite Cheikh Anta DIOP de DAKAR","CC":"SN","Users":450,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":384},
+{"rank":13,"AS":137409,"Description":"GSLNETWORKS-AS-AP - GSL Networks Pty LTD","CC":"SN","Users":365,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":160},
+{"rank":14,"AS":204596,"Description":"lcgp - PATHE CINEMAS SERVICES SNC","CC":"SN","Users":297,"Percent of CC Pop":0.00,"Percent of Internet":0.0000,"Samples":120},
+{"rank":15,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"SN","Users":268,"Percent of CC Pop":0.00,"Percent of Internet":0.0000,"Samples":147},
+{"rank":16,"AS":328558,"Description":"Senelec SA - Senelec SA","CC":"SN","Users":240,"Percent of CC Pop":0.00,"Percent of Internet":0.0000,"Samples":80},
+{"rank":17,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"SN","Users":209,"Percent of CC Pop":0.00,"Percent of Internet":0.0000,"Samples":197},
+{"rank":18,"AS":329726,"Description":"ComitA d'Organisation des Jeux Olympiques de la Jeunesse Dakar 2026 - ComitA d'Organisation des Jeux Olympiques de la Jeunesse Dakar 2026","CC":"SN","Users":206,"Percent of CC Pop":0.00,"Percent of Internet":0.0000,"Samples":30},
+{"rank":19,"AS":54113,"Description":"FASTLY - Fastly, Inc.","CC":"SN","Users":124,"Percent of CC Pop":0.00,"Percent of Internet":0.0000,"Samples":21}
+  ]
+}

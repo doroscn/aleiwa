@@ -1,0 +1,31 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":37440,"Description":"Airtel Malawi Ltd - Airtel Malawi Ltd","CC":"MW","Users":2851318,"Percent of CC Pop":82.90,"Percent of Internet":0.0683,"Samples":1316344},
+{"rank":2,"AS":37294,"Description":"TELEKOM NETWORKS MALAWI LTD - TELEKOM NETWORKS MALAWI LTD","CC":"MW","Users":1281069,"Percent of CC Pop":37.24,"Percent of Internet":0.0307,"Samples":591549},
+{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"MW","Users":75649,"Percent of CC Pop":2.20,"Percent of Internet":0.0018,"Samples":34754},
+{"rank":4,"AS":37098,"Description":"globe internet limited - globe internet limited","CC":"MW","Users":14377,"Percent of CC Pop":0.42,"Percent of Internet":0.0003,"Samples":6541},
+{"rank":5,"AS":37215,"Description":"Malawi Research and Education Network - MAREN - Malawi Research and Education Network - MAREN","CC":"MW","Users":13636,"Percent of CC Pop":0.40,"Percent of Internet":0.0003,"Samples":6152},
+{"rank":6,"AS":37187,"Description":"Inq. Digital Limited - Inq. Digital Limited","CC":"MW","Users":10949,"Percent of CC Pop":0.32,"Percent of Internet":0.0003,"Samples":5005},
+{"rank":7,"AS":328844,"Description":"Afrimax Limited - Afrimax Limited","CC":"MW","Users":9969,"Percent of CC Pop":0.29,"Percent of Internet":0.0002,"Samples":4646},
+{"rank":8,"AS":329427,"Description":"Electricity Supply Corporation of Malawi Ltd - Electricity Supply Corporation of Malawi Ltd","CC":"MW","Users":7350,"Percent of CC Pop":0.21,"Percent of Internet":0.0002,"Samples":3382},
+{"rank":9,"AS":36913,"Description":"TELEKOM NETWORKS MALAWI LTD - TELEKOM NETWORKS MALAWI LTD","CC":"MW","Users":3684,"Percent of CC Pop":0.11,"Percent of Internet":0.0001,"Samples":1688},
+{"rank":10,"AS":327708,"Description":"Airtel Rwanda Ltd - Airtel Rwanda Ltd","CC":"MW","Users":3319,"Percent of CC Pop":0.10,"Percent of Internet":0.0001,"Samples":1386},
+{"rank":11,"AS":329220,"Description":"Department of E-Government - Department of E-Government","CC":"MW","Users":2890,"Percent of CC Pop":0.08,"Percent of Internet":0.0001,"Samples":1233},
+{"rank":12,"AS":36969,"Description":"Malawi Telecommunications Limited - Malawi Telecommunications Limited","CC":"MW","Users":2572,"Percent of CC Pop":0.07,"Percent of Internet":0.0001,"Samples":1124},
+{"rank":13,"AS":328600,"Description":"BENGOL.NET LIMITED - BENGOL.NET LIMITED","CC":"MW","Users":1463,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":562},
+{"rank":14,"AS":37713,"Description":"Access Communications Ltd - Access Communications Ltd","CC":"MW","Users":1447,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":578},
+{"rank":15,"AS":328919,"Description":"Open Connect Limited - Open Connect Limited","CC":"MW","Users":1059,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":264},
+{"rank":16,"AS":329434,"Description":"Datacom.mw Limited - Datacom.mw Limited","CC":"MW","Users":1028,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":289},
+{"rank":17,"AS":327941,"Description":"SIMBANET MALAWI LIMITED - SIMBANET MALAWI LIMITED","CC":"MW","Users":841,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":298},
+{"rank":18,"AS":328949,"Description":"Converged Technology Networks Limited - Converged Technology Networks Limited","CC":"MW","Users":830,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":58},
+{"rank":19,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"MW","Users":748,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":150},
+{"rank":20,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"MW","Users":696,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":66},
+{"rank":21,"AS":328403,"Description":"Malawi Revenue Authority - Malawi Revenue Authority","CC":"MW","Users":360,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":21},
+{"rank":22,"AS":328565,"Description":"NBS BANK PLC - NBS BANK PLC","CC":"MW","Users":310,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":13},
+{"rank":23,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"MW","Users":260,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":17}
+  ]
+}

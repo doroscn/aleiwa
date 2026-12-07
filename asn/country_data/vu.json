@@ -1,15 +1,15 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/11/2026",
+  "Date": "05/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":9249,"Description":"","CC":"VU","Users":44342,"Percent of CC Pop":50.17,"Percent of Internet":0.0011,"Samples":1726},
-{"rank":2,"AS":43357,"Description":"","CC":"VU","Users":40692,"Percent of CC Pop":46.04,"Percent of Internet":0.0010,"Samples":150},
-{"rank":3,"AS":132429,"Description":"","CC":"VU","Users":27448,"Percent of CC Pop":31.06,"Percent of Internet":0.0007,"Samples":1058},
-{"rank":4,"AS":14593,"Description":"","CC":"VU","Users":26933,"Percent of CC Pop":30.48,"Percent of Internet":0.0006,"Samples":1086},
-{"rank":5,"AS":45935,"Description":"","CC":"VU","Users":4990,"Percent of CC Pop":5.65,"Percent of Internet":0.0001,"Samples":30},
-{"rank":6,"AS":135409,"Description":"","CC":"VU","Users":3857,"Percent of CC Pop":4.36,"Percent of Internet":0.0001,"Samples":17},
-{"rank":7,"AS":13335,"Description":"","CC":"VU","Users":3355,"Percent of CC Pop":3.80,"Percent of Internet":0.0001,"Samples":11}
+{"rank":1,"AS":9249,"Description":"VUTELECOM-AS01-VU-AP - Telecom Vanuatu Limited","CC":"VU","Users":45078,"Percent of CC Pop":51.01,"Percent of Internet":0.0011,"Samples":1748},
+{"rank":2,"AS":43357,"Description":"OWL - Owl Limited","CC":"VU","Users":41441,"Percent of CC Pop":46.89,"Percent of Internet":0.0010,"Samples":92},
+{"rank":3,"AS":132429,"Description":"DIGICELVANUATU-VU - Digicel Vanuatu LTD","CC":"VU","Users":28486,"Percent of CC Pop":32.23,"Percent of Internet":0.0007,"Samples":1093},
+{"rank":4,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"VU","Users":27303,"Percent of CC Pop":30.89,"Percent of Internet":0.0007,"Samples":1094},
+{"rank":5,"AS":45935,"Description":"WNL-AS-AP - Wantok Network Limited","CC":"VU","Users":4990,"Percent of CC Pop":5.65,"Percent of Internet":0.0001,"Samples":30},
+{"rank":6,"AS":135409,"Description":"KBSPL-AS-AP - Kacific Broadband Satellites Pte Ltd","CC":"VU","Users":3857,"Percent of CC Pop":4.36,"Percent of Internet":0.0001,"Samples":17},
+{"rank":7,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"VU","Users":3355,"Percent of CC Pop":3.80,"Percent of Internet":0.0001,"Samples":11}
   ]
 }

@@ -1,13 +1,13 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/11/2026",
+  "Date": "05/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":30873,"Description":"","CC":"YE","Users":6669586,"Percent of CC Pop":75.57,"Percent of Internet":0.1598,"Samples":62663},
-{"rank":2,"AS":14593,"Description":"","CC":"YE","Users":4242266,"Percent of CC Pop":48.07,"Percent of Internet":0.1017,"Samples":1107855},
-{"rank":3,"AS":204317,"Description":"","CC":"YE","Users":226853,"Percent of CC Pop":2.57,"Percent of Internet":0.0054,"Samples":62704},
-{"rank":4,"AS":13335,"Description":"","CC":"YE","Users":24721,"Percent of CC Pop":0.28,"Percent of Internet":0.0006,"Samples":6300},
-{"rank":5,"AS":212238,"Description":"","CC":"YE","Users":1118,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":62}
+{"rank":1,"AS":30873,"Description":"PTC-YemenNet - Public Telecommunication Corporation","CC":"YE","Users":6626935,"Percent of CC Pop":75.09,"Percent of Internet":0.1588,"Samples":59493},
+{"rank":2,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"YE","Users":4293048,"Percent of CC Pop":48.64,"Percent of Internet":0.1029,"Samples":1090657},
+{"rank":3,"AS":204317,"Description":"Adennet - Aden net","CC":"YE","Users":228161,"Percent of CC Pop":2.59,"Percent of Internet":0.0055,"Samples":61170},
+{"rank":4,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"YE","Users":25764,"Percent of CC Pop":0.29,"Percent of Internet":0.0006,"Samples":6398},
+{"rank":5,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"YE","Users":1125,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":62}
   ]
 }

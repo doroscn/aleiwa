@@ -1,21 +1,21 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/11/2026",
+  "Date": "05/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":9246,"Description":"GTA-AP - Teleguam Holdings, LLC","CC":"GU","Users":46760,"Percent of CC Pop":31.77,"Percent of Internet":0.0011,"Samples":91702},
-{"rank":2,"AS":7131,"Description":"PTIPACIFICAINC-AS-AP - PTI Pacifica Inc.","CC":"GU","Users":38818,"Percent of CC Pop":26.38,"Percent of Internet":0.0009,"Samples":76568},
-{"rank":3,"AS":3605,"Description":"ERX-KUENTOS-AS - Guam Cablevision, LLC.","CC":"GU","Users":34603,"Percent of CC Pop":23.51,"Percent of Internet":0.0008,"Samples":67765},
-{"rank":4,"AS":21996,"Description":"GUAMCELL - GUAMCELL Communications","CC":"GU","Users":23038,"Percent of CC Pop":15.65,"Percent of Internet":0.0006,"Samples":45059},
-{"rank":5,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"GU","Users":11255,"Percent of CC Pop":7.65,"Percent of Internet":0.0003,"Samples":21700},
+{"rank":1,"AS":9246,"Description":"GTA-AP - Teleguam Holdings, LLC","CC":"GU","Users":47147,"Percent of CC Pop":32.04,"Percent of Internet":0.0011,"Samples":90058},
+{"rank":2,"AS":7131,"Description":"PTIPACIFICAINC-AS-AP - PTI Pacifica Inc.","CC":"GU","Users":37906,"Percent of CC Pop":25.76,"Percent of Internet":0.0009,"Samples":72788},
+{"rank":3,"AS":3605,"Description":"ERX-KUENTOS-AS - Guam Cablevision, LLC.","CC":"GU","Users":34829,"Percent of CC Pop":23.67,"Percent of Internet":0.0008,"Samples":66467},
+{"rank":4,"AS":21996,"Description":"GUAMCELL - GUAMCELL Communications","CC":"GU","Users":23401,"Percent of CC Pop":15.90,"Percent of Internet":0.0006,"Samples":44486},
+{"rank":5,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"GU","Users":11202,"Percent of CC Pop":7.61,"Percent of Internet":0.0003,"Samples":21104},
 {"rank":6,"AS":17893,"Description":"PALAU-AS-AP - Palau National Communications Corp.","CC":"GU","Users":2658,"Percent of CC Pop":1.81,"Percent of Internet":0.0001,"Samples":582},
-{"rank":7,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"GU","Users":880,"Percent of CC Pop":0.60,"Percent of Internet":0.0000,"Samples":1344},
-{"rank":8,"AS":395400,"Description":"UNIVERSITY-GUAM - UNIVERSITY OF GUAM","CC":"GU","Users":861,"Percent of CC Pop":0.59,"Percent of Internet":0.0000,"Samples":1016},
-{"rank":9,"AS":17456,"Description":"PDSGUAM-USTRANSPORT-AS-GU-AP - Pacific Data Systems","CC":"GU","Users":460,"Percent of CC Pop":0.31,"Percent of Internet":0.0000,"Samples":671},
-{"rank":10,"AS":137409,"Description":"GSLNETWORKS-AS-AP - GSL Networks Pty LTD","CC":"GU","Users":221,"Percent of CC Pop":0.15,"Percent of Internet":0.0000,"Samples":196},
-{"rank":11,"AS":56200,"Description":"GCC-NETOPS-GU - Guam Community College","CC":"GU","Users":117,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":19},
-{"rank":12,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"GU","Users":101,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":47},
-{"rank":13,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"GU","Users":99,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":35}
+{"rank":7,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"GU","Users":938,"Percent of CC Pop":0.64,"Percent of Internet":0.0000,"Samples":1467},
+{"rank":8,"AS":395400,"Description":"UNIVERSITY-GUAM - UNIVERSITY OF GUAM","CC":"GU","Users":859,"Percent of CC Pop":0.58,"Percent of Internet":0.0000,"Samples":1012},
+{"rank":9,"AS":17456,"Description":"PDSGUAM-USTRANSPORT-AS-GU-AP - Pacific Data Systems","CC":"GU","Users":457,"Percent of CC Pop":0.31,"Percent of Internet":0.0000,"Samples":654},
+{"rank":10,"AS":137409,"Description":"GSLNETWORKS-AS-AP - GSL Networks Pty LTD","CC":"GU","Users":213,"Percent of CC Pop":0.14,"Percent of Internet":0.0000,"Samples":177},
+{"rank":11,"AS":56200,"Description":"GCC-NETOPS-GU - Guam Community College","CC":"GU","Users":127,"Percent of CC Pop":0.09,"Percent of Internet":0.0000,"Samples":18},
+{"rank":12,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"GU","Users":101,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":45},
+{"rank":13,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"GU","Users":96,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":32}
   ]
 }

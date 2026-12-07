@@ -1,21 +1,21 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/11/2026",
+  "Date": "05/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"TD","Users":666885,"Percent of CC Pop":43.81,"Percent of Internet":0.0160,"Samples":335940},
-{"rank":2,"AS":327802,"Description":"MILLICOM CHAD SA - MILLICOM CHAD SA","CC":"TD","Users":658488,"Percent of CC Pop":43.26,"Percent of Internet":0.0158,"Samples":339139},
-{"rank":3,"AS":327756,"Description":"AIRTEL TCHAD - AIRTEL TCHAD","CC":"TD","Users":627881,"Percent of CC Pop":41.25,"Percent of Internet":0.0150,"Samples":322578},
-{"rank":4,"AS":327975,"Description":"ILNET TELECOM GROUP SARL - ILNET TELECOM GROUP SARL","CC":"TD","Users":14519,"Percent of CC Pop":0.95,"Percent of Internet":0.0003,"Samples":7521},
-{"rank":5,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"TD","Users":3635,"Percent of CC Pop":0.24,"Percent of Internet":0.0001,"Samples":1320},
-{"rank":6,"AS":327864,"Description":"AlbideyNet - AlbideyNet","CC":"TD","Users":2388,"Percent of CC Pop":0.16,"Percent of Internet":0.0001,"Samples":1219},
-{"rank":7,"AS":328594,"Description":"Sahel Fiber Telecommunication Chad (SAFITEL TCHAD SA/CA) - Sahel Fiber Telecommunication Chad (SAFITEL TCHAD SA/CA)","CC":"TD","Users":2368,"Percent of CC Pop":0.16,"Percent of Internet":0.0001,"Samples":1182},
-{"rank":8,"AS":329207,"Description":"NADIF BUSINESS SERVICE SARL - NADIF BUSINESS SERVICE SARL","CC":"TD","Users":1261,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":560},
-{"rank":9,"AS":37462,"Description":"PRESTABIST - PRESTABIST","CC":"TD","Users":1131,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":399},
+{"rank":1,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"TD","Users":666770,"Percent of CC Pop":43.81,"Percent of Internet":0.0160,"Samples":329764},
+{"rank":2,"AS":327802,"Description":"MILLICOM CHAD SA - MILLICOM CHAD SA","CC":"TD","Users":662149,"Percent of CC Pop":43.50,"Percent of Internet":0.0159,"Samples":335138},
+{"rank":3,"AS":327756,"Description":"AIRTEL TCHAD - AIRTEL TCHAD","CC":"TD","Users":628455,"Percent of CC Pop":41.29,"Percent of Internet":0.0151,"Samples":317079},
+{"rank":4,"AS":327975,"Description":"ILNET TELECOM GROUP SARL - ILNET TELECOM GROUP SARL","CC":"TD","Users":14618,"Percent of CC Pop":0.96,"Percent of Internet":0.0004,"Samples":7421},
+{"rank":5,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"TD","Users":3534,"Percent of CC Pop":0.23,"Percent of Internet":0.0001,"Samples":1332},
+{"rank":6,"AS":327864,"Description":"AlbideyNet - AlbideyNet","CC":"TD","Users":2410,"Percent of CC Pop":0.16,"Percent of Internet":0.0001,"Samples":1201},
+{"rank":7,"AS":328594,"Description":"Sahel Fiber Telecommunication Chad (SAFITEL TCHAD SA/CA) - Sahel Fiber Telecommunication Chad (SAFITEL TCHAD SA/CA)","CC":"TD","Users":2393,"Percent of CC Pop":0.16,"Percent of Internet":0.0001,"Samples":1165},
+{"rank":8,"AS":329207,"Description":"NADIF BUSINESS SERVICE SARL - NADIF BUSINESS SERVICE SARL","CC":"TD","Users":1322,"Percent of CC Pop":0.09,"Percent of Internet":0.0000,"Samples":589},
+{"rank":9,"AS":37462,"Description":"PRESTABIST - PRESTABIST","CC":"TD","Users":1121,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":392},
 {"rank":10,"AS":328599,"Description":"SociA(c)tA(c) Amanet SARL - SociA(c)tA(c) Amanet SARL","CC":"TD","Users":628,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":15},
-{"rank":11,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"TD","Users":594,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":143},
-{"rank":12,"AS":328310,"Description":"Global Tel Sarl - Global Tel Sarl","CC":"TD","Users":574,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":127},
-{"rank":13,"AS":328604,"Description":"Societe 'Sahel Tele Internet' SA/AG - Societe 'Sahel Tele Internet' SA/AG","CC":"TD","Users":372,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":51}
+{"rank":11,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"TD","Users":585,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":144},
+{"rank":12,"AS":328310,"Description":"Global Tel Sarl - Global Tel Sarl","CC":"TD","Users":583,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":130},
+{"rank":13,"AS":328604,"Description":"Societe 'Sahel Tele Internet' SA/AG - Societe 'Sahel Tele Internet' SA/AG","CC":"TD","Users":453,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":66}
   ]
 }

@@ -1,14 +1,14 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/11/2026",
+  "Date": "05/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":38800,"Description":"","CC":"WS","Users":56800,"Percent of CC Pop":69.44,"Percent of Internet":0.0014,"Samples":71860},
-{"rank":2,"AS":17993,"Description":"","CC":"WS","Users":32467,"Percent of CC Pop":39.69,"Percent of Internet":0.0008,"Samples":41087},
-{"rank":3,"AS":14593,"Description":"","CC":"WS","Users":11654,"Percent of CC Pop":14.25,"Percent of Internet":0.0003,"Samples":14980},
-{"rank":4,"AS":38227,"Description":"","CC":"WS","Users":284,"Percent of CC Pop":0.35,"Percent of Internet":0.0000,"Samples":129},
-{"rank":5,"AS":153053,"Description":"","CC":"WS","Users":245,"Percent of CC Pop":0.30,"Percent of Internet":0.0000,"Samples":59},
-{"rank":6,"AS":139679,"Description":"","CC":"WS","Users":111,"Percent of CC Pop":0.14,"Percent of Internet":0.0000,"Samples":11}
+{"rank":1,"AS":38800,"Description":"DIGICELSAMOA-WS-AS-AP - Digicel Samoa Ltd","CC":"WS","Users":56772,"Percent of CC Pop":69.41,"Percent of Internet":0.0014,"Samples":69978},
+{"rank":2,"AS":17993,"Description":"VODAFONESAMOA-AS-AP - Vodafone Samoa Limited","CC":"WS","Users":32270,"Percent of CC Pop":39.45,"Percent of Internet":0.0008,"Samples":39839},
+{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"WS","Users":11950,"Percent of CC Pop":14.61,"Percent of Internet":0.0003,"Samples":14917},
+{"rank":4,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"WS","Users":1334,"Percent of CC Pop":1.63,"Percent of Internet":0.0000,"Samples":93},
+{"rank":5,"AS":38227,"Description":"CSLSAMOA-WS-AS-AP - Computer Services Limited (CSL)","CC":"WS","Users":281,"Percent of CC Pop":0.34,"Percent of Internet":0.0000,"Samples":128},
+{"rank":6,"AS":153053,"Description":"LTSCL-AS-AP - Lesamoa.net","CC":"WS","Users":256,"Percent of CC Pop":0.31,"Percent of Internet":0.0000,"Samples":59}
   ]
 }

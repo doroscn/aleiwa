@@ -1,0 +1,26 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":3215,"Description":"AS3215 - Orange S.A.","CC":"MQ","Users":72197,"Percent of CC Pop":34.98,"Percent of Internet":0.0017,"Samples":224110},
+{"rank":2,"AS":20776,"Description":"OUTREMER-AS - Outremer Telecom SAS","CC":"MQ","Users":55743,"Percent of CC Pop":27.01,"Percent of Internet":0.0013,"Samples":199579},
+{"rank":3,"AS":21351,"Description":"CANALPLUSTELECOM - Canal + Telecom SAS","CC":"MQ","Users":30686,"Percent of CC Pop":14.87,"Percent of Internet":0.0007,"Samples":108802},
+{"rank":4,"AS":16028,"Description":"UNSPECIFIED - Orange S.A.","CC":"MQ","Users":20425,"Percent of CC Pop":9.90,"Percent of Internet":0.0005,"Samples":69608},
+{"rank":5,"AS":48252,"Description":"DIGICELFWI - DIGICEL ANTILLES FRANCAISES GUYANE SA","CC":"MQ","Users":10606,"Percent of CC Pop":5.14,"Percent of Internet":0.0003,"Samples":37670},
+{"rank":6,"AS":51207,"Description":"FREEM - Free Mobile SAS","CC":"MQ","Users":10517,"Percent of CC Pop":5.10,"Percent of Internet":0.0003,"Samples":37431},
+{"rank":7,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"MQ","Users":6333,"Percent of CC Pop":3.07,"Percent of Internet":0.0002,"Samples":22489},
+{"rank":8,"AS":15557,"Description":"LDCOMNET - Societe Francaise Du Radiotelephone - SFR SA","CC":"MQ","Users":3696,"Percent of CC Pop":1.79,"Percent of Internet":0.0001,"Samples":137},
+{"rank":9,"AS":21502,"Description":"ASN-NUMERICABLE - Societe Francaise Du Radiotelephone - SFR SA","CC":"MQ","Users":449,"Percent of CC Pop":0.22,"Percent of Internet":0.0000,"Samples":768},
+{"rank":10,"AS":51110,"Description":"idomtechnologies-as - Idom Technologies SAS","CC":"MQ","Users":321,"Percent of CC Pop":0.16,"Percent of Internet":0.0000,"Samples":859},
+{"rank":11,"AS":47798,"Description":"FR-MTVC - Martinique TV Cable SAS","CC":"MQ","Users":295,"Percent of CC Pop":0.14,"Percent of Internet":0.0000,"Samples":421},
+{"rank":12,"AS":15169,"Description":"GOOGLE - Google LLC","CC":"MQ","Users":201,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":48},
+{"rank":13,"AS":215931,"Description":"BARNACONSULTING - BARNA CONSULTING S.A.S.","CC":"MQ","Users":119,"Percent of CC Pop":0.06,"Percent of Internet":0.0000,"Samples":22},
+{"rank":14,"AS":55256,"Description":"NETSKOPE - Netskope Inc","CC":"MQ","Users":71,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":13},
+{"rank":15,"AS":60046,"Description":"CT_Martinique - Collectivite Territoriale de Martinique","CC":"MQ","Users":69,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":64},
+{"rank":16,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"MQ","Users":54,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":94},
+{"rank":17,"AS":54113,"Description":"FASTLY - Fastly, Inc.","CC":"MQ","Users":50,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":15},
+{"rank":18,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"MQ","Users":42,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":45}
+  ]
+}

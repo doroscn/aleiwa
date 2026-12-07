@@ -1,0 +1,25 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":37461,"Description":"ORANGE GUINEE - ORANGE GUINEE","CC":"GN","Users":1919322,"Percent of CC Pop":101.84,"Percent of Internet":0.0460,"Samples":3953873},
+{"rank":2,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"GN","Users":213056,"Percent of CC Pop":11.30,"Percent of Internet":0.0051,"Samples":440429},
+{"rank":3,"AS":37612,"Description":"AREEBA GUINEE SA - AREEBA GUINEE SA","CC":"GN","Users":70090,"Percent of CC Pop":3.72,"Percent of Internet":0.0017,"Samples":144138},
+{"rank":4,"AS":37665,"Description":"MOUNA Group Technology Sa. - MOUNA Group Technology Sa.","CC":"GN","Users":34817,"Percent of CC Pop":1.85,"Percent of Internet":0.0008,"Samples":67690},
+{"rank":5,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"GN","Users":12649,"Percent of CC Pop":0.67,"Percent of Internet":0.0003,"Samples":24933},
+{"rank":6,"AS":328923,"Description":"KAGNY TECHNOLOGIE SARL U - KAGNY TECHNOLOGIE SARL U","CC":"GN","Users":10343,"Percent of CC Pop":0.55,"Percent of Internet":0.0002,"Samples":20337},
+{"rank":7,"AS":37141,"Description":"ETI SA - ETI SA","CC":"GN","Users":8511,"Percent of CC Pop":0.45,"Percent of Internet":0.0002,"Samples":16345},
+{"rank":8,"AS":328965,"Description":"Leader Net Services Sarl - Leader Net Services Sarl","CC":"GN","Users":4520,"Percent of CC Pop":0.24,"Percent of Internet":0.0001,"Samples":8566},
+{"rank":9,"AS":37430,"Description":"VDC Telecom - VDC Telecom","CC":"GN","Users":3986,"Percent of CC Pop":0.21,"Percent of Internet":0.0001,"Samples":7681},
+{"rank":10,"AS":328244,"Description":"Skyvision Guinee SA - Skyvision Guinee SA","CC":"GN","Users":3636,"Percent of CC Pop":0.19,"Percent of Internet":0.0001,"Samples":7191},
+{"rank":11,"AS":328899,"Description":"Afribone - Guinee SA - Afribone - Guinee SA","CC":"GN","Users":2199,"Percent of CC Pop":0.12,"Percent of Internet":0.0001,"Samples":4343},
+{"rank":12,"AS":329594,"Description":"AVISTA GROUPE SA - AVISTA GROUPE SA","CC":"GN","Users":621,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":1248},
+{"rank":13,"AS":37427,"Description":"Cellcom Guinea - Cellcom Guinea","CC":"GN","Users":527,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":489},
+{"rank":14,"AS":15169,"Description":"GOOGLE - Google LLC","CC":"GN","Users":161,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":16},
+{"rank":15,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"GN","Users":114,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":45},
+{"rank":16,"AS":328107,"Description":"GUILAB SA - GUILAB SA","CC":"GN","Users":90,"Percent of CC Pop":0.00,"Percent of Internet":0.0000,"Samples":37},
+{"rank":17,"AS":9009,"Description":"M247 - M247 Europe SRL","CC":"GN","Users":60,"Percent of CC Pop":0.00,"Percent of Internet":0.0000,"Samples":13}
+  ]
+}

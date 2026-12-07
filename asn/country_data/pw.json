@@ -1,0 +1,13 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":17893,"Description":"PALAU-AS-AP - Palau National Communications Corp.","CC":"PW","Users":7602,"Percent of CC Pop":76.39,"Percent of Internet":0.0002,"Samples":32046},
+{"rank":2,"AS":58932,"Description":"PMCI-AS-AP - Palau Mobile Communications Inc.","CC":"PW","Users":2259,"Percent of CC Pop":22.70,"Percent of Internet":0.0001,"Samples":8791},
+{"rank":3,"AS":133897,"Description":"PEACCDPT-AS-AP - Palau Equipment Co. Inc.","CC":"PW","Users":454,"Percent of CC Pop":4.56,"Percent of Internet":0.0000,"Samples":2019},
+{"rank":4,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"PW","Users":117,"Percent of CC Pop":1.18,"Percent of Internet":0.0000,"Samples":290},
+{"rank":5,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"PW","Users":77,"Percent of CC Pop":0.77,"Percent of Internet":0.0000,"Samples":34}
+  ]
+}

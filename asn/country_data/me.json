@@ -1,0 +1,33 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":43940,"Description":"MTEL-AS - Drustvo za telekomunikacije MTEL DOO","CC":"ME","Users":200949,"Percent of CC Pop":43.16,"Percent of Internet":0.0048,"Samples":509373},
+{"rank":2,"AS":8585,"Description":"INTERNET-CG - Crnogorski Telekom a.d.Podgorica","CC":"ME","Users":168742,"Percent of CC Pop":36.24,"Percent of Internet":0.0040,"Samples":408866},
+{"rank":3,"AS":15397,"Description":"OneCrnaGoraDoo - One Crna Gora DOO","CC":"ME","Users":53269,"Percent of CC Pop":11.44,"Percent of Internet":0.0013,"Samples":135701},
+{"rank":4,"AS":43846,"Description":"TELEMACH-AS - TELEMACH-AS","CC":"ME","Users":34884,"Percent of CC Pop":7.49,"Percent of Internet":0.0008,"Samples":33384},
+{"rank":5,"AS":42560,"Description":"BA-TELEMACH-AS - Telemach BH d.o.o. Sarajevo","CC":"ME","Users":27545,"Percent of CC Pop":5.92,"Percent of Internet":0.0007,"Samples":61399},
+{"rank":6,"AS":198961,"Description":"Orion-Telekom-Montenegro - Orion Telekom Tim d.o.o.Beograd","CC":"ME","Users":1893,"Percent of CC Pop":0.41,"Percent of Internet":0.0000,"Samples":4769},
+{"rank":7,"AS":47881,"Description":"MNNEWS-AS - One Crna Gora DOO","CC":"ME","Users":1352,"Percent of CC Pop":0.29,"Percent of Internet":0.0000,"Samples":3146},
+{"rank":8,"AS":15169,"Description":"GOOGLE - Google LLC","CC":"ME","Users":734,"Percent of CC Pop":0.16,"Percent of Internet":0.0000,"Samples":139},
+{"rank":9,"AS":200276,"Description":"BEENET-AS - ASP Co d.o.o","CC":"ME","Users":691,"Percent of CC Pop":0.15,"Percent of Internet":0.0000,"Samples":57},
+{"rank":10,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"ME","Users":473,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":941},
+{"rank":11,"AS":202644,"Description":"mewireless - Wireless Montenegro D.O.O.","CC":"ME","Users":341,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":538},
+{"rank":12,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"ME","Users":243,"Percent of CC Pop":0.05,"Percent of Internet":0.0000,"Samples":534},
+{"rank":13,"AS":203506,"Description":"MoD-Me - MINISTRY OF DEFENCE OF MONTENEGRO (MINISTARSTVO ODBRANE CRNE GORE)","CC":"ME","Users":213,"Percent of CC Pop":0.05,"Percent of Internet":0.0000,"Samples":331},
+{"rank":14,"AS":40981,"Description":"UNIVCG - UNIVCG","CC":"ME","Users":206,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":254},
+{"rank":15,"AS":62240,"Description":"Clouvider - Clouvider Limited","CC":"ME","Users":186,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":282},
+{"rank":16,"AS":62651,"Description":"NETPROTECT-DP - Strong Technology, LLC.","CC":"ME","Users":156,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":46},
+{"rank":17,"AS":203824,"Description":"INFOSME-AS - Info Sistemi d.o.o.","CC":"ME","Users":151,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":123},
+{"rank":18,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"ME","Users":117,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":105},
+{"rank":19,"AS":51434,"Description":"MERCATOR-CG-AS - MERCATOR-CG-AS","CC":"ME","Users":109,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":13},
+{"rank":20,"AS":209854,"Description":"Cyberzonehub - Cyberzone S.A.","CC":"ME","Users":109,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":88},
+{"rank":21,"AS":51924,"Description":"Portomontenegro-AS - Adriatic Marinas d.o.o.","CC":"ME","Users":106,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":39},
+{"rank":22,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"ME","Users":89,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":127},
+{"rank":23,"AS":54113,"Description":"FASTLY - Fastly, Inc.","CC":"ME","Users":83,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":36},
+{"rank":24,"AS":137409,"Description":"GSLNETWORKS-AS-AP - GSL Networks Pty LTD","CC":"ME","Users":82,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":27},
+{"rank":25,"AS":9009,"Description":"M247 - M247 Europe SRL","CC":"ME","Users":53,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":27}
+  ]
+}

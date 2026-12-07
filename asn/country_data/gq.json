@@ -1,0 +1,17 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":37173,"Description":"GETESA (Orange Equatorial Guinea) - GETESA (Orange Equatorial Guinea)","CC":"GQ","Users":252570,"Percent of CC Pop":58.66,"Percent of Internet":0.0061,"Samples":91620},
+{"rank":2,"AS":37337,"Description":"MUNI S.A - MUNI S.A","CC":"GQ","Users":173312,"Percent of CC Pop":40.25,"Percent of Internet":0.0042,"Samples":62995},
+{"rank":3,"AS":37529,"Description":"Gestora de Infraestructuras de Telecomunicaciones de Guinea Ecuatorial - Gestora de Infraestructuras de Telecomunicaciones de Guinea Ecuatorial","CC":"GQ","Users":69747,"Percent of CC Pop":16.20,"Percent of Internet":0.0017,"Samples":25920},
+{"rank":4,"AS":328311,"Description":"Conexxia Guinea Equatorial, S.L - Conexxia Guinea Equatorial, S.L","CC":"GQ","Users":35209,"Percent of CC Pop":8.18,"Percent of Internet":0.0008,"Samples":12097},
+{"rank":5,"AS":328207,"Description":"OFFICE TECH - OFFICE TECH","CC":"GQ","Users":20877,"Percent of CC Pop":4.85,"Percent of Internet":0.0005,"Samples":7632},
+{"rank":6,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"GQ","Users":19684,"Percent of CC Pop":4.57,"Percent of Internet":0.0005,"Samples":7107},
+{"rank":7,"AS":329219,"Description":"Fenix S.L. - Fenix S.L.","CC":"GQ","Users":6815,"Percent of CC Pop":1.58,"Percent of Internet":0.0002,"Samples":2369},
+{"rank":8,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"GQ","Users":3963,"Percent of CC Pop":0.92,"Percent of Internet":0.0001,"Samples":1134},
+{"rank":9,"AS":37487,"Description":"guineanet - guineanet","CC":"GQ","Users":2819,"Percent of CC Pop":0.65,"Percent of Internet":0.0001,"Samples":982}
+  ]
+}

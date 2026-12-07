@@ -1,0 +1,17 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":19863,"Description":"AS19863 - Guyana Telephone & Telegraph Co.","CC":"GY","Users":155289,"Percent of CC Pop":48.98,"Percent of Internet":0.0037,"Samples":648031},
+{"rank":2,"AS":52253,"Description":"AS52253 - E-Networks Inc.","CC":"GY","Users":100474,"Percent of CC Pop":31.69,"Percent of Internet":0.0024,"Samples":420563},
+{"rank":3,"AS":52433,"Description":"AS52433 - U Mobile (Cellular) Inc.","CC":"GY","Users":54868,"Percent of CC Pop":17.30,"Percent of Internet":0.0013,"Samples":229061},
+{"rank":4,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"GY","Users":23746,"Percent of CC Pop":7.49,"Percent of Internet":0.0006,"Samples":98611},
+{"rank":5,"AS":264694,"Description":"AS264694 - EGOVERNMENT UNIT","CC":"GY","Users":6099,"Percent of CC Pop":1.92,"Percent of Internet":0.0001,"Samples":25848},
+{"rank":6,"AS":270108,"Description":"AS270108 - XEN1 NETWORKS INC","CC":"GY","Users":441,"Percent of CC Pop":0.14,"Percent of Internet":0.0000,"Samples":1736},
+{"rank":7,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"GY","Users":132,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":10},
+{"rank":8,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"GY","Users":127,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":429},
+{"rank":9,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"GY","Users":41,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":46}
+  ]
+}

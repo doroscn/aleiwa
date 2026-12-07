@@ -1,14 +1,14 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/11/2026",
+  "Date": "05/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":37460,"Description":"Orange Centreafrique - Orange Centreafrique","CC":"CF","Users":121077,"Percent of CC Pop":52.32,"Percent of Internet":0.0029,"Samples":81195},
-{"rank":2,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"CF","Users":109257,"Percent of CC Pop":47.21,"Percent of Internet":0.0026,"Samples":72311},
-{"rank":3,"AS":329274,"Description":"Atlantique TELECOM CAR - Atlantique TELECOM CAR","CC":"CF","Users":52586,"Percent of CC Pop":22.72,"Percent of Internet":0.0013,"Samples":35107},
-{"rank":4,"AS":328079,"Description":"TELECEL CENTRAFRIQUE - TELECEL CENTRAFRIQUE","CC":"CF","Users":27315,"Percent of CC Pop":11.80,"Percent of Internet":0.0007,"Samples":18187},
-{"rank":5,"AS":29286,"Description":"SKYLOGIC-AS - SKYLOGIC S.P.A.","CC":"CF","Users":1367,"Percent of CC Pop":0.59,"Percent of Internet":0.0000,"Samples":46},
-{"rank":6,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"CF","Users":310,"Percent of CC Pop":0.13,"Percent of Internet":0.0000,"Samples":91}
+{"rank":1,"AS":37460,"Description":"Orange Centreafrique - Orange Centreafrique","CC":"CF","Users":122229,"Percent of CC Pop":52.81,"Percent of Internet":0.0029,"Samples":80616},
+{"rank":2,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"CF","Users":108006,"Percent of CC Pop":46.67,"Percent of Internet":0.0026,"Samples":69843},
+{"rank":3,"AS":329274,"Description":"Atlantique TELECOM CAR - Atlantique TELECOM CAR","CC":"CF","Users":53301,"Percent of CC Pop":23.03,"Percent of Internet":0.0013,"Samples":34944},
+{"rank":4,"AS":328079,"Description":"TELECEL CENTRAFRIQUE - TELECEL CENTRAFRIQUE","CC":"CF","Users":27051,"Percent of CC Pop":11.69,"Percent of Internet":0.0006,"Samples":17621},
+{"rank":5,"AS":29286,"Description":"SKYLOGIC-AS - SKYLOGIC S.P.A.","CC":"CF","Users":1529,"Percent of CC Pop":0.66,"Percent of Internet":0.0000,"Samples":43},
+{"rank":6,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"CF","Users":302,"Percent of CC Pop":0.13,"Percent of Internet":0.0000,"Samples":93}
   ]
 }

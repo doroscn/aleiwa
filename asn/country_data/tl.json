@@ -1,0 +1,21 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":133606,"Description":"VIETTELTIMORLESTE-AS-AP - Viettel Timor Leste","CC":"TL","Users":185804,"Percent of CC Pop":44.48,"Percent of Internet":0.0045,"Samples":128328},
+{"rank":2,"AS":58731,"Description":"TELINTLSA-AS - Telekomunikasi Indonesia International (T.L.) S.A.","CC":"TL","Users":123277,"Percent of CC Pop":29.51,"Percent of Internet":0.0030,"Samples":85511},
+{"rank":3,"AS":38077,"Description":"TIMOR-TELECOM-AS-AP - Timor Telecom, SA","CC":"TL","Users":78337,"Percent of CC Pop":18.75,"Percent of Internet":0.0019,"Samples":54447},
+{"rank":4,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"TL","Users":61344,"Percent of CC Pop":14.69,"Percent of Internet":0.0015,"Samples":42603},
+{"rank":5,"AS":151605,"Description":"SACOMTELLDA-AS-AP - Sacomtel Lda.","CC":"TL","Users":6762,"Percent of CC Pop":1.62,"Percent of Internet":0.0002,"Samples":4416},
+{"rank":6,"AS":136920,"Description":"GARDAMORLDA-AS-AP - Gardamor, Lda","CC":"TL","Users":3128,"Percent of CC Pop":0.75,"Percent of Internet":0.0001,"Samples":1845},
+{"rank":7,"AS":7699,"Description":"CTL-AS-AP - Cabos de Timor-Leste, E.P.","CC":"TL","Users":2595,"Percent of CC Pop":0.62,"Percent of Internet":0.0001,"Samples":308},
+{"rank":8,"AS":135065,"Description":"NIDOM-AS-AP - National Directorate of Information and Technology","CC":"TL","Users":2249,"Percent of CC Pop":0.54,"Percent of Internet":0.0001,"Samples":794},
+{"rank":9,"AS":135409,"Description":"KBSPL-AS-AP - Kacific Broadband Satellites Pte Ltd","CC":"TL","Users":1367,"Percent of CC Pop":0.33,"Percent of Internet":0.0000,"Samples":621},
+{"rank":10,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"TL","Users":1026,"Percent of CC Pop":0.25,"Percent of Internet":0.0000,"Samples":95},
+{"rank":11,"AS":139688,"Description":"TICTIMORIP-AS - TIC TIMOR I.P.","CC":"TL","Users":410,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":96},
+{"rank":12,"AS":140223,"Description":"METROLINK-AS-AP - METROLINK,LDA.","CC":"TL","Users":310,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":35},
+{"rank":13,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"TL","Users":273,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":11}
+  ]
+}

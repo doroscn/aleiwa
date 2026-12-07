@@ -1,19 +1,19 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/11/2026",
+  "Date": "05/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":15706,"Description":"","CC":"SD","Users":7823191,"Percent of CC Pop":50.50,"Percent of Internet":0.1875,"Samples":1716393},
-{"rank":2,"AS":36998,"Description":"","CC":"SD","Users":4950332,"Percent of CC Pop":31.96,"Percent of Internet":0.1186,"Samples":1092072},
-{"rank":3,"AS":14593,"Description":"","CC":"SD","Users":4191018,"Percent of CC Pop":27.06,"Percent of Internet":0.1004,"Samples":918968},
-{"rank":4,"AS":36972,"Description":"","CC":"SD","Users":1895391,"Percent of CC Pop":12.24,"Percent of Internet":0.0454,"Samples":416184},
-{"rank":5,"AS":13335,"Description":"","CC":"SD","Users":21090,"Percent of CC Pop":0.14,"Percent of Internet":0.0005,"Samples":4548},
-{"rank":6,"AS":33788,"Description":"","CC":"SD","Users":19377,"Percent of CC Pop":0.13,"Percent of Internet":0.0005,"Samples":4225},
-{"rank":7,"AS":37211,"Description":"","CC":"SD","Users":9078,"Percent of CC Pop":0.06,"Percent of Internet":0.0002,"Samples":1971},
-{"rank":8,"AS":328824,"Description":"","CC":"SD","Users":1398,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":89},
-{"rank":9,"AS":329344,"Description":"","CC":"SD","Users":1021,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":56},
-{"rank":10,"AS":36183,"Description":"","CC":"SD","Users":732,"Percent of CC Pop":0.00,"Percent of Internet":0.0000,"Samples":33},
-{"rank":11,"AS":328586,"Description":"","CC":"SD","Users":688,"Percent of CC Pop":0.00,"Percent of Internet":0.0000,"Samples":21}
+{"rank":1,"AS":15706,"Description":"Sudatel (Sudan Telecom Co. Ltd) - Sudatel (Sudan Telecom Co. Ltd)","CC":"SD","Users":7785794,"Percent of CC Pop":50.26,"Percent of Internet":0.1866,"Samples":1667018},
+{"rank":2,"AS":36998,"Description":"Sudanese Mobile Telephone (ZAIN) Co Ltd - Sudanese Mobile Telephone (ZAIN) Co Ltd","CC":"SD","Users":5022133,"Percent of CC Pop":32.42,"Percent of Internet":0.1203,"Samples":1081101},
+{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"SD","Users":4167911,"Percent of CC Pop":26.91,"Percent of Internet":0.0999,"Samples":891900},
+{"rank":4,"AS":36972,"Description":"MTN SUDAN - MTN SUDAN","CC":"SD","Users":1905055,"Percent of CC Pop":12.30,"Percent of Internet":0.0457,"Samples":408108},
+{"rank":5,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"SD","Users":21739,"Percent of CC Pop":0.14,"Percent of Internet":0.0005,"Samples":4605},
+{"rank":6,"AS":33788,"Description":"Kanar Telecommunication (Canar Telecom Co.Ltd) - Kanar Telecommunication (Canar Telecom Co.Ltd)","CC":"SD","Users":19639,"Percent of CC Pop":0.13,"Percent of Internet":0.0005,"Samples":4176},
+{"rank":7,"AS":37211,"Description":"MAX NET FOR INTERNET SERVICES - MAX NET FOR INTERNET SERVICES","CC":"SD","Users":8969,"Percent of CC Pop":0.06,"Percent of Internet":0.0002,"Samples":1907},
+{"rank":8,"AS":328824,"Description":"Lulu Tech Advanced Technology - Lulu Tech Advanced Technology","CC":"SD","Users":1440,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":89},
+{"rank":9,"AS":329344,"Description":"right advanced business co ltd - right advanced business co ltd","CC":"SD","Users":1001,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":53},
+{"rank":10,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"SD","Users":715,"Percent of CC Pop":0.00,"Percent of Internet":0.0000,"Samples":31},
+{"rank":11,"AS":328586,"Description":"HORIZON IT SOLUTIONS LTD - HORIZON IT SOLUTIONS LTD","CC":"SD","Users":690,"Percent of CC Pop":0.00,"Percent of Internet":0.0000,"Samples":24}
   ]
 }

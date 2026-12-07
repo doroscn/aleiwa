@@ -1,0 +1,19 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":36549,"Description":"LOGIC-36549 - WestTel Ltd.","CC":"KY","Users":26663,"Percent of CC Pop":47.78,"Percent of Internet":0.0006,"Samples":56467},
+{"rank":2,"AS":6639,"Description":"CWCAYMAN - Cable & Wireless (Cayman Islands) Ltd.","CC":"KY","Users":23736,"Percent of CC Pop":42.53,"Percent of Internet":0.0006,"Samples":49611},
+{"rank":3,"AS":13771,"Description":"DIGICEL-CAYMAN - Digicel Cayman Limited","CC":"KY","Users":5368,"Percent of CC Pop":9.62,"Percent of Internet":0.0001,"Samples":11063},
+{"rank":4,"AS":16437,"Description":"INFINITY-BROADBAND-LTD - Infinity Broadband Ltd","CC":"KY","Users":4035,"Percent of CC Pop":7.23,"Percent of Internet":0.0001,"Samples":8511},
+{"rank":5,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"KY","Users":903,"Percent of CC Pop":1.62,"Percent of Internet":0.0000,"Samples":1740},
+{"rank":6,"AS":62651,"Description":"NETPROTECT-DP - Strong Technology, LLC.","CC":"KY","Users":301,"Percent of CC Pop":0.54,"Percent of Internet":0.0000,"Samples":196},
+{"rank":7,"AS":137409,"Description":"GSLNETWORKS-AS-AP - GSL Networks Pty LTD","CC":"KY","Users":208,"Percent of CC Pop":0.37,"Percent of Internet":0.0000,"Samples":156},
+{"rank":8,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"KY","Users":185,"Percent of CC Pop":0.33,"Percent of Internet":0.0000,"Samples":146},
+{"rank":9,"AS":11139,"Description":"CWC-ROC-11139 - Cable & Wireless Dominica","CC":"KY","Users":111,"Percent of CC Pop":0.20,"Percent of Internet":0.0000,"Samples":86},
+{"rank":10,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"KY","Users":94,"Percent of CC Pop":0.17,"Percent of Internet":0.0000,"Samples":65},
+{"rank":11,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"KY","Users":76,"Percent of CC Pop":0.14,"Percent of Internet":0.0000,"Samples":41}
+  ]
+}

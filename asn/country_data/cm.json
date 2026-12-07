@@ -1,0 +1,28 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":36912,"Description":"Orange Cameroun SA - Orange Cameroun SA","CC":"CM","Users":3617700,"Percent of CC Pop":55.09,"Percent of Internet":0.0867,"Samples":2285139},
+{"rank":2,"AS":30992,"Description":"MTN Network Solutions (Cameroon) - MTN Network Solutions (Cameroon)","CC":"CM","Users":3253701,"Percent of CC Pop":49.55,"Percent of Internet":0.0780,"Samples":2079384},
+{"rank":3,"AS":15964,"Description":"CAMTEL - CAMTEL","CC":"CM","Users":584093,"Percent of CC Pop":8.89,"Percent of Internet":0.0140,"Samples":366470},
+{"rank":4,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"CM","Users":309981,"Percent of CC Pop":4.72,"Percent of Internet":0.0074,"Samples":194447},
+{"rank":5,"AS":36905,"Description":"Creolink Communications - Creolink Communications","CC":"CM","Users":18361,"Percent of CC Pop":0.28,"Percent of Internet":0.0004,"Samples":11411},
+{"rank":6,"AS":327820,"Description":"SWECOM PLC - SWECOM PLC","CC":"CM","Users":5034,"Percent of CC Pop":0.08,"Percent of Internet":0.0001,"Samples":3118},
+{"rank":7,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"CM","Users":3165,"Percent of CC Pop":0.05,"Percent of Internet":0.0001,"Samples":1812},
+{"rank":8,"AS":36955,"Description":"Matrix Telecoms SA - Matrix Telecoms SA","CC":"CM","Users":2978,"Percent of CC Pop":0.05,"Percent of Internet":0.0001,"Samples":1784},
+{"rank":9,"AS":328866,"Description":"NEWTELNET CAMEROUN SAS - NEWTELNET CAMEROUN SAS","CC":"CM","Users":1742,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":950},
+{"rank":10,"AS":37672,"Description":"INQ DIGITAL CAMEROON SA - INQ DIGITAL CAMEROON SA","CC":"CM","Users":1265,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":510},
+{"rank":11,"AS":29286,"Description":"SKYLOGIC-AS - SKYLOGIC S.P.A.","CC":"CM","Users":1056,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":556},
+{"rank":12,"AS":327741,"Description":"INFOGENIE Technologies - INFOGENIE Technologies","CC":"CM","Users":659,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":152},
+{"rank":13,"AS":328352,"Description":"United Nations Economic Commission for Africa - United Nations Economic Commission for Africa","CC":"CM","Users":563,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":10},
+{"rank":14,"AS":329432,"Description":"PORT AUTONOME DE KRIBI - PORT AUTONOME DE KRIBI","CC":"CM","Users":549,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":11},
+{"rank":15,"AS":328840,"Description":"ST DIGITAL - ST DIGITAL","CC":"CM","Users":516,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":33},
+{"rank":16,"AS":60171,"Description":"AFRIX-AS - AFR-IX TELECOM S.A.","CC":"CM","Users":365,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":28},
+{"rank":17,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"CM","Users":319,"Percent of CC Pop":0.00,"Percent of Internet":0.0000,"Samples":18},
+{"rank":18,"AS":13150,"Description":"CATON - CATO NETWORKS LTD","CC":"CM","Users":248,"Percent of CC Pop":0.00,"Percent of Internet":0.0000,"Samples":13},
+{"rank":19,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"CM","Users":210,"Percent of CC Pop":0.00,"Percent of Internet":0.0000,"Samples":17},
+{"rank":20,"AS":9009,"Description":"M247 - M247 Europe SRL","CC":"CM","Users":181,"Percent of CC Pop":0.00,"Percent of Internet":0.0000,"Samples":12}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":36939,"Description":"Comores Telecom - Comores Telecom","CC":"KM","Users":47150,"Percent of CC Pop":57.17,"Percent of Internet":0.0011,"Samples":96925},
+{"rank":2,"AS":328061,"Description":"TELECOM COMORES S.A (TELCO S.A) - TELECOM COMORES S.A (TELCO S.A)","CC":"KM","Users":39636,"Percent of CC Pop":48.06,"Percent of Internet":0.0009,"Samples":82326},
+{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"KM","Users":692,"Percent of CC Pop":0.84,"Percent of Internet":0.0000,"Samples":1254},
+{"rank":4,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"KM","Users":166,"Percent of CC Pop":0.20,"Percent of Internet":0.0000,"Samples":11},
+{"rank":5,"AS":329646,"Description":"Comores Cables - Comores Cables","CC":"KM","Users":84,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":13},
+{"rank":6,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"KM","Users":74,"Percent of CC Pop":0.09,"Percent of Internet":0.0000,"Samples":19}
+  ]
+}

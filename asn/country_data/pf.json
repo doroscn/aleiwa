@@ -1,16 +1,15 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/11/2026",
+  "Date": "05/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":9471,"Description":"ONATI-AS-AP - ONATI","CC":"PF","Users":119303,"Percent of CC Pop":52.87,"Percent of Internet":0.0029,"Samples":114202},
-{"rank":2,"AS":55943,"Description":"ONATI-AS-AP - ONATI","CC":"PF","Users":60922,"Percent of CC Pop":27.00,"Percent of Internet":0.0015,"Samples":58452},
-{"rank":3,"AS":138179,"Description":"PMT-AS-AP - PACIFIC MOBILE TELECOM","CC":"PF","Users":55034,"Percent of CC Pop":24.39,"Percent of Internet":0.0013,"Samples":52488},
-{"rank":4,"AS":56017,"Description":"VITI-AS-PF - VITI","CC":"PF","Users":20053,"Percent of CC Pop":8.89,"Percent of Internet":0.0005,"Samples":19244},
-{"rank":5,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"PF","Users":4409,"Percent of CC Pop":1.95,"Percent of Internet":0.0001,"Samples":4174},
-{"rank":6,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"PF","Users":204,"Percent of CC Pop":0.09,"Percent of Internet":0.0000,"Samples":31},
-{"rank":7,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"PF","Users":181,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":49},
-{"rank":8,"AS":139263,"Description":"UDLPF-AS-AP - Universite de la Polynesie Francaise","CC":"PF","Users":155,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":10}
+{"rank":1,"AS":9471,"Description":"ONATI-AS-AP - ONATI","CC":"PF","Users":119566,"Percent of CC Pop":52.99,"Percent of Internet":0.0029,"Samples":111877},
+{"rank":2,"AS":55943,"Description":"ONATI-AS-AP - ONATI","CC":"PF","Users":60896,"Percent of CC Pop":26.99,"Percent of Internet":0.0015,"Samples":57311},
+{"rank":3,"AS":138179,"Description":"PMT-AS-AP - PACIFIC MOBILE TELECOM","CC":"PF","Users":55291,"Percent of CC Pop":24.50,"Percent of Internet":0.0013,"Samples":51611},
+{"rank":4,"AS":56017,"Description":"VITI-AS-PF - VITI","CC":"PF","Users":19605,"Percent of CC Pop":8.69,"Percent of Internet":0.0005,"Samples":18447},
+{"rank":5,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"PF","Users":4567,"Percent of CC Pop":2.02,"Percent of Internet":0.0001,"Samples":4239},
+{"rank":6,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"PF","Users":201,"Percent of CC Pop":0.09,"Percent of Internet":0.0000,"Samples":29},
+{"rank":7,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"PF","Users":181,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":49}
   ]
 }

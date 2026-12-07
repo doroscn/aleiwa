@@ -1,14 +1,15 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/11/2026",
+  "Date": "05/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":11816,"Description":"AS11816 - SERVICIO DI TELECOMUNICACION DI ARUBA (SETAR) N.V.","CC":"AW","Users":106794,"Percent of CC Pop":95.54,"Percent of Internet":0.0026,"Samples":169099},
-{"rank":2,"AS":264645,"Description":"AS264645 - NEW MILLENNIUM TELECOM SERVICES N.V.","CC":"AW","Users":5359,"Percent of CC Pop":4.79,"Percent of Internet":0.0001,"Samples":8464},
-{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"AW","Users":379,"Percent of CC Pop":0.34,"Percent of Internet":0.0000,"Samples":277},
-{"rank":4,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"AW","Users":162,"Percent of CC Pop":0.14,"Percent of Internet":0.0000,"Samples":127},
-{"rank":5,"AS":55256,"Description":"NETSKOPE - Netskope Inc","CC":"AW","Users":133,"Percent of CC Pop":0.12,"Percent of Internet":0.0000,"Samples":31},
-{"rank":6,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"AW","Users":76,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":29}
+{"rank":1,"AS":11816,"Description":"AS11816 - SERVICIO DI TELECOMUNICACION DI ARUBA (SETAR) N.V.","CC":"AW","Users":106808,"Percent of CC Pop":95.55,"Percent of Internet":0.0026,"Samples":165879},
+{"rank":2,"AS":264645,"Description":"AS264645 - NEW MILLENNIUM TELECOM SERVICES N.V.","CC":"AW","Users":5383,"Percent of CC Pop":4.82,"Percent of Internet":0.0001,"Samples":8457},
+{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"AW","Users":374,"Percent of CC Pop":0.33,"Percent of Internet":0.0000,"Samples":280},
+{"rank":4,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"AW","Users":169,"Percent of CC Pop":0.15,"Percent of Internet":0.0000,"Samples":133},
+{"rank":5,"AS":55256,"Description":"NETSKOPE - Netskope Inc","CC":"AW","Users":136,"Percent of CC Pop":0.12,"Percent of Internet":0.0000,"Samples":30},
+{"rank":6,"AS":9009,"Description":"M247 - M247 Europe SRL","CC":"AW","Users":85,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":12},
+{"rank":7,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"AW","Users":75,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":30}
   ]
 }

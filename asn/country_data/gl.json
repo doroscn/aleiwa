@@ -1,14 +1,14 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/11/2026",
+  "Date": "05/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":8818,"Description":"UNSPECIFIED - Tusass A/S","CC":"GL","Users":40485,"Percent of CC Pop":100.04,"Percent of Internet":0.0010,"Samples":174389},
-{"rank":2,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"GL","Users":350,"Percent of CC Pop":0.86,"Percent of Internet":0.0000,"Samples":860},
-{"rank":3,"AS":209854,"Description":"Cyberzonehub - Cyberzone S.A.","CC":"GL","Users":100,"Percent of CC Pop":0.25,"Percent of Internet":0.0000,"Samples":226},
-{"rank":4,"AS":9009,"Description":"M247 - M247 Europe SRL","CC":"GL","Users":93,"Percent of CC Pop":0.23,"Percent of Internet":0.0000,"Samples":371},
-{"rank":5,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"GL","Users":76,"Percent of CC Pop":0.19,"Percent of Internet":0.0000,"Samples":132},
+{"rank":1,"AS":8818,"Description":"UNSPECIFIED - Tusass A/S","CC":"GL","Users":40482,"Percent of CC Pop":100.04,"Percent of Internet":0.0010,"Samples":170091},
+{"rank":2,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"GL","Users":340,"Percent of CC Pop":0.84,"Percent of Internet":0.0000,"Samples":871},
+{"rank":3,"AS":209854,"Description":"Cyberzonehub - Cyberzone S.A.","CC":"GL","Users":99,"Percent of CC Pop":0.24,"Percent of Internet":0.0000,"Samples":223},
+{"rank":4,"AS":9009,"Description":"M247 - M247 Europe SRL","CC":"GL","Users":94,"Percent of CC Pop":0.23,"Percent of Internet":0.0000,"Samples":370},
+{"rank":5,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"GL","Users":75,"Percent of CC Pop":0.19,"Percent of Internet":0.0000,"Samples":123},
 {"rank":6,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"GL","Users":45,"Percent of CC Pop":0.11,"Percent of Internet":0.0000,"Samples":10},
 {"rank":7,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"GL","Users":39,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":22}
   ]

@@ -1,0 +1,14 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":27781,"Description":"AS27781 - SMITCOMS N.V.","CC":"SX","Users":13001,"Percent of CC Pop":55.13,"Percent of Internet":0.0003,"Samples":47354},
+{"rank":2,"AS":27734,"Description":"AS27734 - New Technologies Group N.V.","CC":"SX","Users":6317,"Percent of CC Pop":26.79,"Percent of Internet":0.0002,"Samples":23119},
+{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"SX","Users":3649,"Percent of CC Pop":15.47,"Percent of Internet":0.0001,"Samples":13214},
+{"rank":4,"AS":262181,"Description":"AS262181 - Coral Telecom N.V.","CC":"SX","Users":1517,"Percent of CC Pop":6.43,"Percent of Internet":0.0000,"Samples":5402},
+{"rank":5,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"SX","Users":38,"Percent of CC Pop":0.16,"Percent of Internet":0.0000,"Samples":20},
+{"rank":6,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"SX","Users":36,"Percent of CC Pop":0.15,"Percent of Internet":0.0000,"Samples":13}
+  ]
+}

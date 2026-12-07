@@ -1,0 +1,19 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":33392,"Description":"DAUPHIN-TELECOM - Dauphin Telecom","CC":"MF","Users":4989,"Percent of CC Pop":24.63,"Percent of Internet":0.0001,"Samples":7538},
+{"rank":2,"AS":3215,"Description":"AS3215 - Orange S.A.","CC":"MF","Users":4873,"Percent of CC Pop":24.06,"Percent of Internet":0.0001,"Samples":6071},
+{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"MF","Users":3783,"Percent of CC Pop":18.68,"Percent of Internet":0.0001,"Samples":5612},
+{"rank":4,"AS":21351,"Description":"CANALPLUSTELECOM - Canal + Telecom SAS","CC":"MF","Users":3256,"Percent of CC Pop":16.08,"Percent of Internet":0.0001,"Samples":4614},
+{"rank":5,"AS":393894,"Description":"MSR-CABLE-TV - MSR PRIVATE CABLE TV","CC":"MF","Users":1390,"Percent of CC Pop":6.86,"Percent of Internet":0.0000,"Samples":1716},
+{"rank":6,"AS":395916,"Description":"THDTEL - THDTEL","CC":"MF","Users":1251,"Percent of CC Pop":6.18,"Percent of Internet":0.0000,"Samples":1489},
+{"rank":7,"AS":51110,"Description":"idomtechnologies-as - Idom Technologies SAS","CC":"MF","Users":506,"Percent of CC Pop":2.50,"Percent of Internet":0.0000,"Samples":589},
+{"rank":8,"AS":262181,"Description":"AS262181 - Coral Telecom N.V.","CC":"MF","Users":279,"Percent of CC Pop":1.38,"Percent of Internet":0.0000,"Samples":205},
+{"rank":9,"AS":399642,"Description":"IDNCOM - IDNCOM","CC":"MF","Users":141,"Percent of CC Pop":0.70,"Percent of Internet":0.0000,"Samples":15},
+{"rank":10,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"MF","Users":121,"Percent of CC Pop":0.60,"Percent of Internet":0.0000,"Samples":25},
+{"rank":11,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"MF","Users":117,"Percent of CC Pop":0.58,"Percent of Internet":0.0000,"Samples":13}
+  ]
+}

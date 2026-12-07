@@ -1,0 +1,15 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":24757,"Description":"Ethio Telecom - Ethio Telecom","CC":"ET","Users":21675981,"Percent of CC Pop":80.38,"Percent of Internet":0.5194,"Samples":4146745},
+{"rank":2,"AS":328988,"Description":"SAFARICOM TELECOMMUNICATIONS ETHIOPIA PLC - SAFARICOM TELECOMMUNICATIONS ETHIOPIA PLC","CC":"ET","Users":11493188,"Percent of CC Pop":42.62,"Percent of Internet":0.2754,"Samples":1840216},
+{"rank":3,"AS":329227,"Description":"WebSprix IT Solution PLC - WebSprix IT Solution PLC","CC":"ET","Users":233546,"Percent of CC Pop":0.87,"Percent of Internet":0.0056,"Samples":36667},
+{"rank":4,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"ET","Users":76325,"Percent of CC Pop":0.28,"Percent of Internet":0.0018,"Samples":12103},
+{"rank":5,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"ET","Users":15958,"Percent of CC Pop":0.06,"Percent of Internet":0.0004,"Samples":2710},
+{"rank":6,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"ET","Users":2620,"Percent of CC Pop":0.01,"Percent of Internet":0.0001,"Samples":141},
+{"rank":7,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"ET","Users":1766,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":40}
+  ]
+}

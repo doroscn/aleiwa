@@ -1,17 +1,17 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/11/2026",
+  "Date": "05/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":20661,"Description":"","CC":"TM","Users":1422806,"Percent of CC Pop":86.73,"Percent of Internet":0.0341,"Samples":9792},
-{"rank":2,"AS":137409,"Description":"","CC":"TM","Users":297546,"Percent of CC Pop":18.14,"Percent of Internet":0.0071,"Samples":3128},
-{"rank":3,"AS":51495,"Description":"","CC":"TM","Users":129369,"Percent of CC Pop":7.89,"Percent of Internet":0.0031,"Samples":743},
-{"rank":4,"AS":59974,"Description":"","CC":"TM","Users":100479,"Percent of CC Pop":6.12,"Percent of Internet":0.0024,"Samples":553},
-{"rank":5,"AS":13335,"Description":"","CC":"TM","Users":39524,"Percent of CC Pop":2.41,"Percent of Internet":0.0009,"Samples":17},
-{"rank":6,"AS":205471,"Description":"","CC":"TM","Users":38819,"Percent of CC Pop":2.37,"Percent of Internet":0.0009,"Samples":60},
-{"rank":7,"AS":212238,"Description":"","CC":"TM","Users":35354,"Percent of CC Pop":2.15,"Percent of Internet":0.0008,"Samples":28},
-{"rank":8,"AS":213541,"Description":"","CC":"TM","Users":32789,"Percent of CC Pop":2.00,"Percent of Internet":0.0008,"Samples":52},
-{"rank":9,"AS":204579,"Description":"","CC":"TM","Users":21468,"Percent of CC Pop":1.31,"Percent of Internet":0.0005,"Samples":31}
+{"rank":1,"AS":20661,"Description":"TurkmenTelecom-AS - State Company of Electro Communications Turkmentelecom","CC":"TM","Users":1439451,"Percent of CC Pop":87.74,"Percent of Internet":0.0345,"Samples":9476},
+{"rank":2,"AS":137409,"Description":"GSLNETWORKS-AS-AP - GSL Networks Pty LTD","CC":"TM","Users":282291,"Percent of CC Pop":17.21,"Percent of Internet":0.0068,"Samples":2803},
+{"rank":3,"AS":51495,"Description":"AGTS-AS - Telephone Network of Ashgabat CJSC","CC":"TM","Users":128517,"Percent of CC Pop":7.83,"Percent of Internet":0.0031,"Samples":617},
+{"rank":4,"AS":59974,"Description":"TMCELL-NET - Altyn Asyr CJSC","CC":"TM","Users":105168,"Percent of CC Pop":6.41,"Percent of Internet":0.0025,"Samples":529},
+{"rank":5,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"TM","Users":53066,"Percent of CC Pop":3.23,"Percent of Internet":0.0013,"Samples":25},
+{"rank":6,"AS":205471,"Description":"CDMA-AGTS-AS - Telephone Network of Ashgabat City CJSC","CC":"TM","Users":38819,"Percent of CC Pop":2.37,"Percent of Internet":0.0009,"Samples":60},
+{"rank":7,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"TM","Users":35354,"Percent of CC Pop":2.15,"Percent of Internet":0.0008,"Samples":28},
+{"rank":8,"AS":213541,"Description":"ws-telecom-sdn - WS Telecom Inc","CC":"TM","Users":32789,"Percent of CC Pop":2.00,"Percent of Internet":0.0008,"Samples":52},
+{"rank":9,"AS":204579,"Description":"TH - Turkmen hemrasi CJSC","CC":"TM","Users":22622,"Percent of CC Pop":1.38,"Percent of Internet":0.0005,"Samples":26}
   ]
 }

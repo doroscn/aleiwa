@@ -1,0 +1,17 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":40945,"Description":"SATTEL - SAT TELECOMMUNICATIONS LTD","CC":"DM","Users":25293,"Percent of CC Pop":47.46,"Percent of Internet":0.0006,"Samples":68065},
+{"rank":2,"AS":11139,"Description":"CWC-ROC-11139 - Cable & Wireless Dominica","CC":"DM","Users":16552,"Percent of CC Pop":31.06,"Percent of Internet":0.0004,"Samples":45328},
+{"rank":3,"AS":14813,"Description":"BB-COLUMBUS - Columbus Telecommunications (Barbados) Limited","CC":"DM","Users":10954,"Percent of CC Pop":20.56,"Percent of Internet":0.0003,"Samples":29234},
+{"rank":4,"AS":33582,"Description":"DIGICEL-OECS - Digicel St.Lucia Ltd","CC":"DM","Users":1487,"Percent of CC Pop":2.79,"Percent of Internet":0.0000,"Samples":3863},
+{"rank":5,"AS":395561,"Description":"DIGICEL-GRENADA - Digicel St.Lucia Ltd","CC":"DM","Users":848,"Percent of CC Pop":1.59,"Percent of Internet":0.0000,"Samples":2022},
+{"rank":6,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"DM","Users":540,"Percent of CC Pop":1.01,"Percent of Internet":0.0000,"Samples":1001},
+{"rank":7,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"DM","Users":169,"Percent of CC Pop":0.32,"Percent of Internet":0.0000,"Samples":199},
+{"rank":8,"AS":399915,"Description":"EPIC-COMMUNICATIONS - EPIC Communications Inc","CC":"DM","Users":164,"Percent of CC Pop":0.31,"Percent of Internet":0.0000,"Samples":184},
+{"rank":9,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"DM","Users":76,"Percent of CC Pop":0.14,"Percent of Internet":0.0000,"Samples":37}
+  ]
+}

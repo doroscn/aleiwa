@@ -1,0 +1,14 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":15389,"Description":"Faroese-Telecom-AS - P/F Telefonverkid","CC":"FO","Users":40934,"Percent of CC Pop":82.76,"Percent of Internet":0.0010,"Samples":79992},
+{"rank":2,"AS":20963,"Description":"NEMA - P/F 20.11.19","CC":"FO","Users":13218,"Percent of CC Pop":26.72,"Percent of Internet":0.0003,"Samples":25715},
+{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"FO","Users":821,"Percent of CC Pop":1.66,"Percent of Internet":0.0000,"Samples":1281},
+{"rank":4,"AS":206928,"Description":"pf-elektron - P/F Elektron","CC":"FO","Users":217,"Percent of CC Pop":0.44,"Percent of Internet":0.0000,"Samples":202},
+{"rank":5,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"FO","Users":123,"Percent of CC Pop":0.25,"Percent of Internet":0.0000,"Samples":46},
+{"rank":6,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"FO","Users":77,"Percent of CC Pop":0.16,"Percent of Internet":0.0000,"Samples":44}
+  ]
+}

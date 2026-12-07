@@ -1,15 +1,15 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/11/2026",
+  "Date": "05/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":49902,"Description":"","CC":"YT","Users":80402,"Percent of CC Pop":53.58,"Percent of Internet":0.0019,"Samples":48307},
-{"rank":2,"AS":202023,"Description":"","CC":"YT","Users":52568,"Percent of CC Pop":35.03,"Percent of Internet":0.0013,"Samples":28930},
-{"rank":3,"AS":3215,"Description":"","CC":"YT","Users":28565,"Percent of CC Pop":19.04,"Percent of Internet":0.0007,"Samples":15514},
-{"rank":4,"AS":14593,"Description":"","CC":"YT","Users":21876,"Percent of CC Pop":14.58,"Percent of Internet":0.0005,"Samples":12585},
-{"rank":5,"AS":37614,"Description":"","CC":"YT","Users":20892,"Percent of CC Pop":13.92,"Percent of Internet":0.0005,"Samples":11911},
-{"rank":6,"AS":51110,"Description":"","CC":"YT","Users":2133,"Percent of CC Pop":1.42,"Percent of Internet":0.0001,"Samples":1118},
-{"rank":7,"AS":13335,"Description":"","CC":"YT","Users":1262,"Percent of CC Pop":0.84,"Percent of Internet":0.0000,"Samples":32}
+{"rank":1,"AS":49902,"Description":"SRR-AS - SOCIETE REUNIONNAISE DU RADIOTELEPHONE SCS","CC":"YT","Users":79765,"Percent of CC Pop":53.16,"Percent of Internet":0.0019,"Samples":46201},
+{"rank":2,"AS":202023,"Description":"OSP-AS - Scaleway SAS","CC":"YT","Users":52911,"Percent of CC Pop":35.26,"Percent of Internet":0.0013,"Samples":28074},
+{"rank":3,"AS":3215,"Description":"AS3215 - Orange S.A.","CC":"YT","Users":29724,"Percent of CC Pop":19.81,"Percent of Internet":0.0007,"Samples":15189},
+{"rank":4,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"YT","Users":22026,"Percent of CC Pop":14.68,"Percent of Internet":0.0005,"Samples":12239},
+{"rank":5,"AS":37614,"Description":"STOI Internet - STOI Internet","CC":"YT","Users":20892,"Percent of CC Pop":13.92,"Percent of Internet":0.0005,"Samples":11432},
+{"rank":6,"AS":51110,"Description":"idomtechnologies-as - Idom Technologies SAS","CC":"YT","Users":2166,"Percent of CC Pop":1.44,"Percent of Internet":0.0001,"Samples":1097},
+{"rank":7,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"YT","Users":1262,"Percent of CC Pop":0.84,"Percent of Internet":0.0000,"Samples":32}
   ]
 }

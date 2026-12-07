@@ -1,11 +1,11 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/11/2026",
+  "Date": "05/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":327769,"Description":"Spacetel - Guine-Bissau - Spacetel - Guine-Bissau","CC":"GW","Users":59960,"Percent of CC Pop":72.41,"Percent of Internet":0.0014,"Samples":63461},
-{"rank":2,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"GW","Users":38284,"Percent of CC Pop":46.24,"Percent of Internet":0.0009,"Samples":37568},
-{"rank":3,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"GW","Users":375,"Percent of CC Pop":0.45,"Percent of Internet":0.0000,"Samples":160}
+{"rank":1,"AS":327769,"Description":"Spacetel - Guine-Bissau - Spacetel - Guine-Bissau","CC":"GW","Users":61032,"Percent of CC Pop":73.71,"Percent of Internet":0.0015,"Samples":65256},
+{"rank":2,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"GW","Users":37285,"Percent of CC Pop":45.03,"Percent of Internet":0.0009,"Samples":37364},
+{"rank":3,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"GW","Users":371,"Percent of CC Pop":0.45,"Percent of Internet":0.0000,"Samples":160}
   ]
 }

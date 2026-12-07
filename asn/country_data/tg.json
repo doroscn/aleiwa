@@ -1,0 +1,21 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":24691,"Description":"TOGOTEL-AS - IDDQD-AS","CC":"TG","Users":872513,"Percent of CC Pop":64.52,"Percent of Internet":0.0209,"Samples":1028288},
+{"rank":2,"AS":36924,"Description":"GVA Cote d'Ivoire SAS - GVA Cote d'Ivoire SAS","CC":"TG","Users":605293,"Percent of CC Pop":44.76,"Percent of Internet":0.0145,"Samples":711842},
+{"rank":3,"AS":37229,"Description":"ATLANTIQUE TELECOM TOGO - ATLANTIQUE TELECOM TOGO","CC":"TG","Users":182534,"Percent of CC Pop":13.50,"Percent of Internet":0.0044,"Samples":215848},
+{"rank":4,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"TG","Users":5802,"Percent of CC Pop":0.43,"Percent of Internet":0.0001,"Samples":6537},
+{"rank":5,"AS":30982,"Description":"CAFE Informatique et telecommunications - CAFE Informatique et telecommunications","CC":"TG","Users":2619,"Percent of CC Pop":0.19,"Percent of Internet":0.0001,"Samples":3020},
+{"rank":6,"AS":328282,"Description":"TEOLIS SAU - TEOLIS SAU","CC":"TG","Users":734,"Percent of CC Pop":0.05,"Percent of Internet":0.0000,"Samples":695},
+{"rank":7,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"TG","Users":706,"Percent of CC Pop":0.05,"Percent of Internet":0.0000,"Samples":592},
+{"rank":8,"AS":329010,"Description":"SociA(c)tA(c) d'Infrastructures NumA(c)riques (SIN) - SociA(c)tA(c) d'Infrastructures NumA(c)riques (SIN)","CC":"TG","Users":684,"Percent of CC Pop":0.05,"Percent of Internet":0.0000,"Samples":363},
+{"rank":9,"AS":328463,"Description":"MINISTERE DES POSTES ET DE L'ECONOMIE NUMERIQUE - MINISTERE DES POSTES ET DE L'ECONOMIE NUMERIQUE","CC":"TG","Users":406,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":88},
+{"rank":10,"AS":327727,"Description":"C-Squared Limited - C-Squared Limited","CC":"TG","Users":397,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":326},
+{"rank":11,"AS":329683,"Description":"AutoritA(c) de RA(c)gulation des Communications Electroniques et des Postes (ARCEP) - AutoritA(c) de RA(c)gulation des Communications Electroniques et des Postes (ARCEP)","CC":"TG","Users":315,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":16},
+{"rank":12,"AS":328293,"Description":"RESEAU D'EDUCATION ET DE RECHERCHE DU TOGO - TogoRER - RESEAU D'EDUCATION ET DE RECHERCHE DU TOGO - TogoRER","CC":"TG","Users":251,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":67},
+{"rank":13,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"TG","Users":182,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":14}
+  ]
+}

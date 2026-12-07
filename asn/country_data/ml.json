@@ -1,0 +1,16 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":30985,"Description":"Orange Mali SA - Orange Mali SA","CC":"ML","Users":2493118,"Percent of CC Pop":81.21,"Percent of Internet":0.0597,"Samples":2493222},
+{"rank":2,"AS":21271,"Description":"Society of Mali's Telecommunications (SOTELMA) - Society of Mali's Telecommunications (SOTELMA)","CC":"ML","Users":1071794,"Percent of CC Pop":34.91,"Percent of Internet":0.0257,"Samples":1093491},
+{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"ML","Users":385839,"Percent of CC Pop":12.57,"Percent of Internet":0.0092,"Samples":390482},
+{"rank":4,"AS":328253,"Description":"ALPHA TELECOMMUNICATION MALI-ATEL-S.A - ALPHA TELECOMMUNICATION MALI-ATEL-S.A","CC":"ML","Users":61713,"Percent of CC Pop":2.01,"Percent of Internet":0.0015,"Samples":61091},
+{"rank":5,"AS":36864,"Description":"AFRIBONE MALI SA - AFRIBONE MALI SA","CC":"ML","Users":30814,"Percent of CC Pop":1.00,"Percent of Internet":0.0007,"Samples":29993},
+{"rank":6,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"ML","Users":5332,"Percent of CC Pop":0.17,"Percent of Internet":0.0001,"Samples":5647},
+{"rank":7,"AS":328284,"Description":"SociA(c)tA(c) Malienne de Transmission et de Diffusion - SociA(c)tA(c) Malienne de Transmission et de Diffusion","CC":"ML","Users":1554,"Percent of CC Pop":0.05,"Percent of Internet":0.0000,"Samples":1416},
+{"rank":8,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"ML","Users":210,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":15}
+  ]
+}

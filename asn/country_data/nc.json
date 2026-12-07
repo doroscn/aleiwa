@@ -1,0 +1,18 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":56089,"Description":"OFFRATEL-AS-AP - OFFRATEL","CC":"NC","Users":93615,"Percent of CC Pop":35.71,"Percent of Internet":0.0022,"Samples":79372},
+{"rank":2,"AS":17480,"Description":"CANL - CANL","CC":"NC","Users":63524,"Percent of CC Pop":24.23,"Percent of Internet":0.0015,"Samples":54098},
+{"rank":3,"AS":18200,"Description":"OPT-NC-AS-AP - Office des Postes et Telecommunications New-Caledonia","CC":"NC","Users":58373,"Percent of CC Pop":22.26,"Percent of Internet":0.0014,"Samples":52254},
+{"rank":4,"AS":56055,"Description":"MLS-NC - Micro Logic Systems","CC":"NC","Users":41402,"Percent of CC Pop":15.79,"Percent of Internet":0.0010,"Samples":37138},
+{"rank":5,"AS":45345,"Description":"NAUTILE-NC-AS-AP - Nautile","CC":"NC","Users":21555,"Percent of CC Pop":8.22,"Percent of Internet":0.0005,"Samples":18383},
+{"rank":6,"AS":45461,"Description":"TELENET-AS-AP - TeleNet","CC":"NC","Users":3598,"Percent of CC Pop":1.37,"Percent of Internet":0.0001,"Samples":3009},
+{"rank":7,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"NC","Users":1905,"Percent of CC Pop":0.73,"Percent of Internet":0.0000,"Samples":1668},
+{"rank":8,"AS":147030,"Description":"MYNET-AS-AP - Mynet","CC":"NC","Users":500,"Percent of CC Pop":0.19,"Percent of Internet":0.0000,"Samples":137},
+{"rank":9,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"NC","Users":212,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":43},
+{"rank":10,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"NC","Users":165,"Percent of CC Pop":0.06,"Percent of Internet":0.0000,"Samples":20}
+  ]
+}

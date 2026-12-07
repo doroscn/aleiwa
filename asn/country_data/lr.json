@@ -1,0 +1,23 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":37094,"Description":"Orange Liberia, INC - Orange Liberia, INC","CC":"LR","Users":322740,"Percent of CC Pop":65.64,"Percent of Internet":0.0077,"Samples":971696},
+{"rank":2,"AS":37410,"Description":"Lonestar Communications Corporation - Lonestar Communications Corporation","CC":"LR","Users":193586,"Percent of CC Pop":39.37,"Percent of Internet":0.0046,"Samples":587681},
+{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"LR","Users":58317,"Percent of CC Pop":11.86,"Percent of Internet":0.0014,"Samples":172044},
+{"rank":4,"AS":328136,"Description":"Telecel Liberia Limited - Telecel Liberia Limited","CC":"LR","Users":4230,"Percent of CC Pop":0.86,"Percent of Internet":0.0001,"Samples":12098},
+{"rank":5,"AS":329082,"Description":"Connect Services Liberia, LLC - Connect Services Liberia, LLC","CC":"LR","Users":2282,"Percent of CC Pop":0.46,"Percent of Internet":0.0001,"Samples":7017},
+{"rank":6,"AS":328196,"Description":"POWERNET - POWERNET","CC":"LR","Users":1731,"Percent of CC Pop":0.35,"Percent of Internet":0.0000,"Samples":5099},
+{"rank":7,"AS":37203,"Description":"Liberia Telecommunications Corporation (libtelco) - Liberia Telecommunications Corporation (libtelco)","CC":"LR","Users":1629,"Percent of CC Pop":0.33,"Percent of Internet":0.0000,"Samples":4550},
+{"rank":8,"AS":328549,"Description":"SAHEL TELECOM LIBERIA - SAHEL TELECOM LIBERIA","CC":"LR","Users":1422,"Percent of CC Pop":0.29,"Percent of Internet":0.0000,"Samples":76},
+{"rank":9,"AS":37580,"Description":"ELECTRO SHACK INC. - ELECTRO SHACK INC.","CC":"LR","Users":1245,"Percent of CC Pop":0.25,"Percent of Internet":0.0000,"Samples":3626},
+{"rank":10,"AS":329525,"Description":"Gonetwork Inc - Gonetwork Inc","CC":"LR","Users":1036,"Percent of CC Pop":0.21,"Percent of Internet":0.0000,"Samples":3004},
+{"rank":11,"AS":329496,"Description":"GOWIFI Liberia LLC - GOWIFI Liberia LLC","CC":"LR","Users":383,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":589},
+{"rank":12,"AS":37715,"Description":"Liberia Internet Exchange Point Association - Liberia Internet Exchange Point Association","CC":"LR","Users":200,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":27},
+{"rank":13,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"LR","Users":184,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":345},
+{"rank":14,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"LR","Users":91,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":14},
+{"rank":15,"AS":329617,"Description":"C-Squared Limited - C-Squared Limited","CC":"LR","Users":61,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":25}
+  ]
+}

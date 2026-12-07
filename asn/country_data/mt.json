@@ -1,0 +1,30 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":15735,"Description":"DATASTREAM-NET - GO p.l.c.","CC":"MT","Users":214816,"Percent of CC Pop":57.68,"Percent of Internet":0.0051,"Samples":278481},
+{"rank":2,"AS":12709,"Description":"MELITACABLE - Melita Limited","CC":"MT","Users":182227,"Percent of CC Pop":48.93,"Percent of Internet":0.0044,"Samples":236774},
+{"rank":3,"AS":33874,"Description":"VFM-AS - Epic Communications Limited","CC":"MT","Users":60225,"Percent of CC Pop":16.17,"Percent of Internet":0.0014,"Samples":77404},
+{"rank":4,"AS":12046,"Description":"ASN-CSC-UOM - University of Malta","CC":"MT","Users":806,"Percent of CC Pop":0.22,"Percent of Internet":0.0000,"Samples":670},
+{"rank":5,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"MT","Users":786,"Percent of CC Pop":0.21,"Percent of Internet":0.0000,"Samples":1004},
+{"rank":6,"AS":15892,"Description":"MITTS-NET - Malta Information Technology Agency (MITA)","CC":"MT","Users":718,"Percent of CC Pop":0.19,"Percent of Internet":0.0000,"Samples":903},
+{"rank":7,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"MT","Users":438,"Percent of CC Pop":0.12,"Percent of Internet":0.0000,"Samples":487},
+{"rank":8,"AS":212668,"Description":"EASO-MT - European Union Agency for Asylum","CC":"MT","Users":383,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":102},
+{"rank":9,"AS":203020,"Description":"HostRoyale - HostRoyale Technologies Pvt Ltd","CC":"MT","Users":347,"Percent of CC Pop":0.09,"Percent of Internet":0.0000,"Samples":172},
+{"rank":10,"AS":200805,"Description":"MELITACABLE - Melita Limited","CC":"MT","Users":282,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":54},
+{"rank":11,"AS":62240,"Description":"Clouvider - Clouvider Limited","CC":"MT","Users":260,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":126},
+{"rank":12,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"MT","Users":253,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":284},
+{"rank":13,"AS":51840,"Description":"CSL-AS - CSL Data Centre Services Limited","CC":"MT","Users":248,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":19},
+{"rank":14,"AS":30967,"Description":"TRUPHONE-LTD - TP Global Operations Limited","CC":"MT","Users":224,"Percent of CC Pop":0.06,"Percent of Internet":0.0000,"Samples":68},
+{"rank":15,"AS":201821,"Description":"BMLGROUP-NET - Betsson Services Ltd","CC":"MT","Users":219,"Percent of CC Pop":0.06,"Percent of Internet":0.0000,"Samples":200},
+{"rank":16,"AS":55256,"Description":"NETSKOPE - Netskope Inc","CC":"MT","Users":204,"Percent of CC Pop":0.05,"Percent of Internet":0.0000,"Samples":29},
+{"rank":17,"AS":209854,"Description":"Cyberzonehub - Cyberzone S.A.","CC":"MT","Users":169,"Percent of CC Pop":0.05,"Percent of Internet":0.0000,"Samples":32},
+{"rank":18,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"MT","Users":153,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":98},
+{"rank":19,"AS":62651,"Description":"NETPROTECT-DP - Strong Technology, LLC.","CC":"MT","Users":142,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":43},
+{"rank":20,"AS":35356,"Description":"MT-GOMOBILE-AS - GO p.l.c.","CC":"MT","Users":131,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":23},
+{"rank":21,"AS":9009,"Description":"M247 - M247 Europe SRL","CC":"MT","Users":124,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":81},
+{"rank":22,"AS":54113,"Description":"FASTLY - Fastly, Inc.","CC":"MT","Users":99,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":16}
+  ]
+}

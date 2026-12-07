@@ -1,13 +1,13 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/11/2026",
+  "Date": "05/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":38201,"Description":"","CC":"TO","Users":25822,"Percent of CC Pop":56.20,"Percent of Internet":0.0006,"Samples":36033},
-{"rank":2,"AS":38198,"Description":"","CC":"TO","Users":13742,"Percent of CC Pop":29.91,"Percent of Internet":0.0003,"Samples":19155},
-{"rank":3,"AS":14593,"Description":"","CC":"TO","Users":8244,"Percent of CC Pop":17.94,"Percent of Internet":0.0002,"Samples":11842},
-{"rank":4,"AS":132831,"Description":"","CC":"TO","Users":1425,"Percent of CC Pop":3.10,"Percent of Internet":0.0000,"Samples":1263},
-{"rank":5,"AS":13335,"Description":"","CC":"TO","Users":328,"Percent of CC Pop":0.71,"Percent of Internet":0.0000,"Samples":22}
+{"rank":1,"AS":38201,"Description":"KALIANET-PUBLIC-AS-AP - Tonga Communications Internet Network","CC":"TO","Users":25555,"Percent of CC Pop":55.61,"Percent of Internet":0.0006,"Samples":34402},
+{"rank":2,"AS":38198,"Description":"DIGICELNET-TO - Digicel Tonga Ltd","CC":"TO","Users":13564,"Percent of CC Pop":29.52,"Percent of Internet":0.0003,"Samples":18188},
+{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"TO","Users":8750,"Percent of CC Pop":19.04,"Percent of Internet":0.0002,"Samples":12299},
+{"rank":4,"AS":132831,"Description":"TOKOWIRELESSLTD-AS-AP - TokoWireless Limited","CC":"TO","Users":1409,"Percent of CC Pop":3.07,"Percent of Internet":0.0000,"Samples":1177},
+{"rank":5,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"TO","Users":328,"Percent of CC Pop":0.71,"Percent of Internet":0.0000,"Samples":22}
   ]
 }

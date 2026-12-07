@@ -1,0 +1,14 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"NR","Users":4196,"Percent of CC Pop":70.49,"Percent of Internet":0.0001,"Samples":7727},
+{"rank":2,"AS":140504,"Description":"DIGICELNAURU-AS-AP - Digicel Nauru Corporation","CC":"NR","Users":2804,"Percent of CC Pop":47.10,"Percent of Internet":0.0001,"Samples":5601},
+{"rank":3,"AS":152706,"Description":"TNC-AS-AP - Neotel","CC":"NR","Users":2211,"Percent of CC Pop":37.14,"Percent of Internet":0.0001,"Samples":260},
+{"rank":4,"AS":55722,"Description":"CENPAC-AS-AP - Cenpac Net Inc","CC":"NR","Users":256,"Percent of CC Pop":4.30,"Percent of Internet":0.0000,"Samples":95},
+{"rank":5,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"NR","Users":231,"Percent of CC Pop":3.88,"Percent of Internet":0.0000,"Samples":76},
+{"rank":6,"AS":141368,"Description":"ICT-NR-AS-AP - ICT","CC":"NR","Users":226,"Percent of CC Pop":3.80,"Percent of Internet":0.0000,"Samples":61}
+  ]
+}

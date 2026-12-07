@@ -1,0 +1,17 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":27775,"Description":"AS27775 - Telecommunicationcompany Suriname - TeleSur","CC":"SR","Users":295291,"Percent of CC Pop":91.85,"Percent of Internet":0.0071,"Samples":686006},
+{"rank":2,"AS":52398,"Description":"AS52398 - Digicel Suriname NV","CC":"SR","Users":55973,"Percent of CC Pop":17.41,"Percent of Internet":0.0013,"Samples":129541},
+{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"SR","Users":5439,"Percent of CC Pop":1.69,"Percent of Internet":0.0001,"Samples":12508},
+{"rank":4,"AS":265822,"Description":"AS265822 - PARBONET N.V.","CC":"SR","Users":1748,"Percent of CC Pop":0.54,"Percent of Internet":0.0000,"Samples":4077},
+{"rank":5,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"SR","Users":865,"Percent of CC Pop":0.27,"Percent of Internet":0.0000,"Samples":1398},
+{"rank":6,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"SR","Users":308,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":74},
+{"rank":7,"AS":263799,"Description":"AS263799 - CARIBBEAN COMMUNICATION SERVICES","CC":"SR","Users":81,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":50},
+{"rank":8,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"SR","Users":64,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":49},
+{"rank":9,"AS":203061,"Description":"itproximus - UAB code200","CC":"SR","Users":49,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":11}
+  ]
+}

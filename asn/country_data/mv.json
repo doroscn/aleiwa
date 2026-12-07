@@ -1,0 +1,21 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":7642,"Description":"DHIRAAGU-MV-AP - DHIVEHI RAAJJEYGE GULHUN PLC","CC":"MV","Users":210857,"Percent of CC Pop":54.89,"Percent of Internet":0.0051,"Samples":473730},
+{"rank":2,"AS":55944,"Description":"OOREDOO-MV - Ooredoo Maldives Plc","CC":"MV","Users":144774,"Percent of CC Pop":37.69,"Percent of Internet":0.0035,"Samples":325174},
+{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"MV","Users":6987,"Percent of CC Pop":1.82,"Percent of Internet":0.0002,"Samples":15510},
+{"rank":4,"AS":24016,"Description":"RaajjeOnline-AS - Focus Infocom Private Limited","CC":"MV","Users":5056,"Percent of CC Pop":1.32,"Percent of Internet":0.0001,"Samples":11377},
+{"rank":5,"AS":136238,"Description":"SATLINKPVTLTD-AS-AP - SatLink Pvt Ltd","CC":"MV","Users":3608,"Percent of CC Pop":0.94,"Percent of Internet":0.0001,"Samples":8076},
+{"rank":6,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"MV","Users":1416,"Percent of CC Pop":0.37,"Percent of Internet":0.0000,"Samples":3193},
+{"rank":7,"AS":139082,"Description":"SEPCL-AS-AP - Singha Estate Public Company Limited","CC":"MV","Users":289,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":515},
+{"rank":8,"AS":55256,"Description":"NETSKOPE - Netskope Inc","CC":"MV","Users":140,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":97},
+{"rank":9,"AS":137477,"Description":"VILLA-STC-AS-AP - Villa Shipping and Trading Company Pvt. Ltd.","CC":"MV","Users":114,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":67},
+{"rank":10,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"MV","Users":87,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":115},
+{"rank":11,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"MV","Users":86,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":36},
+{"rank":12,"AS":22363,"Description":"PHMGMT-AS1 - Powerhouse Management, Inc.","CC":"MV","Users":82,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":16},
+{"rank":13,"AS":54113,"Description":"FASTLY - Fastly, Inc.","CC":"MV","Users":72,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":16}
+  ]
+}

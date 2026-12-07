@@ -1,21 +1,20 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/11/2026",
+  "Date": "05/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":6752,"Description":"ANDORRA - ANDORRA TELECOM, S.A.U.","CC":"AD","Users":77402,"Percent of CC Pop":99.44,"Percent of Internet":0.0019,"Samples":155196},
-{"rank":2,"AS":137409,"Description":"GSLNETWORKS-AS-AP - GSL Networks Pty LTD","CC":"AD","Users":2387,"Percent of CC Pop":3.07,"Percent of Internet":0.0001,"Samples":4703},
-{"rank":3,"AS":209854,"Description":"Cyberzonehub - Cyberzone S.A.","CC":"AD","Users":1142,"Percent of CC Pop":1.47,"Percent of Internet":0.0000,"Samples":2294},
-{"rank":4,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"AD","Users":454,"Percent of CC Pop":0.58,"Percent of Internet":0.0000,"Samples":816},
-{"rank":5,"AS":62651,"Description":"NETPROTECT-DP - Strong Technology, LLC.","CC":"AD","Users":450,"Percent of CC Pop":0.58,"Percent of Internet":0.0000,"Samples":615},
-{"rank":6,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"AD","Users":356,"Percent of CC Pop":0.46,"Percent of Internet":0.0000,"Samples":32},
+{"rank":1,"AS":6752,"Description":"ANDORRA - ANDORRA TELECOM, S.A.U.","CC":"AD","Users":77512,"Percent of CC Pop":99.58,"Percent of Internet":0.0019,"Samples":149365},
+{"rank":2,"AS":137409,"Description":"GSLNETWORKS-AS-AP - GSL Networks Pty LTD","CC":"AD","Users":2427,"Percent of CC Pop":3.12,"Percent of Internet":0.0001,"Samples":4624},
+{"rank":3,"AS":209854,"Description":"Cyberzonehub - Cyberzone S.A.","CC":"AD","Users":1128,"Percent of CC Pop":1.45,"Percent of Internet":0.0000,"Samples":2205},
+{"rank":4,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"AD","Users":460,"Percent of CC Pop":0.59,"Percent of Internet":0.0000,"Samples":31},
+{"rank":5,"AS":62651,"Description":"NETPROTECT-DP - Strong Technology, LLC.","CC":"AD","Users":378,"Percent of CC Pop":0.49,"Percent of Internet":0.0000,"Samples":493},
+{"rank":6,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"AD","Users":374,"Percent of CC Pop":0.48,"Percent of Internet":0.0000,"Samples":620},
 {"rank":7,"AS":15169,"Description":"GOOGLE - Google LLC","CC":"AD","Users":287,"Percent of CC Pop":0.37,"Percent of Internet":0.0000,"Samples":20},
-{"rank":8,"AS":208172,"Description":"PV-HOSTED - Proton AG","CC":"AD","Users":171,"Percent of CC Pop":0.22,"Percent of Internet":0.0000,"Samples":58},
-{"rank":9,"AS":132372,"Description":"GBNETWORK-AS-AP - GB Network Solutions Sdn. Bhd.","CC":"AD","Users":124,"Percent of CC Pop":0.16,"Percent of Internet":0.0000,"Samples":23},
-{"rank":10,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"AD","Users":102,"Percent of CC Pop":0.13,"Percent of Internet":0.0000,"Samples":69},
-{"rank":11,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"AD","Users":97,"Percent of CC Pop":0.12,"Percent of Internet":0.0000,"Samples":95},
-{"rank":12,"AS":54113,"Description":"FASTLY - Fastly, Inc.","CC":"AD","Users":96,"Percent of CC Pop":0.12,"Percent of Internet":0.0000,"Samples":21},
-{"rank":13,"AS":9009,"Description":"M247 - M247 Europe SRL","CC":"AD","Users":80,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":52}
+{"rank":8,"AS":208172,"Description":"PV-HOSTED - Proton AG","CC":"AD","Users":175,"Percent of CC Pop":0.22,"Percent of Internet":0.0000,"Samples":63},
+{"rank":9,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"AD","Users":101,"Percent of CC Pop":0.13,"Percent of Internet":0.0000,"Samples":68},
+{"rank":10,"AS":54113,"Description":"FASTLY - Fastly, Inc.","CC":"AD","Users":100,"Percent of CC Pop":0.13,"Percent of Internet":0.0000,"Samples":20},
+{"rank":11,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"AD","Users":93,"Percent of CC Pop":0.12,"Percent of Internet":0.0000,"Samples":87},
+{"rank":12,"AS":9009,"Description":"M247 - M247 Europe SRL","CC":"AD","Users":82,"Percent of CC Pop":0.11,"Percent of Internet":0.0000,"Samples":53}
   ]
 }

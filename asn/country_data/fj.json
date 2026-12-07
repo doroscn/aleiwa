@@ -1,0 +1,24 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":38442,"Description":"VODAFONEFIJI-AS-FJ - Vodafone Fiji Limited","CC":"FJ","Users":352542,"Percent of CC Pop":69.28,"Percent of Internet":0.0084,"Samples":404281},
+{"rank":2,"AS":45355,"Description":"DIGICELPACIFIC-1-AP - Digicel Fiji Limited","CC":"FJ","Users":141676,"Percent of CC Pop":27.84,"Percent of Internet":0.0034,"Samples":161815},
+{"rank":3,"AS":4638,"Description":"IS-FJ-AS - Telecom Fiji Limited","CC":"FJ","Users":43950,"Percent of CC Pop":8.64,"Percent of Internet":0.0011,"Samples":50507},
+{"rank":4,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"FJ","Users":17583,"Percent of CC Pop":3.46,"Percent of Internet":0.0004,"Samples":20142},
+{"rank":5,"AS":45349,"Description":"TFL-AS-AP - Telecom Fiji Ltd","CC":"FJ","Users":2374,"Percent of CC Pop":0.47,"Percent of Internet":0.0001,"Samples":498},
+{"rank":6,"AS":24390,"Description":"USP-AS-AP - The University of the South Pacific","CC":"FJ","Users":871,"Percent of CC Pop":0.17,"Percent of Internet":0.0000,"Samples":886},
+{"rank":7,"AS":135647,"Description":"AFL-AS-AP - Airports Fiji Limited","CC":"FJ","Users":689,"Percent of CC Pop":0.14,"Percent of Internet":0.0000,"Samples":515},
+{"rank":8,"AS":136921,"Description":"FNU-AS-AP - Fiji National University","CC":"FJ","Users":617,"Percent of CC Pop":0.12,"Percent of Internet":0.0000,"Samples":409},
+{"rank":9,"AS":9241,"Description":"FINTEL-FJ - Fiji International Telecomunications Ltd","CC":"FJ","Users":404,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":234},
+{"rank":10,"AS":135409,"Description":"KBSPL-AS-AP - Kacific Broadband Satellites Pte Ltd","CC":"FJ","Users":388,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":200},
+{"rank":11,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"FJ","Users":316,"Percent of CC Pop":0.06,"Percent of Internet":0.0000,"Samples":37},
+{"rank":12,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"FJ","Users":238,"Percent of CC Pop":0.05,"Percent of Internet":0.0000,"Samples":159},
+{"rank":13,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"FJ","Users":163,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":56},
+{"rank":14,"AS":141470,"Description":"GOVNET-AS-AP - ITC Services","CC":"FJ","Users":158,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":35},
+{"rank":15,"AS":55256,"Description":"NETSKOPE - Netskope Inc","CC":"FJ","Users":127,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":20},
+{"rank":16,"AS":44444,"Description":"Forcepoint-Cloud-AS - Forcepoint UK Limited","CC":"FJ","Users":115,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":12}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":37057,"Description":"Vodacom Lesotho (Pty) Ltd - Vodacom Lesotho (Pty) Ltd","CC":"LS","Users":394294,"Percent of CC Pop":53.78,"Percent of Internet":0.0094,"Samples":131794},
+{"rank":2,"AS":33567,"Description":"Econet Telecom Lesotho (PTY) LTD - Econet Telecom Lesotho (PTY) LTD","CC":"LS","Users":371336,"Percent of CC Pop":50.65,"Percent of Internet":0.0089,"Samples":124967},
+{"rank":3,"AS":33767,"Description":"Econet Telecom Lesotho (PTY) LTD - Econet Telecom Lesotho (PTY) LTD","CC":"LS","Users":64981,"Percent of CC Pop":8.86,"Percent of Internet":0.0016,"Samples":16924},
+{"rank":4,"AS":37642,"Description":"Comnet Pty Ltd - Comnet Pty Ltd","CC":"LS","Users":10921,"Percent of CC Pop":1.49,"Percent of Internet":0.0003,"Samples":3553},
+{"rank":5,"AS":37434,"Description":"","CC":"LS","Users":10522,"Percent of CC Pop":1.44,"Percent of Internet":0.0003,"Samples":463},
+{"rank":6,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"LS","Users":8071,"Percent of CC Pop":1.10,"Percent of Internet":0.0002,"Samples":2754},
+{"rank":7,"AS":327750,"Description":"JENNY INTERNET (PTY) LTD - JENNY INTERNET (PTY) LTD","CC":"LS","Users":6924,"Percent of CC Pop":0.94,"Percent of Internet":0.0002,"Samples":2275},
+{"rank":8,"AS":328567,"Description":"LEC Communications (Pty) Ltd - LEC Communications (Pty) Ltd","CC":"LS","Users":2929,"Percent of CC Pop":0.40,"Percent of Internet":0.0001,"Samples":729},
+{"rank":9,"AS":25695,"Description":"Leo (PTY) LTD - Leo (PTY) LTD","CC":"LS","Users":2329,"Percent of CC Pop":0.32,"Percent of Internet":0.0001,"Samples":569},
+{"rank":10,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"LS","Users":1610,"Percent of CC Pop":0.22,"Percent of Internet":0.0000,"Samples":61}
+  ]
+}

@@ -1,20 +1,20 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/11/2026",
+  "Date": "05/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":3215,"Description":"AS3215 - Orange S.A.","CC":"GF","Users":69095,"Percent of CC Pop":42.06,"Percent of Internet":0.0017,"Samples":95335},
-{"rank":2,"AS":20776,"Description":"OUTREMER-AS - Outremer Telecom SAS","CC":"GF","Users":55435,"Percent of CC Pop":33.75,"Percent of Internet":0.0013,"Samples":74564},
-{"rank":3,"AS":21351,"Description":"CANALPLUSTELECOM - Canal + Telecom SAS","CC":"GF","Users":35393,"Percent of CC Pop":21.54,"Percent of Internet":0.0008,"Samples":46397},
-{"rank":4,"AS":48252,"Description":"DIGICELFWI - DIGICEL ANTILLES FRANCAISES GUYANE SA","CC":"GF","Users":15179,"Percent of CC Pop":9.24,"Percent of Internet":0.0004,"Samples":20512},
-{"rank":5,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"GF","Users":13128,"Percent of CC Pop":7.99,"Percent of Internet":0.0003,"Samples":17589},
-{"rank":6,"AS":263175,"Description":"AS263175 - GUYACOM","CC":"GF","Users":1768,"Percent of CC Pop":1.08,"Percent of Internet":0.0000,"Samples":2128},
-{"rank":7,"AS":51110,"Description":"idomtechnologies-as - Idom Technologies SAS","CC":"GF","Users":993,"Percent of CC Pop":0.60,"Percent of Internet":0.0000,"Samples":1155},
-{"rank":8,"AS":16028,"Description":"UNSPECIFIED - Orange S.A.","CC":"GF","Users":858,"Percent of CC Pop":0.52,"Percent of Internet":0.0000,"Samples":941},
-{"rank":9,"AS":33392,"Description":"DAUPHIN-TELECOM - Dauphin Telecom","CC":"GF","Users":236,"Percent of CC Pop":0.14,"Percent of Internet":0.0000,"Samples":109},
-{"rank":10,"AS":27806,"Description":"AS27806 - WAYSCOM","CC":"GF","Users":233,"Percent of CC Pop":0.14,"Percent of Internet":0.0000,"Samples":28},
-{"rank":11,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"GF","Users":135,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":39},
-{"rank":12,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"GF","Users":114,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":15}
+{"rank":1,"AS":3215,"Description":"AS3215 - Orange S.A.","CC":"GF","Users":68748,"Percent of CC Pop":41.85,"Percent of Internet":0.0016,"Samples":97506},
+{"rank":2,"AS":20776,"Description":"OUTREMER-AS - Outremer Telecom SAS","CC":"GF","Users":54568,"Percent of CC Pop":33.22,"Percent of Internet":0.0013,"Samples":73615},
+{"rank":3,"AS":21351,"Description":"CANALPLUSTELECOM - Canal + Telecom SAS","CC":"GF","Users":33796,"Percent of CC Pop":20.57,"Percent of Internet":0.0008,"Samples":44413},
+{"rank":4,"AS":48252,"Description":"DIGICELFWI - DIGICEL ANTILLES FRANCAISES GUYANE SA","CC":"GF","Users":14797,"Percent of CC Pop":9.01,"Percent of Internet":0.0004,"Samples":20111},
+{"rank":5,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"GF","Users":12799,"Percent of CC Pop":7.79,"Percent of Internet":0.0003,"Samples":17143},
+{"rank":6,"AS":263175,"Description":"AS263175 - GUYACOM","CC":"GF","Users":1716,"Percent of CC Pop":1.04,"Percent of Internet":0.0000,"Samples":2080},
+{"rank":7,"AS":51110,"Description":"idomtechnologies-as - Idom Technologies SAS","CC":"GF","Users":1011,"Percent of CC Pop":0.62,"Percent of Internet":0.0000,"Samples":1139},
+{"rank":8,"AS":16028,"Description":"UNSPECIFIED - Orange S.A.","CC":"GF","Users":863,"Percent of CC Pop":0.53,"Percent of Internet":0.0000,"Samples":941},
+{"rank":9,"AS":27806,"Description":"AS27806 - WAYSCOM","CC":"GF","Users":233,"Percent of CC Pop":0.14,"Percent of Internet":0.0000,"Samples":28},
+{"rank":10,"AS":33392,"Description":"DAUPHIN-TELECOM - Dauphin Telecom","CC":"GF","Users":232,"Percent of CC Pop":0.14,"Percent of Internet":0.0000,"Samples":108},
+{"rank":11,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"GF","Users":124,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":36},
+{"rank":12,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"GF","Users":114,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":14}
   ]
 }

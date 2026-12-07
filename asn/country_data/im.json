@@ -1,0 +1,23 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":13122,"Description":"MANX-AS - Manx Telecom Trading Ltd","CC":"IM","Users":30003,"Percent of CC Pop":64.15,"Percent of Internet":0.0007,"Samples":130760},
+{"rank":2,"AS":8680,"Description":"SURE-International-Limited - Sure (Guernsey) Limited","CC":"IM","Users":10591,"Percent of CC Pop":22.65,"Percent of Internet":0.0003,"Samples":46553},
+{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"IM","Users":2949,"Percent of CC Pop":6.31,"Percent of Internet":0.0001,"Samples":12504},
+{"rank":4,"AS":42455,"Description":"Wi-Manx-AS - ELITE GROUP.IM LIMITED","CC":"IM","Users":2454,"Percent of CC Pop":5.25,"Percent of Internet":0.0001,"Samples":10544},
+{"rank":5,"AS":13173,"Description":"FORESHORE-AS - Foreshore Limited","CC":"IM","Users":313,"Percent of CC Pop":0.67,"Percent of Internet":0.0000,"Samples":984},
+{"rank":6,"AS":15766,"Description":"DOMICILIUM-AS - Domicilium (IOM) Limited","CC":"IM","Users":270,"Percent of CC Pop":0.58,"Percent of Internet":0.0000,"Samples":1077},
+{"rank":7,"AS":24851,"Description":"UK-NETCETERA - Netcetera Ltd.","CC":"IM","Users":247,"Percent of CC Pop":0.53,"Percent of Internet":0.0000,"Samples":176},
+{"rank":8,"AS":201898,"Description":"AS-BLUEWAVE - BlueWave Communications Limited","CC":"IM","Users":225,"Percent of CC Pop":0.48,"Percent of Internet":0.0000,"Samples":801},
+{"rank":9,"AS":62240,"Description":"Clouvider - Clouvider Limited","CC":"IM","Users":169,"Percent of CC Pop":0.36,"Percent of Internet":0.0000,"Samples":552},
+{"rank":10,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"IM","Users":143,"Percent of CC Pop":0.31,"Percent of Internet":0.0000,"Samples":391},
+{"rank":11,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"IM","Users":69,"Percent of CC Pop":0.15,"Percent of Internet":0.0000,"Samples":205},
+{"rank":12,"AS":212873,"Description":"Hobarton - Hobarton Limited","CC":"IM","Users":63,"Percent of CC Pop":0.13,"Percent of Internet":0.0000,"Samples":74},
+{"rank":13,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"IM","Users":40,"Percent of CC Pop":0.09,"Percent of Internet":0.0000,"Samples":87},
+{"rank":14,"AS":9009,"Description":"M247 - M247 Europe SRL","CC":"IM","Users":36,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":78},
+{"rank":15,"AS":207990,"Description":"HR-CUSTOMER - HostRoyale Technologies Pvt Ltd","CC":"IM","Users":33,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":11}
+  ]
+}

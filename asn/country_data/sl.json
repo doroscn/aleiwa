@@ -1,0 +1,25 @@
+{
+ "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "05/12/2026",
+  "Window": "120 Days",
+ "Data": [
+{"rank":1,"AS":36988,"Description":"Africell Sierra Leone Limited - Africell Sierra Leone Limited","CC":"SL","Users":866900,"Percent of CC Pop":59.38,"Percent of Internet":0.0208,"Samples":1558302},
+{"rank":2,"AS":37164,"Description":"Orange (SL) Limited - Orange (SL) Limited","CC":"SL","Users":568800,"Percent of CC Pop":38.96,"Percent of Internet":0.0136,"Samples":1048500},
+{"rank":3,"AS":328297,"Description":"QCell (SL) Limited - QCell (SL) Limited","CC":"SL","Users":292791,"Percent of CC Pop":20.05,"Percent of Internet":0.0070,"Samples":526352},
+{"rank":4,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"SL","Users":40276,"Percent of CC Pop":2.76,"Percent of Internet":0.0010,"Samples":70711},
+{"rank":5,"AS":328581,"Description":"Fiber One (SL) LIMITED - Fiber One (SL) LIMITED","CC":"SL","Users":15951,"Percent of CC Pop":1.09,"Percent of Internet":0.0004,"Samples":27922},
+{"rank":6,"AS":329561,"Description":"SMART TELECOM LIMITED - SMART TELECOM LIMITED","CC":"SL","Users":8954,"Percent of CC Pop":0.61,"Percent of Internet":0.0002,"Samples":15851},
+{"rank":7,"AS":209049,"Description":"MICHCOM - MICHCOM LIMITED","CC":"SL","Users":8586,"Percent of CC Pop":0.59,"Percent of Internet":0.0002,"Samples":14661},
+{"rank":8,"AS":329109,"Description":"Zoodlabs(SL) Limited - Zoodlabs(SL) Limited","CC":"SL","Users":4029,"Percent of CC Pop":0.28,"Percent of Internet":0.0001,"Samples":6881},
+{"rank":9,"AS":37449,"Description":"ONLIME SL LIMITED - ONLIME SL LIMITED","CC":"SL","Users":2344,"Percent of CC Pop":0.16,"Percent of Internet":0.0001,"Samples":3945},
+{"rank":10,"AS":37208,"Description":"Afcom (SL) Limited - Afcom (SL) Limited","CC":"SL","Users":1625,"Percent of CC Pop":0.11,"Percent of Internet":0.0000,"Samples":2545},
+{"rank":11,"AS":327990,"Description":"AI NETWORKS LIMITED - AI NETWORKS LIMITED","CC":"SL","Users":1397,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":2294},
+{"rank":12,"AS":328258,"Description":"Zen Internet Company (SL) Limited - Zen Internet Company (SL) Limited","CC":"SL","Users":1368,"Percent of CC Pop":0.09,"Percent of Internet":0.0000,"Samples":2393},
+{"rank":13,"AS":328236,"Description":"PCS Holdings Limited - PCS Holdings Limited","CC":"SL","Users":1003,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":1372},
+{"rank":14,"AS":37723,"Description":"Cajutel (SL) Sarl Limited - Cajutel (SL) Sarl Limited","CC":"SL","Users":722,"Percent of CC Pop":0.05,"Percent of Internet":0.0000,"Samples":1107},
+{"rank":15,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"SL","Users":171,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":195},
+{"rank":16,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"SL","Users":135,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":31},
+{"rank":17,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"SL","Users":61,"Percent of CC Pop":0.00,"Percent of Internet":0.0000,"Samples":10}
+  ]
+}

@@ -1,10 +1,10 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/11/2026",
+  "Date": "05/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":398821,"Description":"","CC":"MS","Users":2329,"Percent of CC Pop":84.85,"Percent of Internet":0.0001,"Samples":252},
-{"rank":2,"AS":14593,"Description":"","CC":"MS","Users":2050,"Percent of CC Pop":74.68,"Percent of Internet":0.0000,"Samples":12}
+{"rank":1,"AS":398821,"Description":"GOM-DITES-AS-01 - Government of Montserrat","CC":"MS","Users":2326,"Percent of CC Pop":84.74,"Percent of Internet":0.0001,"Samples":248},
+{"rank":2,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"MS","Users":2050,"Percent of CC Pop":74.68,"Percent of Internet":0.0000,"Samples":12}
   ]
 }

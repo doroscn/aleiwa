@@ -1,18 +1,18 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/11/2026",
+  "Date": "05/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":15344,"Description":"","CC":"LC","Users":68590,"Percent of CC Pop":63.94,"Percent of Internet":0.0016,"Samples":199619},
-{"rank":2,"AS":33582,"Description":"","CC":"LC","Users":29421,"Percent of CC Pop":27.42,"Percent of Internet":0.0007,"Samples":85135},
-{"rank":3,"AS":14813,"Description":"","CC":"LC","Users":10963,"Percent of CC Pop":10.22,"Percent of Internet":0.0003,"Samples":32297},
-{"rank":4,"AS":395561,"Description":"","CC":"LC","Users":267,"Percent of CC Pop":0.25,"Percent of Internet":0.0000,"Samples":614},
-{"rank":5,"AS":14593,"Description":"","CC":"LC","Users":208,"Percent of CC Pop":0.19,"Percent of Internet":0.0000,"Samples":252},
-{"rank":6,"AS":397961,"Description":"","CC":"LC","Users":100,"Percent of CC Pop":0.09,"Percent of Internet":0.0000,"Samples":35},
-{"rank":7,"AS":13335,"Description":"","CC":"LC","Users":78,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":107},
-{"rank":8,"AS":212238,"Description":"","CC":"LC","Users":76,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":32},
-{"rank":9,"AS":36183,"Description":"","CC":"LC","Users":71,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":51},
-{"rank":10,"AS":54113,"Description":"","CC":"LC","Users":68,"Percent of CC Pop":0.06,"Percent of Internet":0.0000,"Samples":25}
+{"rank":1,"AS":15344,"Description":"ASN15344-SLU - Karib Cable","CC":"LC","Users":68881,"Percent of CC Pop":64.21,"Percent of Internet":0.0017,"Samples":196246},
+{"rank":2,"AS":33582,"Description":"DIGICEL-OECS - Digicel St.Lucia Ltd","CC":"LC","Users":29309,"Percent of CC Pop":27.32,"Percent of Internet":0.0007,"Samples":82893},
+{"rank":3,"AS":14813,"Description":"BB-COLUMBUS - Columbus Telecommunications (Barbados) Limited","CC":"LC","Users":10856,"Percent of CC Pop":10.12,"Percent of Internet":0.0003,"Samples":31332},
+{"rank":4,"AS":395561,"Description":"DIGICEL-GRENADA - Digicel St.Lucia Ltd","CC":"LC","Users":297,"Percent of CC Pop":0.28,"Percent of Internet":0.0000,"Samples":703},
+{"rank":5,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"LC","Users":216,"Percent of CC Pop":0.20,"Percent of Internet":0.0000,"Samples":245},
+{"rank":6,"AS":397961,"Description":"GOVERNMENT-OF-SAINT-LUCIA - Government Information Technology Services Limited","CC":"LC","Users":99,"Percent of CC Pop":0.09,"Percent of Internet":0.0000,"Samples":35},
+{"rank":7,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"LC","Users":78,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":107},
+{"rank":8,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"LC","Users":76,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":32},
+{"rank":9,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"LC","Users":71,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":54},
+{"rank":10,"AS":54113,"Description":"FASTLY - Fastly, Inc.","CC":"LC","Users":65,"Percent of CC Pop":0.06,"Percent of Internet":0.0000,"Samples":26}
   ]
 }

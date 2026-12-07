@@ -1,12 +1,12 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "29/11/2026",
+  "Date": "05/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":9751,"Description":"ASTCA-AS-AP - AMERICAN SAMOA TELECOMMUNICATIONS AUTHORITY","CC":"AS","Users":17722,"Percent of CC Pop":58.38,"Percent of Internet":0.0004,"Samples":73001},
-{"rank":2,"AS":23657,"Description":"BLUESKY-AS-AP - Blue Sky Communications","CC":"AS","Users":4791,"Percent of CC Pop":15.78,"Percent of Internet":0.0001,"Samples":19408},
-{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"AS","Users":942,"Percent of CC Pop":3.10,"Percent of Internet":0.0000,"Samples":3889},
-{"rank":4,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"AS","Users":54,"Percent of CC Pop":0.18,"Percent of Internet":0.0000,"Samples":35}
+{"rank":1,"AS":9751,"Description":"ASTCA-AS-AP - AMERICAN SAMOA TELECOMMUNICATIONS AUTHORITY","CC":"AS","Users":17779,"Percent of CC Pop":58.57,"Percent of Internet":0.0004,"Samples":70466},
+{"rank":2,"AS":23657,"Description":"BLUESKY-AS-AP - Blue Sky Communications","CC":"AS","Users":4743,"Percent of CC Pop":15.63,"Percent of Internet":0.0001,"Samples":18465},
+{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"AS","Users":928,"Percent of CC Pop":3.06,"Percent of Internet":0.0000,"Samples":3680},
+{"rank":4,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"AS","Users":52,"Percent of CC Pop":0.17,"Percent of Internet":0.0000,"Samples":39}
   ]
 }
