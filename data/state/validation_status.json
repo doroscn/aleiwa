@@ -72,12 +72,6 @@
     "index": 81
   },
   {
-    "country_id": "ck",
-    "checked_at": "2026-09-09T18:58:13Z",
-    "ip_availability_ratio%": 100.00,
-    "index": 46
-  },
-  {
     "country_id": "cr",
     "checked_at": "2026-09-10T03:49:06Z",
     "ip_availability_ratio%": 52.63,
@@ -1318,5 +1312,11 @@
     "checked_at": "2026-12-09T23:01:17Z",
     "ip_availability_ratio%": 94.12,
     "index": 4
+  },
+  {
+    "country_id": "ck",
+    "checked_at": "2026-12-10T06:00:56Z",
+    "ip_availability_ratio%": 100.00,
+    "index": 46
   }
 ]
