@@ -10,7 +10,7 @@
     "error": "",
     "dnssec": true,
     "reliability": 1,
-    "checked_at": "2026-09-10T12:39:24Z",
+    "checked_at": "2026-12-11T07:52:35Z",
     "created_at": "2021-09-25T16:33:58.623029Z",
     "available": false
   },
@@ -25,7 +25,7 @@
     "error": "",
     "dnssec": false,
     "reliability": 1,
-    "checked_at": "2026-09-10T12:39:24Z",
+    "checked_at": "2026-12-11T07:52:35Z",
     "created_at": "2026-03-10T09:23:23.137243Z",
     "available": true
   },
@@ -40,7 +40,7 @@
     "error": "",
     "dnssec": false,
     "reliability": 1,
-    "checked_at": "2026-09-10T12:39:24Z",
+    "checked_at": "2026-12-11T07:52:35Z",
     "created_at": "2026-03-10T09:24:20.188713Z",
     "available": true
   },
@@ -55,9 +55,9 @@
     "error": "",
     "dnssec": false,
     "reliability": 1,
-    "checked_at": "2026-09-10T12:39:24Z",
+    "checked_at": "2026-12-11T07:52:35Z",
     "created_at": "2026-03-10T09:24:25.888448Z",
-    "available": true
+    "available": false
   },
   {
     "ip": "69.80.39.55",
@@ -70,7 +70,7 @@
     "error": "",
     "dnssec": false,
     "reliability": 1,
-    "checked_at": "2026-09-10T12:39:24Z",
+    "checked_at": "2026-12-11T07:52:35Z",
     "created_at": "2026-03-10T09:24:25.888448Z",
     "available": false
   }
