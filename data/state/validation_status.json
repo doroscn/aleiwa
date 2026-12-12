@@ -78,12 +78,6 @@
     "index": 82
   },
   {
-    "country_id": "cy",
-    "checked_at": "2026-09-11T18:54:23Z",
-    "ip_availability_ratio%": 66.25,
-    "index": 50
-  },
-  {
     "country_id": "gy",
     "checked_at": "2026-09-12T03:49:05Z",
     "ip_availability_ratio%": 100.00,
@@ -1318,5 +1312,11 @@
     "checked_at": "2026-12-11T14:14:25Z",
     "ip_availability_ratio%": 85.71,
     "index": 49
+  },
+  {
+    "country_id": "cy",
+    "checked_at": "2026-12-12T01:05:28Z",
+    "ip_availability_ratio%": 72.50,
+    "index": 50
   }
 ]
