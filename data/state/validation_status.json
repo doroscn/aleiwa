@@ -30,12 +30,6 @@
     "index": 95
   },
   {
-    "country_id": "hk",
-    "checked_at": "2026-09-17T12:59:53Z",
-    "ip_availability_ratio%": 48.78,
-    "index": 88
-  },
-  {
     "country_id": "hu",
     "checked_at": "2026-09-17T19:26:56Z",
     "ip_availability_ratio%": 67.62,
@@ -1318,5 +1312,11 @@
     "checked_at": "2026-12-19T19:27:12Z",
     "ip_availability_ratio%": 64.58,
     "index": 87
+  },
+  {
+    "country_id": "hk",
+    "checked_at": "2026-12-20T04:13:03Z",
+    "ip_availability_ratio%": 46.68,
+    "index": 88
   }
 ]
