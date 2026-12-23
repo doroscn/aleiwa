@@ -24,12 +24,6 @@
     "index": 83
   },
   {
-    "country_id": "jp",
-    "checked_at": "2026-09-20T12:49:07Z",
-    "ip_availability_ratio%": 36.58,
-    "index": 99
-  },
-  {
     "country_id": "jo",
     "checked_at": "2026-09-20T18:24:23Z",
     "ip_availability_ratio%": 57.69,
@@ -1318,5 +1312,11 @@
     "checked_at": "2026-12-22T21:11:37Z",
     "ip_availability_ratio%": 64.71,
     "index": 98
+  },
+  {
+    "country_id": "jp",
+    "checked_at": "2026-12-23T05:20:38Z",
+    "ip_availability_ratio%": 35.19,
+    "index": 99
   }
 ]
