@@ -24,12 +24,6 @@
     "index": 83
   },
   {
-    "country_id": "kz",
-    "checked_at": "2026-09-21T04:04:22Z",
-    "ip_availability_ratio%": 82.61,
-    "index": 101
-  },
-  {
     "country_id": "ke",
     "checked_at": "2026-09-21T14:47:49Z",
     "ip_availability_ratio%": 70.99,
@@ -1318,5 +1312,11 @@
     "checked_at": "2026-12-23T15:27:35Z",
     "ip_availability_ratio%": 61.54,
     "index": 100
+  },
+  {
+    "country_id": "kz",
+    "checked_at": "2026-12-23T20:59:21Z",
+    "ip_availability_ratio%": 82.61,
+    "index": 101
   }
 ]
