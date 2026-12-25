@@ -60,12 +60,6 @@
     "index": 211
   },
   {
-    "country_id": "kg",
-    "checked_at": "2026-09-25T04:07:42Z",
-    "ip_availability_ratio%": 84.93,
-    "index": 107
-  },
-  {
     "country_id": "la",
     "checked_at": "2026-09-25T13:12:39Z",
     "ip_availability_ratio%": 100.00,
@@ -1318,5 +1312,11 @@
     "checked_at": "2026-12-24T20:57:54Z",
     "ip_availability_ratio%": 59.47,
     "index": 105
+  },
+  {
+    "country_id": "kg",
+    "checked_at": "2026-12-25T05:09:21Z",
+    "ip_availability_ratio%": 84.93,
+    "index": 107
   }
 ]
