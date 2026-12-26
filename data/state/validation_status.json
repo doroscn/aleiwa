@@ -24,12 +24,6 @@
     "index": 83
   },
   {
-    "country_id": "ms",
-    "checked_at": "2026-09-22T04:01:36Z",
-    "ip_availability_ratio%": 0.00,
-    "index": 135
-  },
-  {
     "country_id": "nu",
     "checked_at": "2026-09-22T13:02:10Z",
     "ip_availability_ratio%": 0.00,
@@ -1318,5 +1312,11 @@
     "checked_at": "2026-12-26T14:38:32Z",
     "ip_availability_ratio%": 49.53,
     "index": 110
+  },
+  {
+    "country_id": "ms",
+    "checked_at": "2026-12-26T19:50:44Z",
+    "ip_availability_ratio%": 0.00,
+    "index": 135
   }
 ]
