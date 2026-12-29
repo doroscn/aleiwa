@@ -42,12 +42,6 @@
     "index": 211
   },
   {
-    "country_id": "lt",
-    "checked_at": "2026-09-28T21:29:35Z",
-    "ip_availability_ratio%": 76.61,
-    "index": 115
-  },
-  {
     "country_id": "lu",
     "checked_at": "2026-09-29T04:58:11Z",
     "ip_availability_ratio%": 61.90,
@@ -1318,5 +1312,11 @@
     "checked_at": "2026-12-28T18:28:36Z",
     "ip_availability_ratio%": 100.00,
     "index": 114
+  },
+  {
+    "country_id": "lt",
+    "checked_at": "2026-12-29T00:22:59Z",
+    "ip_availability_ratio%": 74.27,
+    "index": 115
   }
 ]
