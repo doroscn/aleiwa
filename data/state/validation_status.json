@@ -30,12 +30,6 @@
     "index": 211
   },
   {
-    "country_id": "ml",
-    "checked_at": "2026-10-01T20:42:57Z",
-    "ip_availability_ratio%": 66.67,
-    "index": 123
-  },
-  {
     "country_id": "mt",
     "checked_at": "2026-10-02T04:47:16Z",
     "ip_availability_ratio%": 77.78,
@@ -1318,5 +1312,11 @@
     "checked_at": "2027-01-01T16:18:35Z",
     "ip_availability_ratio%": 45.65,
     "index": 150
+  },
+  {
+    "country_id": "ml",
+    "checked_at": "2027-01-01T21:54:21Z",
+    "ip_availability_ratio%": 66.67,
+    "index": 123
   }
 ]
