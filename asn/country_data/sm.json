@@ -1,14 +1,14 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "05/12/2026",
+  "Date": "30/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":15433,"Description":"Tism - Telecom Italia San Marino S.p.A","CC":"SM","Users":16826,"Percent of CC Pop":90.16,"Percent of Internet":0.0004,"Samples":49925},
-{"rank":2,"AS":196874,"Description":"TELENET-RSM - Telenet S.r.l.","CC":"SM","Users":1566,"Percent of CC Pop":8.39,"Percent of Internet":0.0000,"Samples":4567},
-{"rank":3,"AS":213557,"Description":"Underscore - Underscore S.r.l.","CC":"SM","Users":307,"Percent of CC Pop":1.65,"Percent of Internet":0.0000,"Samples":59},
-{"rank":4,"AS":212841,"Description":"SM-AASS - A.A.S.S. Azienda Autonoma di Stato per i Servizi Pubblici","CC":"SM","Users":107,"Percent of CC Pop":0.57,"Percent of Internet":0.0000,"Samples":75},
-{"rank":5,"AS":39759,"Description":"Passepartout - Passepartout s.p.a.","CC":"SM","Users":77,"Percent of CC Pop":0.41,"Percent of Internet":0.0000,"Samples":12},
-{"rank":6,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"SM","Users":39,"Percent of CC Pop":0.21,"Percent of Internet":0.0000,"Samples":17}
+{"rank":1,"AS":15433,"Description":"Tism - Telecom Italia San Marino S.p.A","CC":"SM","Users":16939,"Percent of CC Pop":90.77,"Percent of Internet":0.0004,"Samples":46597},
+{"rank":2,"AS":196874,"Description":"TELENET-RSM - Telenet S.r.l.","CC":"SM","Users":1463,"Percent of CC Pop":7.84,"Percent of Internet":0.0000,"Samples":3940},
+{"rank":3,"AS":213557,"Description":"Underscore - Underscore S.r.l.","CC":"SM","Users":383,"Percent of CC Pop":2.05,"Percent of Internet":0.0000,"Samples":52},
+{"rank":4,"AS":39759,"Description":"Passepartout - Passepartout s.p.a.","CC":"SM","Users":114,"Percent of CC Pop":0.61,"Percent of Internet":0.0000,"Samples":19},
+{"rank":5,"AS":212841,"Description":"SM-AASS - A.A.S.S. Azienda Autonoma di Stato per i Servizi Pubblici","CC":"SM","Users":68,"Percent of CC Pop":0.36,"Percent of Internet":0.0000,"Samples":32},
+{"rank":6,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"SM","Users":49,"Percent of CC Pop":0.26,"Percent of Internet":0.0000,"Samples":16}
   ]
 }

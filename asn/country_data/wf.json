@@ -1,11 +1,11 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "05/12/2026",
+  "Date": "30/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":45879,"Description":"OWF-AS-AP - Orange Wallis & Futuna","CC":"WF","Users":3651,"Percent of CC Pop":59.07,"Percent of Internet":0.0001,"Samples":11924},
-{"rank":2,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"WF","Users":2565,"Percent of CC Pop":41.50,"Percent of Internet":0.0001,"Samples":8592},
+{"rank":1,"AS":45879,"Description":"OWF-AS-AP - Orange Wallis & Futuna","CC":"WF","Users":3936,"Percent of CC Pop":63.68,"Percent of Internet":0.0001,"Samples":13352},
+{"rank":2,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"WF","Users":2278,"Percent of CC Pop":36.85,"Percent of Internet":0.0001,"Samples":7599},
 {"rank":3,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"WF","Users":116,"Percent of CC Pop":1.88,"Percent of Internet":0.0000,"Samples":40}
   ]
 }

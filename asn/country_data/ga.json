@@ -1,23 +1,21 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "05/12/2026",
+  "Date": "30/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":16058,"Description":"Gabon Telecom / Office of Posts and Telecommunications of Gabon - Gabon Telecom / Office of Posts and Telecommunications of Gabon","CC":"GA","Users":720517,"Percent of CC Pop":59.49,"Percent of Internet":0.0173,"Samples":417444},
-{"rank":2,"AS":36924,"Description":"GVA Cote d'Ivoire SAS - GVA Cote d'Ivoire SAS","CC":"GA","Users":433897,"Percent of CC Pop":35.82,"Percent of Internet":0.0104,"Samples":225414},
-{"rank":3,"AS":37616,"Description":"Airtel Gabon S.A - Airtel Gabon S.A","CC":"GA","Users":187245,"Percent of CC Pop":15.46,"Percent of Internet":0.0045,"Samples":123197},
-{"rank":4,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"GA","Users":61759,"Percent of CC Pop":5.10,"Percent of Internet":0.0015,"Samples":25708},
-{"rank":5,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"GA","Users":13365,"Percent of CC Pop":1.10,"Percent of Internet":0.0003,"Samples":6209},
-{"rank":6,"AS":327708,"Description":"Airtel Rwanda Ltd - Airtel Rwanda Ltd","CC":"GA","Users":12246,"Percent of CC Pop":1.01,"Percent of Internet":0.0003,"Samples":841},
-{"rank":7,"AS":37582,"Description":"Agence Nationale des Infrastructures Numeriques et des Frequences (ANINF) - Agence Nationale des Infrastructures Numeriques et des Frequences (ANINF)","CC":"GA","Users":3634,"Percent of CC Pop":0.30,"Percent of Internet":0.0001,"Samples":1724},
-{"rank":8,"AS":37440,"Description":"Airtel Malawi Ltd - Airtel Malawi Ltd","CC":"GA","Users":3587,"Percent of CC Pop":0.30,"Percent of Internet":0.0001,"Samples":47},
-{"rank":9,"AS":328304,"Description":"Waka - Waka","CC":"GA","Users":2257,"Percent of CC Pop":0.19,"Percent of Internet":0.0001,"Samples":847},
-{"rank":10,"AS":15169,"Description":"GOOGLE - Google LLC","CC":"GA","Users":1266,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":50},
-{"rank":11,"AS":329118,"Description":"AXIONE Gabon SA - AXIONE Gabon SA","CC":"GA","Users":1182,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":308},
-{"rank":12,"AS":328429,"Description":"GENERAL BUSINESS MACHINES SA - GENERAL BUSINESS MACHINES SA","CC":"GA","Users":761,"Percent of CC Pop":0.06,"Percent of Internet":0.0000,"Samples":175},
-{"rank":13,"AS":327876,"Description":"Societe TLDC - Societe TLDC","CC":"GA","Users":493,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":67},
-{"rank":14,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"GA","Users":321,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":18},
-{"rank":15,"AS":9009,"Description":"M247 - M247 Europe SRL","CC":"GA","Users":308,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":26}
+{"rank":1,"AS":16058,"Description":"Gabon Telecom / Office of Posts and Telecommunications of Gabon - Gabon Telecom / Office of Posts and Telecommunications of Gabon","CC":"GA","Users":738376,"Percent of CC Pop":60.96,"Percent of Internet":0.0177,"Samples":517740},
+{"rank":2,"AS":36924,"Description":"GVA Cote d'Ivoire SAS - GVA Cote d'Ivoire SAS","CC":"GA","Users":387387,"Percent of CC Pop":31.98,"Percent of Internet":0.0093,"Samples":244486},
+{"rank":3,"AS":37616,"Description":"Airtel Gabon S.A - Airtel Gabon S.A","CC":"GA","Users":237109,"Percent of CC Pop":19.58,"Percent of Internet":0.0057,"Samples":177070},
+{"rank":4,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"GA","Users":52301,"Percent of CC Pop":4.32,"Percent of Internet":0.0013,"Samples":23015},
+{"rank":5,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"GA","Users":11140,"Percent of CC Pop":0.92,"Percent of Internet":0.0003,"Samples":6221},
+{"rank":6,"AS":37582,"Description":"Agence Nationale des Infrastructures Numeriques et des Frequences (ANINF) - Agence Nationale des Infrastructures Numeriques et des Frequences (ANINF)","CC":"GA","Users":2752,"Percent of CC Pop":0.23,"Percent of Internet":0.0001,"Samples":1571},
+{"rank":7,"AS":328304,"Description":"Waka - Waka","CC":"GA","Users":1751,"Percent of CC Pop":0.14,"Percent of Internet":0.0000,"Samples":877},
+{"rank":8,"AS":329118,"Description":"AXIONE Gabon SA - AXIONE Gabon SA","CC":"GA","Users":1007,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":347},
+{"rank":9,"AS":15169,"Description":"GOOGLE - Google LLC","CC":"GA","Users":747,"Percent of CC Pop":0.06,"Percent of Internet":0.0000,"Samples":122},
+{"rank":10,"AS":328429,"Description":"GENERAL BUSINESS MACHINES SA - GENERAL BUSINESS MACHINES SA","CC":"GA","Users":684,"Percent of CC Pop":0.06,"Percent of Internet":0.0000,"Samples":219},
+{"rank":11,"AS":327876,"Description":"Societe TLDC - Societe TLDC","CC":"GA","Users":406,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":85},
+{"rank":12,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"GA","Users":311,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":16},
+{"rank":13,"AS":9009,"Description":"M247 - M247 Europe SRL","CC":"GA","Users":270,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":16}
   ]
 }

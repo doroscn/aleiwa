@@ -1,21 +1,21 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "05/12/2026",
+  "Date": "30/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":10094,"Description":"UNN-BN - Unified National Networks","CC":"BN","Users":532391,"Percent of CC Pop":108.19,"Percent of Internet":0.0128,"Samples":774540},
-{"rank":2,"AS":10101,"Description":"SIMPUR-BN - UNN-BN","CC":"BN","Users":2951,"Percent of CC Pop":0.60,"Percent of Internet":0.0001,"Samples":3895},
+{"rank":1,"AS":10094,"Description":"UNN-BN - Unified National Networks","CC":"BN","Users":536785,"Percent of CC Pop":109.08,"Percent of Internet":0.0129,"Samples":791181},
+{"rank":2,"AS":10101,"Description":"SIMPUR-BN - UNN-BN","CC":"BN","Users":3050,"Percent of CC Pop":0.62,"Percent of Internet":0.0001,"Samples":3056},
 {"rank":3,"AS":45259,"Description":"BRUHAAS-BN - Bruhaas (B) Sdn Bhd","CC":"BN","Users":968,"Percent of CC Pop":0.20,"Percent of Internet":0.0000,"Samples":12},
-{"rank":4,"AS":133875,"Description":"BSPC-NON-AS-AP - Brunei Shell Petroleum Company Sdn Bhd","CC":"BN","Users":870,"Percent of CC Pop":0.18,"Percent of Internet":0.0000,"Samples":971},
-{"rank":5,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"BN","Users":708,"Percent of CC Pop":0.14,"Percent of Internet":0.0000,"Samples":935},
-{"rank":6,"AS":137409,"Description":"GSLNETWORKS-AS-AP - GSL Networks Pty LTD","CC":"BN","Users":476,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":593},
-{"rank":7,"AS":209854,"Description":"Cyberzonehub - Cyberzone S.A.","CC":"BN","Users":431,"Percent of CC Pop":0.09,"Percent of Internet":0.0000,"Samples":424},
-{"rank":8,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"BN","Users":276,"Percent of CC Pop":0.06,"Percent of Internet":0.0000,"Samples":167},
-{"rank":9,"AS":140952,"Description":"STL-AS-AP - Strong Technology, LLC","CC":"BN","Users":221,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":25},
-{"rank":10,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"BN","Users":163,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":38},
-{"rank":11,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"BN","Users":133,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":75},
-{"rank":12,"AS":9009,"Description":"M247 - M247 Europe SRL","CC":"BN","Users":106,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":10},
-{"rank":13,"AS":54113,"Description":"FASTLY - Fastly, Inc.","CC":"BN","Users":95,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":12}
+{"rank":4,"AS":133875,"Description":"BSPC-NON-AS-AP - Brunei Shell Petroleum Company Sdn Bhd","CC":"BN","Users":864,"Percent of CC Pop":0.18,"Percent of Internet":0.0000,"Samples":794},
+{"rank":5,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"BN","Users":722,"Percent of CC Pop":0.15,"Percent of Internet":0.0000,"Samples":931},
+{"rank":6,"AS":209854,"Description":"Cyberzonehub - Cyberzone S.A.","CC":"BN","Users":506,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":437},
+{"rank":7,"AS":137409,"Description":"GSLNETWORKS-AS-AP - GSL Networks Pty LTD","CC":"BN","Users":378,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":454},
+{"rank":8,"AS":140952,"Description":"STL-AS-AP - Strong Technology, LLC","CC":"BN","Users":204,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":29},
+{"rank":9,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"BN","Users":190,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":92},
+{"rank":10,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"BN","Users":173,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":34},
+{"rank":11,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"BN","Users":123,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":74},
+{"rank":12,"AS":9009,"Description":"M247 - M247 Europe SRL","CC":"BN","Users":108,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":12},
+{"rank":13,"AS":54113,"Description":"FASTLY - Fastly, Inc.","CC":"BN","Users":87,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":10}
   ]
 }

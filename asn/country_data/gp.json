@@ -1,22 +1,22 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "05/12/2026",
+  "Date": "30/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":3215,"Description":"AS3215 - Orange S.A.","CC":"GP","Users":72178,"Percent of CC Pop":32.80,"Percent of Internet":0.0017,"Samples":266343},
-{"rank":2,"AS":20776,"Description":"OUTREMER-AS - Outremer Telecom SAS","CC":"GP","Users":55265,"Percent of CC Pop":25.11,"Percent of Internet":0.0013,"Samples":195876},
-{"rank":3,"AS":21351,"Description":"CANALPLUSTELECOM - Canal + Telecom SAS","CC":"GP","Users":40882,"Percent of CC Pop":18.58,"Percent of Internet":0.0010,"Samples":145640},
-{"rank":4,"AS":16028,"Description":"UNSPECIFIED - Orange S.A.","CC":"GP","Users":26964,"Percent of CC Pop":12.25,"Percent of Internet":0.0006,"Samples":92873},
-{"rank":5,"AS":48252,"Description":"DIGICELFWI - DIGICEL ANTILLES FRANCAISES GUYANE SA","CC":"GP","Users":10057,"Percent of CC Pop":4.57,"Percent of Internet":0.0002,"Samples":36098},
-{"rank":6,"AS":51207,"Description":"FREEM - Free Mobile SAS","CC":"GP","Users":6910,"Percent of CC Pop":3.14,"Percent of Internet":0.0002,"Samples":24525},
-{"rank":7,"AS":33392,"Description":"DAUPHIN-TELECOM - Dauphin Telecom","CC":"GP","Users":3875,"Percent of CC Pop":1.76,"Percent of Internet":0.0001,"Samples":13035},
-{"rank":8,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"GP","Users":1632,"Percent of CC Pop":0.74,"Percent of Internet":0.0000,"Samples":5861},
-{"rank":9,"AS":21502,"Description":"ASN-NUMERICABLE - Societe Francaise Du Radiotelephone - SFR SA","CC":"GP","Users":1190,"Percent of CC Pop":0.54,"Percent of Internet":0.0000,"Samples":4045},
-{"rank":10,"AS":393894,"Description":"MSR-CABLE-TV - MSR PRIVATE CABLE TV","CC":"GP","Users":303,"Percent of CC Pop":0.14,"Percent of Internet":0.0000,"Samples":298},
-{"rank":11,"AS":51110,"Description":"idomtechnologies-as - Idom Technologies SAS","CC":"GP","Users":219,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":444},
+{"rank":1,"AS":3215,"Description":"AS3215 - Orange S.A.","CC":"GP","Users":80366,"Percent of CC Pop":36.52,"Percent of Internet":0.0019,"Samples":302476},
+{"rank":2,"AS":20776,"Description":"OUTREMER-AS - Outremer Telecom SAS","CC":"GP","Users":52627,"Percent of CC Pop":23.91,"Percent of Internet":0.0013,"Samples":197687},
+{"rank":3,"AS":21351,"Description":"CANALPLUSTELECOM - Canal + Telecom SAS","CC":"GP","Users":40025,"Percent of CC Pop":18.19,"Percent of Internet":0.0010,"Samples":150057},
+{"rank":4,"AS":16028,"Description":"UNSPECIFIED - Orange S.A.","CC":"GP","Users":23320,"Percent of CC Pop":10.60,"Percent of Internet":0.0006,"Samples":87487},
+{"rank":5,"AS":48252,"Description":"DIGICELFWI - DIGICEL ANTILLES FRANCAISES GUYANE SA","CC":"GP","Users":10759,"Percent of CC Pop":4.89,"Percent of Internet":0.0003,"Samples":40489},
+{"rank":6,"AS":51207,"Description":"FREEM - Free Mobile SAS","CC":"GP","Users":6316,"Percent of CC Pop":2.87,"Percent of Internet":0.0002,"Samples":23613},
+{"rank":7,"AS":33392,"Description":"DAUPHIN-TELECOM - Dauphin Telecom","CC":"GP","Users":2607,"Percent of CC Pop":1.18,"Percent of Internet":0.0001,"Samples":9581},
+{"rank":8,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"GP","Users":2026,"Percent of CC Pop":0.92,"Percent of Internet":0.0000,"Samples":7535},
+{"rank":9,"AS":21502,"Description":"ASN-NUMERICABLE - Societe Francaise Du Radiotelephone - SFR SA","CC":"GP","Users":845,"Percent of CC Pop":0.38,"Percent of Internet":0.0000,"Samples":2771},
+{"rank":10,"AS":393894,"Description":"MSR-CABLE-TV - MSR PRIVATE CABLE TV","CC":"GP","Users":434,"Percent of CC Pop":0.20,"Percent of Internet":0.0000,"Samples":274},
+{"rank":11,"AS":51110,"Description":"idomtechnologies-as - Idom Technologies SAS","CC":"GP","Users":273,"Percent of CC Pop":0.12,"Percent of Internet":0.0000,"Samples":601},
 {"rank":12,"AS":47798,"Description":"FR-MTVC - Martinique TV Cable SAS","CC":"GP","Users":124,"Percent of CC Pop":0.06,"Percent of Internet":0.0000,"Samples":120},
-{"rank":13,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"GP","Users":61,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":124},
-{"rank":14,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"GP","Users":46,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":60}
+{"rank":13,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"GP","Users":52,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":110},
+{"rank":14,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"GP","Users":50,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":63}
   ]
 }

@@ -1,20 +1,20 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "05/12/2026",
+  "Date": "30/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":29256,"Description":"INT-PDN-STE-AS - Syrian Telecommunication Private Closed Joint Stock Company","CC":"SY","Users":4840287,"Percent of CC Pop":71.99,"Percent of Internet":0.1160,"Samples":3442939},
-{"rank":2,"AS":48065,"Description":"Syriatel-AS - Syriatel Mobile Telecom","CC":"SY","Users":1578071,"Percent of CC Pop":23.47,"Percent of Internet":0.0378,"Samples":1114409},
-{"rank":3,"AS":216472,"Description":"HS-SYR - High Speed For Internet Services L.L.C","CC":"SY","Users":1206005,"Percent of CC Pop":17.94,"Percent of Internet":0.0289,"Samples":901830},
-{"rank":4,"AS":201550,"Description":"EXT-PDN-STE-AS - Syrian Telecommunication Private Closed Joint Stock Company","CC":"SY","Users":1147602,"Percent of CC Pop":17.07,"Percent of Internet":0.0275,"Samples":812581},
-{"rank":5,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"SY","Users":960631,"Percent of CC Pop":14.29,"Percent of Internet":0.0230,"Samples":687777},
-{"rank":6,"AS":214707,"Description":"Rcell - RCell LLC","CC":"SY","Users":650493,"Percent of CC Pop":9.67,"Percent of Internet":0.0156,"Samples":465021},
-{"rank":7,"AS":29386,"Description":"EXT-PDN-STE-AS - Syrian Telecommunication Private Closed Joint Stock Company","CC":"SY","Users":65621,"Percent of CC Pop":0.98,"Percent of Internet":0.0016,"Samples":36405},
-{"rank":8,"AS":203862,"Description":"FiberSpeed - Fiberspeed Ltd","CC":"SY","Users":63211,"Percent of CC Pop":0.94,"Percent of Internet":0.0015,"Samples":21310},
-{"rank":9,"AS":210557,"Description":"FalakNET - Houeiss and AI-Othman Internet Services LLC","CC":"SY","Users":11990,"Percent of CC Pop":0.18,"Percent of Internet":0.0003,"Samples":466},
-{"rank":10,"AS":34984,"Description":"TELLCOM-AS - Superonline Iletisim Hizmetleri A.S.","CC":"SY","Users":7041,"Percent of CC Pop":0.10,"Percent of Internet":0.0002,"Samples":4830},
-{"rank":11,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"SY","Users":6781,"Percent of CC Pop":0.10,"Percent of Internet":0.0002,"Samples":4741},
-{"rank":12,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"SY","Users":620,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":176}
+{"rank":1,"AS":29256,"Description":"INT-PDN-STE-AS - Syrian Telecommunication Private Closed Joint Stock Company","CC":"SY","Users":4992555,"Percent of CC Pop":74.25,"Percent of Internet":0.1196,"Samples":3500125},
+{"rank":2,"AS":48065,"Description":"Syriatel-AS - Syriatel Mobile Telecom","CC":"SY","Users":1743715,"Percent of CC Pop":25.93,"Percent of Internet":0.0418,"Samples":1217490},
+{"rank":3,"AS":201550,"Description":"EXT-PDN-STE-AS - Syrian Telecommunication Private Closed Joint Stock Company","CC":"SY","Users":1253483,"Percent of CC Pop":18.64,"Percent of Internet":0.0300,"Samples":878676},
+{"rank":4,"AS":216472,"Description":"HS-SYR - High Speed For Internet Services L.L.C","CC":"SY","Users":936650,"Percent of CC Pop":13.93,"Percent of Internet":0.0224,"Samples":696029},
+{"rank":5,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"SY","Users":903384,"Percent of CC Pop":13.44,"Percent of Internet":0.0216,"Samples":634970},
+{"rank":6,"AS":214707,"Description":"Rcell - RCell LLC","CC":"SY","Users":609015,"Percent of CC Pop":9.06,"Percent of Internet":0.0146,"Samples":428788},
+{"rank":7,"AS":203862,"Description":"FiberSpeed - Fiberspeed Ltd","CC":"SY","Users":65933,"Percent of CC Pop":0.98,"Percent of Internet":0.0016,"Samples":32753},
+{"rank":8,"AS":29386,"Description":"EXT-PDN-STE-AS - Syrian Telecommunication Private Closed Joint Stock Company","CC":"SY","Users":63755,"Percent of CC Pop":0.95,"Percent of Internet":0.0015,"Samples":37924},
+{"rank":9,"AS":210557,"Description":"FalakNET - Houeiss and AI-Othman Internet Services LLC","CC":"SY","Users":12327,"Percent of CC Pop":0.18,"Percent of Internet":0.0003,"Samples":2295},
+{"rank":10,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"SY","Users":6145,"Percent of CC Pop":0.09,"Percent of Internet":0.0001,"Samples":4315},
+{"rank":11,"AS":34984,"Description":"TELLCOM-AS - Superonline Iletisim Hizmetleri A.S.","CC":"SY","Users":2734,"Percent of CC Pop":0.04,"Percent of Internet":0.0001,"Samples":1396},
+{"rank":12,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"SY","Users":601,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":164}
   ]
 }

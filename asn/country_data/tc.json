@@ -1,12 +1,13 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "05/12/2026",
+  "Date": "30/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":22933,"Description":"TCIGATEWAY - Cable and Wireless, Turks and Caicos","CC":"TC","Users":12668,"Percent of CC Pop":59.49,"Percent of Internet":0.0003,"Samples":34460},
-{"rank":2,"AS":394311,"Description":"DIGTCI - Digicel Turks and Caicos Ltd","CC":"TC","Users":12349,"Percent of CC Pop":57.99,"Percent of Internet":0.0003,"Samples":34260},
-{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"TC","Users":965,"Percent of CC Pop":4.53,"Percent of Internet":0.0000,"Samples":2651},
-{"rank":4,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"TC","Users":67,"Percent of CC Pop":0.31,"Percent of Internet":0.0000,"Samples":24}
+{"rank":1,"AS":394311,"Description":"DIGTCI - Digicel Turks and Caicos Ltd","CC":"TC","Users":12758,"Percent of CC Pop":59.91,"Percent of Internet":0.0003,"Samples":36608},
+{"rank":2,"AS":22933,"Description":"TCIGATEWAY - Cable and Wireless, Turks and Caicos","CC":"TC","Users":12106,"Percent of CC Pop":56.85,"Percent of Internet":0.0003,"Samples":33790},
+{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"TC","Users":1130,"Percent of CC Pop":5.31,"Percent of Internet":0.0000,"Samples":3105},
+{"rank":4,"AS":15169,"Description":"GOOGLE - Google LLC","CC":"TC","Users":167,"Percent of CC Pop":0.78,"Percent of Internet":0.0000,"Samples":12},
+{"rank":5,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"TC","Users":65,"Percent of CC Pop":0.31,"Percent of Internet":0.0000,"Samples":25}
   ]
 }

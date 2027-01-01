@@ -1,15 +1,15 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "05/12/2026",
+  "Date": "30/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":11139,"Description":"CWC-ROC-11139 - Cable & Wireless Dominica","CC":"AI","Users":7005,"Percent of CC Pop":54.91,"Percent of Internet":0.0002,"Samples":18065},
-{"rank":2,"AS":396304,"Description":"ANU-DIGI - Antigua Wireless ventures Ltd","CC":"AI","Users":3914,"Percent of CC Pop":30.68,"Percent of Internet":0.0001,"Samples":10157},
-{"rank":3,"AS":2740,"Description":"CARIBCABLE - Caribbean Cable Communications","CC":"AI","Users":2526,"Percent of CC Pop":19.80,"Percent of Internet":0.0001,"Samples":6019},
-{"rank":4,"AS":33576,"Description":"DIG001 - Digicel Jamaica","CC":"AI","Users":308,"Percent of CC Pop":2.41,"Percent of Internet":0.0000,"Samples":533},
-{"rank":5,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"AI","Users":93,"Percent of CC Pop":0.73,"Percent of Internet":0.0000,"Samples":16},
-{"rank":6,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"AI","Users":76,"Percent of CC Pop":0.60,"Percent of Internet":0.0000,"Samples":20},
-{"rank":7,"AS":203020,"Description":"HostRoyale - HostRoyale Technologies Pvt Ltd","CC":"AI","Users":55,"Percent of CC Pop":0.43,"Percent of Internet":0.0000,"Samples":12}
+{"rank":1,"AS":11139,"Description":"CWC-ROC-11139 - Cable & Wireless Dominica","CC":"AI","Users":6625,"Percent of CC Pop":51.93,"Percent of Internet":0.0002,"Samples":18566},
+{"rank":2,"AS":396304,"Description":"ANU-DIGI - Antigua Wireless ventures Ltd","CC":"AI","Users":4679,"Percent of CC Pop":36.68,"Percent of Internet":0.0001,"Samples":12844},
+{"rank":3,"AS":2740,"Description":"CARIBCABLE - Caribbean Cable Communications","CC":"AI","Users":2219,"Percent of CC Pop":17.39,"Percent of Internet":0.0001,"Samples":5792},
+{"rank":4,"AS":33576,"Description":"DIG001 - Digicel Jamaica","CC":"AI","Users":254,"Percent of CC Pop":1.99,"Percent of Internet":0.0000,"Samples":434},
+{"rank":5,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"AI","Users":71,"Percent of CC Pop":0.56,"Percent of Internet":0.0000,"Samples":21},
+{"rank":6,"AS":203020,"Description":"HostRoyale - HostRoyale Technologies Pvt Ltd","CC":"AI","Users":53,"Percent of CC Pop":0.42,"Percent of Internet":0.0000,"Samples":11},
+{"rank":7,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"AI","Users":50,"Percent of CC Pop":0.39,"Percent of Internet":0.0000,"Samples":11}
   ]
 }

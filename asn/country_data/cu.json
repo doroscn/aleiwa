@@ -1,12 +1,12 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "05/12/2026",
+  "Date": "30/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":27725,"Description":"AS27725 - Empresa de Telecomunicaciones de Cuba, S.A.","CC":"CU","Users":6930363,"Percent of CC Pop":101.80,"Percent of Internet":0.1661,"Samples":1460184},
-{"rank":2,"AS":10569,"Description":"AS10569 - Red CENIAInternet","CC":"CU","Users":2449,"Percent of CC Pop":0.04,"Percent of Internet":0.0001,"Samples":303},
-{"rank":3,"AS":137409,"Description":"GSLNETWORKS-AS-AP - GSL Networks Pty LTD","CC":"CU","Users":1336,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":76},
-{"rank":4,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"CU","Users":850,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":47}
+{"rank":1,"AS":27725,"Description":"AS27725 - Empresa de Telecomunicaciones de Cuba, S.A.","CC":"CU","Users":6978204,"Percent of CC Pop":102.50,"Percent of Internet":0.1672,"Samples":1696210},
+{"rank":2,"AS":10569,"Description":"AS10569 - Red CENIAInternet","CC":"CU","Users":2334,"Percent of CC Pop":0.03,"Percent of Internet":0.0001,"Samples":379},
+{"rank":3,"AS":137409,"Description":"GSLNETWORKS-AS-AP - GSL Networks Pty LTD","CC":"CU","Users":1178,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":89},
+{"rank":4,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"CU","Users":661,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":39}
   ]
 }

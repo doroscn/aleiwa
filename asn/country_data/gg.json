@@ -1,13 +1,13 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "05/12/2026",
+  "Date": "30/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":8680,"Description":"SURE-International-Limited - Sure (Guernsey) Limited","CC":"GG","Users":27108,"Percent of CC Pop":78.20,"Percent of Internet":0.0006,"Samples":97135},
-{"rank":2,"AS":8681,"Description":"JT - JT (Jersey) Limited","CC":"GG","Users":7773,"Percent of CC Pop":22.42,"Percent of Internet":0.0002,"Samples":28064},
-{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"GG","Users":457,"Percent of CC Pop":1.32,"Percent of Internet":0.0000,"Samples":1641},
-{"rank":4,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"GG","Users":55,"Percent of CC Pop":0.16,"Percent of Internet":0.0000,"Samples":73},
-{"rank":5,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"GG","Users":48,"Percent of CC Pop":0.14,"Percent of Internet":0.0000,"Samples":46}
+{"rank":1,"AS":8680,"Description":"SURE-International-Limited - Sure (Guernsey) Limited","CC":"GG","Users":27431,"Percent of CC Pop":79.13,"Percent of Internet":0.0007,"Samples":89397},
+{"rank":2,"AS":8681,"Description":"JT - JT (Jersey) Limited","CC":"GG","Users":7459,"Percent of CC Pop":21.52,"Percent of Internet":0.0002,"Samples":24513},
+{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"GG","Users":457,"Percent of CC Pop":1.32,"Percent of Internet":0.0000,"Samples":1470},
+{"rank":4,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"GG","Users":62,"Percent of CC Pop":0.18,"Percent of Internet":0.0000,"Samples":76},
+{"rank":5,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"GG","Users":52,"Percent of CC Pop":0.15,"Percent of Internet":0.0000,"Samples":41}
   ]
 }

@@ -1,17 +1,18 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "05/12/2026",
+  "Date": "30/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":37054,"Description":"Telecom Malagasy - Telecom Malagasy","CC":"MG","Users":2978935,"Percent of CC Pop":65.68,"Percent of Internet":0.0714,"Samples":404679},
-{"rank":2,"AS":37037,"Description":"Orange Madagascar - Orange Madagascar","CC":"MG","Users":1469305,"Percent of CC Pop":32.40,"Percent of Internet":0.0352,"Samples":202690},
-{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"MG","Users":828608,"Percent of CC Pop":18.27,"Percent of Internet":0.0199,"Samples":114469},
-{"rank":4,"AS":37303,"Description":"Airtel Madagascar - Airtel Madagascar","CC":"MG","Users":431184,"Percent of CC Pop":9.51,"Percent of Internet":0.0103,"Samples":58624},
-{"rank":5,"AS":328411,"Description":"Gulfsat Madagascar - Gulfsat Madagascar","CC":"MG","Users":121791,"Percent of CC Pop":2.69,"Percent of Internet":0.0029,"Samples":16932},
-{"rank":6,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"MG","Users":3331,"Percent of CC Pop":0.07,"Percent of Internet":0.0001,"Samples":283},
-{"rank":7,"AS":37608,"Description":"iRENALA - iRENALA","CC":"MG","Users":3173,"Percent of CC Pop":0.07,"Percent of Internet":0.0001,"Samples":90},
-{"rank":8,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"MG","Users":2681,"Percent of CC Pop":0.06,"Percent of Internet":0.0001,"Samples":83},
-{"rank":9,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"MG","Users":1028,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":12}
+{"rank":1,"AS":37054,"Description":"Telecom Malagasy - Telecom Malagasy","CC":"MG","Users":2997367,"Percent of CC Pop":66.09,"Percent of Internet":0.0718,"Samples":398058},
+{"rank":2,"AS":37037,"Description":"Orange Madagascar - Orange Madagascar","CC":"MG","Users":1523504,"Percent of CC Pop":33.59,"Percent of Internet":0.0365,"Samples":202782},
+{"rank":3,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"MG","Users":819035,"Percent of CC Pop":18.06,"Percent of Internet":0.0196,"Samples":108962},
+{"rank":4,"AS":37303,"Description":"Airtel Madagascar - Airtel Madagascar","CC":"MG","Users":436360,"Percent of CC Pop":9.62,"Percent of Internet":0.0105,"Samples":57805},
+{"rank":5,"AS":328411,"Description":"Gulfsat Madagascar - Gulfsat Madagascar","CC":"MG","Users":123419,"Percent of CC Pop":2.72,"Percent of Internet":0.0030,"Samples":16630},
+{"rank":6,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"MG","Users":4788,"Percent of CC Pop":0.11,"Percent of Internet":0.0001,"Samples":415},
+{"rank":7,"AS":37608,"Description":"iRENALA - iRENALA","CC":"MG","Users":2824,"Percent of CC Pop":0.06,"Percent of Internet":0.0001,"Samples":25},
+{"rank":8,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"MG","Users":2495,"Percent of CC Pop":0.06,"Percent of Internet":0.0001,"Samples":74},
+{"rank":9,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"MG","Users":1076,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":12},
+{"rank":10,"AS":29286,"Description":"SKYLOGIC-AS - SKYLOGIC S.P.A.","CC":"MG","Users":1008,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":11}
   ]
 }

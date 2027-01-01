@@ -1,23 +1,22 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "05/12/2026",
+  "Date": "30/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":37002,"Description":"Reunicable SAS - Reunicable SAS","CC":"RE","Users":158851,"Percent of CC Pop":32.26,"Percent of Internet":0.0038,"Samples":348501},
-{"rank":2,"AS":3215,"Description":"AS3215 - Orange S.A.","CC":"RE","Users":124612,"Percent of CC Pop":25.31,"Percent of Internet":0.0030,"Samples":290062},
-{"rank":3,"AS":49902,"Description":"SRR-AS - SOCIETE REUNIONNAISE DU RADIOTELEPHONE SCS","CC":"RE","Users":111147,"Percent of CC Pop":22.57,"Percent of Internet":0.0027,"Samples":244651},
-{"rank":4,"AS":21351,"Description":"CANALPLUSTELECOM - Canal + Telecom SAS","CC":"RE","Users":75625,"Percent of CC Pop":15.36,"Percent of Internet":0.0018,"Samples":165148},
-{"rank":5,"AS":199140,"Description":"ORE-AS - Orange S.A.","CC":"RE","Users":42167,"Percent of CC Pop":8.56,"Percent of Internet":0.0010,"Samples":89808},
-{"rank":6,"AS":327697,"Description":"TELCO OI SAS - TELCO OI SAS","CC":"RE","Users":41083,"Percent of CC Pop":8.34,"Percent of Internet":0.0010,"Samples":89782},
-{"rank":7,"AS":34306,"Description":"MOBIUS-AS - SOCIETE REUNIONNAISE DU RADIOTELEPHONE SCS","CC":"RE","Users":1580,"Percent of CC Pop":0.32,"Percent of Internet":0.0000,"Samples":3234},
-{"rank":8,"AS":402265,"Description":"MUTANET - Mutanet LLC","CC":"RE","Users":1301,"Percent of CC Pop":0.26,"Percent of Internet":0.0000,"Samples":22},
-{"rank":9,"AS":51110,"Description":"idomtechnologies-as - Idom Technologies SAS","CC":"RE","Users":445,"Percent of CC Pop":0.09,"Percent of Internet":0.0000,"Samples":943},
-{"rank":10,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"RE","Users":396,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":659},
-{"rank":11,"AS":20776,"Description":"OUTREMER-AS - Outremer Telecom SAS","CC":"RE","Users":206,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":28},
-{"rank":12,"AS":14789,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"RE","Users":165,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":212},
-{"rank":13,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"RE","Users":119,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":204},
-{"rank":14,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"RE","Users":83,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":80},
-{"rank":15,"AS":55256,"Description":"NETSKOPE - Netskope Inc","CC":"RE","Users":64,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":17}
+{"rank":1,"AS":37002,"Description":"Reunicable SAS - Reunicable SAS","CC":"RE","Users":148597,"Percent of CC Pop":30.18,"Percent of Internet":0.0036,"Samples":325434},
+{"rank":2,"AS":3215,"Description":"AS3215 - Orange S.A.","CC":"RE","Users":146129,"Percent of CC Pop":29.68,"Percent of Internet":0.0035,"Samples":327878},
+{"rank":3,"AS":49902,"Description":"SRR-AS - SOCIETE REUNIONNAISE DU RADIOTELEPHONE SCS","CC":"RE","Users":109488,"Percent of CC Pop":22.23,"Percent of Internet":0.0026,"Samples":238655},
+{"rank":4,"AS":21351,"Description":"CANALPLUSTELECOM - Canal + Telecom SAS","CC":"RE","Users":70100,"Percent of CC Pop":14.24,"Percent of Internet":0.0017,"Samples":153391},
+{"rank":5,"AS":199140,"Description":"ORE-AS - Orange S.A.","CC":"RE","Users":40074,"Percent of CC Pop":8.14,"Percent of Internet":0.0010,"Samples":88747},
+{"rank":6,"AS":327697,"Description":"TELCO OI SAS - TELCO OI SAS","CC":"RE","Users":37774,"Percent of CC Pop":7.67,"Percent of Internet":0.0009,"Samples":82846},
+{"rank":7,"AS":34306,"Description":"MOBIUS-AS - SOCIETE REUNIONNAISE DU RADIOTELEPHONE SCS","CC":"RE","Users":1581,"Percent of CC Pop":0.32,"Percent of Internet":0.0000,"Samples":3290},
+{"rank":8,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"RE","Users":433,"Percent of CC Pop":0.09,"Percent of Internet":0.0000,"Samples":753},
+{"rank":9,"AS":51110,"Description":"idomtechnologies-as - Idom Technologies SAS","CC":"RE","Users":394,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":816},
+{"rank":10,"AS":14789,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"RE","Users":174,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":221},
+{"rank":11,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"RE","Users":128,"Percent of CC Pop":0.03,"Percent of Internet":0.0000,"Samples":220},
+{"rank":12,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"RE","Users":78,"Percent of CC Pop":0.02,"Percent of Internet":0.0000,"Samples":76},
+{"rank":13,"AS":55256,"Description":"NETSKOPE - Netskope Inc","CC":"RE","Users":58,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":15},
+{"rank":14,"AS":54113,"Description":"FASTLY - Fastly, Inc.","CC":"RE","Users":53,"Percent of CC Pop":0.01,"Percent of Internet":0.0000,"Samples":11}
   ]
 }

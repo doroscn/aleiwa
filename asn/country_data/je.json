@@ -1,21 +1,22 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "05/12/2026",
+  "Date": "30/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":8681,"Description":"JT - JT (Jersey) Limited","CC":"JE","Users":34528,"Percent of CC Pop":36.11,"Percent of Internet":0.0008,"Samples":114392},
-{"rank":2,"AS":8680,"Description":"SURE-International-Limited - Sure (Guernsey) Limited","CC":"JE","Users":20666,"Percent of CC Pop":21.61,"Percent of Internet":0.0005,"Samples":68101},
-{"rank":3,"AS":13208,"Description":"NEWTELSOLUTIONS-AS - Newtel Limited","CC":"JE","Users":7883,"Percent of CC Pop":8.24,"Percent of Internet":0.0002,"Samples":26791},
-{"rank":4,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"JE","Users":314,"Percent of CC Pop":0.33,"Percent of Internet":0.0000,"Samples":414},
-{"rank":5,"AS":61143,"Description":"JERSEY-AIRTEL - Jersey Airtel Limited","CC":"JE","Users":184,"Percent of CC Pop":0.19,"Percent of Internet":0.0000,"Samples":76},
-{"rank":6,"AS":62240,"Description":"Clouvider - Clouvider Limited","CC":"JE","Users":181,"Percent of CC Pop":0.19,"Percent of Internet":0.0000,"Samples":165},
-{"rank":7,"AS":211875,"Description":"GOJ - Government of Jersey","CC":"JE","Users":99,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":92},
-{"rank":8,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"JE","Users":97,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":183},
-{"rank":9,"AS":54113,"Description":"FASTLY - Fastly, Inc.","CC":"JE","Users":86,"Percent of CC Pop":0.09,"Percent of Internet":0.0000,"Samples":15},
-{"rank":10,"AS":137409,"Description":"GSLNETWORKS-AS-AP - GSL Networks Pty LTD","CC":"JE","Users":72,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":73},
-{"rank":11,"AS":62651,"Description":"NETPROTECT-DP - Strong Technology, LLC.","CC":"JE","Users":65,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":19},
-{"rank":12,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"JE","Users":63,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":15},
-{"rank":13,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"JE","Users":63,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":83}
+{"rank":1,"AS":8681,"Description":"JT - JT (Jersey) Limited","CC":"JE","Users":35603,"Percent of CC Pop":37.23,"Percent of Internet":0.0009,"Samples":107769},
+{"rank":2,"AS":8680,"Description":"SURE-International-Limited - Sure (Guernsey) Limited","CC":"JE","Users":20623,"Percent of CC Pop":21.57,"Percent of Internet":0.0005,"Samples":62866},
+{"rank":3,"AS":13208,"Description":"NEWTELSOLUTIONS-AS - Newtel Limited","CC":"JE","Users":6823,"Percent of CC Pop":7.14,"Percent of Internet":0.0002,"Samples":21551},
+{"rank":4,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"JE","Users":359,"Percent of CC Pop":0.38,"Percent of Internet":0.0000,"Samples":293},
+{"rank":5,"AS":137409,"Description":"GSLNETWORKS-AS-AP - GSL Networks Pty LTD","CC":"JE","Users":205,"Percent of CC Pop":0.21,"Percent of Internet":0.0000,"Samples":177},
+{"rank":6,"AS":62240,"Description":"Clouvider - Clouvider Limited","CC":"JE","Users":172,"Percent of CC Pop":0.18,"Percent of Internet":0.0000,"Samples":182},
+{"rank":7,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"JE","Users":109,"Percent of CC Pop":0.11,"Percent of Internet":0.0000,"Samples":181},
+{"rank":8,"AS":218105,"Description":"EXPRESS - Express Technologies Ltd","CC":"JE","Users":106,"Percent of CC Pop":0.11,"Percent of Internet":0.0000,"Samples":28},
+{"rank":9,"AS":54113,"Description":"FASTLY - Fastly, Inc.","CC":"JE","Users":97,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":14},
+{"rank":10,"AS":211875,"Description":"GOJ - Government of Jersey","CC":"JE","Users":93,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":103},
+{"rank":11,"AS":61143,"Description":"JERSEY-AIRTEL - Jersey Airtel Limited","CC":"JE","Users":81,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":16},
+{"rank":12,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"JE","Users":76,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":25},
+{"rank":13,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"JE","Users":69,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":92},
+{"rank":14,"AS":62651,"Description":"NETPROTECT-DP - Strong Technology, LLC.","CC":"JE","Users":49,"Percent of CC Pop":0.05,"Percent of Internet":0.0000,"Samples":15}
   ]
 }

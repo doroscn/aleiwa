@@ -1,17 +1,16 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "05/12/2026",
+  "Date": "30/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":46650,"Description":"ASN46650-CCGL - Columbus Communications Grenada Ltd.","CC":"GD","Users":67664,"Percent of CC Pop":93.48,"Percent of Internet":0.0016,"Samples":186369},
-{"rank":2,"AS":395561,"Description":"DIGICEL-GRENADA - Digicel St.Lucia Ltd","CC":"GD","Users":12681,"Percent of CC Pop":17.52,"Percent of Internet":0.0003,"Samples":34312},
-{"rank":3,"AS":23520,"Description":"LIBERTY-NETWORKS - Columbus Networks USA, Inc.","CC":"GD","Users":3350,"Percent of CC Pop":4.63,"Percent of Internet":0.0001,"Samples":7282},
-{"rank":4,"AS":393629,"Description":"GDGR - Green Dot Grenada Ltd","CC":"GD","Users":1006,"Percent of CC Pop":1.39,"Percent of Internet":0.0000,"Samples":550},
-{"rank":5,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"GD","Users":603,"Percent of CC Pop":0.83,"Percent of Internet":0.0000,"Samples":1341},
-{"rank":6,"AS":14813,"Description":"BB-COLUMBUS - Columbus Telecommunications (Barbados) Limited","CC":"GD","Users":241,"Percent of CC Pop":0.33,"Percent of Internet":0.0000,"Samples":41},
-{"rank":7,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"GD","Users":197,"Percent of CC Pop":0.27,"Percent of Internet":0.0000,"Samples":455},
-{"rank":8,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"GD","Users":73,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":39},
-{"rank":9,"AS":30272,"Description":"GOG-ASN1-GND - Government of Grenada","CC":"GD","Users":56,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":34}
+{"rank":1,"AS":46650,"Description":"ASN46650-CCGL - Columbus Communications Grenada Ltd.","CC":"GD","Users":67265,"Percent of CC Pop":92.93,"Percent of Internet":0.0016,"Samples":187200},
+{"rank":2,"AS":395561,"Description":"DIGICEL-GRENADA - Digicel St.Lucia Ltd","CC":"GD","Users":13192,"Percent of CC Pop":18.23,"Percent of Internet":0.0003,"Samples":35823},
+{"rank":3,"AS":23520,"Description":"LIBERTY-NETWORKS - Columbus Networks USA, Inc.","CC":"GD","Users":3158,"Percent of CC Pop":4.36,"Percent of Internet":0.0001,"Samples":7483},
+{"rank":4,"AS":393629,"Description":"GDGR - Green Dot Grenada Ltd","CC":"GD","Users":1011,"Percent of CC Pop":1.40,"Percent of Internet":0.0000,"Samples":879},
+{"rank":5,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"GD","Users":589,"Percent of CC Pop":0.81,"Percent of Internet":0.0000,"Samples":1282},
+{"rank":6,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"GD","Users":206,"Percent of CC Pop":0.28,"Percent of Internet":0.0000,"Samples":476},
+{"rank":7,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"GD","Users":69,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":39},
+{"rank":8,"AS":30272,"Description":"GOG-ASN1-GND - Government of Grenada","CC":"GD","Users":58,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":31}
   ]
 }

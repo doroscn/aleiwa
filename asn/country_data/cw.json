@@ -1,20 +1,18 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "05/12/2026",
+  "Date": "30/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":52233,"Description":"AS52233 - Columbus Communications Curacao NV","CC":"CW","Users":48973,"Percent of CC Pop":54.26,"Percent of Internet":0.0012,"Samples":156011},
-{"rank":2,"AS":11081,"Description":"AS11081 - United Telecommunication Services (UTS)","CC":"CW","Users":33527,"Percent of CC Pop":37.15,"Percent of Internet":0.0008,"Samples":108129},
-{"rank":3,"AS":27660,"Description":"AS27660 - Curacao Telecom","CC":"CW","Users":23748,"Percent of CC Pop":26.31,"Percent of Internet":0.0006,"Samples":75257},
-{"rank":4,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"CW","Users":804,"Percent of CC Pop":0.89,"Percent of Internet":0.0000,"Samples":2639},
-{"rank":5,"AS":274122,"Description":"AS274122 - Aquatel N.V.","CC":"CW","Users":163,"Percent of CC Pop":0.18,"Percent of Internet":0.0000,"Samples":281},
-{"rank":6,"AS":52391,"Description":"AS52391 - Curacao Technology Exchange N.V (CTEX)","CC":"CW","Users":101,"Percent of CC Pop":0.11,"Percent of Internet":0.0000,"Samples":50},
-{"rank":7,"AS":54113,"Description":"FASTLY - Fastly, Inc.","CC":"CW","Users":60,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":11},
-{"rank":8,"AS":264645,"Description":"AS264645 - NEW MILLENNIUM TELECOM SERVICES N.V.","CC":"CW","Users":59,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":11},
-{"rank":9,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"CW","Users":53,"Percent of CC Pop":0.06,"Percent of Internet":0.0000,"Samples":67},
-{"rank":10,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"CW","Users":50,"Percent of CC Pop":0.06,"Percent of Internet":0.0000,"Samples":41},
-{"rank":11,"AS":52165,"Description":"BALTSPORT-AS - Sportesla N.V.","CC":"CW","Users":47,"Percent of CC Pop":0.05,"Percent of Internet":0.0000,"Samples":10},
-{"rank":12,"AS":272996,"Description":"AS272996 - SINCERE NETWORKS B.V.","CC":"CW","Users":46,"Percent of CC Pop":0.05,"Percent of Internet":0.0000,"Samples":10}
+{"rank":1,"AS":52233,"Description":"AS52233 - Columbus Communications Curacao NV","CC":"CW","Users":45112,"Percent of CC Pop":49.99,"Percent of Internet":0.0011,"Samples":146732},
+{"rank":2,"AS":11081,"Description":"AS11081 - United Telecommunication Services (UTS)","CC":"CW","Users":37541,"Percent of CC Pop":41.60,"Percent of Internet":0.0009,"Samples":121822},
+{"rank":3,"AS":27660,"Description":"AS27660 - Curacao Telecom","CC":"CW","Users":23256,"Percent of CC Pop":25.77,"Percent of Internet":0.0006,"Samples":74867},
+{"rank":4,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"CW","Users":1152,"Percent of CC Pop":1.28,"Percent of Internet":0.0000,"Samples":3755},
+{"rank":5,"AS":274122,"Description":"AS274122 - Aquatel N.V.","CC":"CW","Users":201,"Percent of CC Pop":0.22,"Percent of Internet":0.0000,"Samples":319},
+{"rank":6,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"CW","Users":82,"Percent of CC Pop":0.09,"Percent of Internet":0.0000,"Samples":110},
+{"rank":7,"AS":52391,"Description":"AS52391 - Curacao Technology Exchange N.V (CTEX)","CC":"CW","Users":66,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":30},
+{"rank":8,"AS":54113,"Description":"FASTLY - Fastly, Inc.","CC":"CW","Users":60,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":11},
+{"rank":9,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"CW","Users":50,"Percent of CC Pop":0.06,"Percent of Internet":0.0000,"Samples":45},
+{"rank":10,"AS":52165,"Description":"BALTSPORT-AS - Sportesla N.V.","CC":"CW","Users":47,"Percent of CC Pop":0.05,"Percent of Internet":0.0000,"Samples":10}
   ]
 }

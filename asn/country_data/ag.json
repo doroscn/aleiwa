@@ -1,17 +1,17 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "05/12/2026",
+  "Date": "30/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":11594,"Description":"APUA-AG - APUA","CC":"AG","Users":47829,"Percent of CC Pop":59.90,"Percent of Internet":0.0011,"Samples":137830},
-{"rank":2,"AS":33576,"Description":"DIG001 - Digicel Jamaica","CC":"AG","Users":15744,"Percent of CC Pop":19.72,"Percent of Internet":0.0004,"Samples":44939},
-{"rank":3,"AS":14813,"Description":"BB-COLUMBUS - Columbus Telecommunications (Barbados) Limited","CC":"AG","Users":8978,"Percent of CC Pop":11.24,"Percent of Internet":0.0002,"Samples":26031},
-{"rank":4,"AS":11139,"Description":"CWC-ROC-11139 - Cable & Wireless Dominica","CC":"AG","Users":2558,"Percent of CC Pop":3.20,"Percent of Internet":0.0001,"Samples":6971},
-{"rank":5,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"AG","Users":2181,"Percent of CC Pop":2.73,"Percent of Internet":0.0001,"Samples":6574},
-{"rank":6,"AS":19246,"Description":"ACT2000 - Antigua Computer Technology Co. Ltd.","CC":"AG","Users":1939,"Percent of CC Pop":2.43,"Percent of Internet":0.0000,"Samples":5650},
+{"rank":1,"AS":11594,"Description":"APUA-AG - APUA","CC":"AG","Users":46452,"Percent of CC Pop":58.18,"Percent of Internet":0.0011,"Samples":148532},
+{"rank":2,"AS":33576,"Description":"DIG001 - Digicel Jamaica","CC":"AG","Users":16416,"Percent of CC Pop":20.56,"Percent of Internet":0.0004,"Samples":51341},
+{"rank":3,"AS":14813,"Description":"BB-COLUMBUS - Columbus Telecommunications (Barbados) Limited","CC":"AG","Users":9574,"Percent of CC Pop":11.99,"Percent of Internet":0.0002,"Samples":30708},
+{"rank":4,"AS":11139,"Description":"CWC-ROC-11139 - Cable & Wireless Dominica","CC":"AG","Users":2758,"Percent of CC Pop":3.45,"Percent of Internet":0.0001,"Samples":8456},
+{"rank":5,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"AG","Users":2572,"Percent of CC Pop":3.22,"Percent of Internet":0.0001,"Samples":8590},
+{"rank":6,"AS":19246,"Description":"ACT2000 - Antigua Computer Technology Co. Ltd.","CC":"AG","Users":1700,"Percent of CC Pop":2.13,"Percent of Internet":0.0000,"Samples":5568},
 {"rank":7,"AS":396304,"Description":"ANU-DIGI - Antigua Wireless ventures Ltd","CC":"AG","Users":231,"Percent of CC Pop":0.29,"Percent of Internet":0.0000,"Samples":57},
-{"rank":8,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"AG","Users":81,"Percent of CC Pop":0.10,"Percent of Internet":0.0000,"Samples":99},
-{"rank":9,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"AG","Users":54,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":30}
+{"rank":8,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"AG","Users":65,"Percent of CC Pop":0.08,"Percent of Internet":0.0000,"Samples":103},
+{"rank":9,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"AG","Users":48,"Percent of CC Pop":0.06,"Percent of Internet":0.0000,"Samples":40}
   ]
 }

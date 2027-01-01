@@ -1,17 +1,17 @@
 {
  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
   "description": "Estimates of user population per AS",
-  "Date": "05/12/2026",
+  "Date": "30/12/2026",
   "Window": "120 Days",
  "Data": [
-{"rank":1,"AS":37517,"Description":"CABO VERDE TELECOM, S.A - CABO VERDE TELECOM, S.A","CC":"CV","Users":309434,"Percent of CC Pop":79.11,"Percent of Internet":0.0074,"Samples":215261},
-{"rank":2,"AS":37575,"Description":"UNITEL T+ Telecomunicacoes, Sociedade Unipessoal, S.A. - UNITEL T+ Telecomunicacoes, Sociedade Unipessoal, S.A.","CC":"CV","Users":94439,"Percent of CC Pop":24.14,"Percent of Internet":0.0023,"Samples":65396},
+{"rank":1,"AS":37517,"Description":"CABO VERDE TELECOM, S.A - CABO VERDE TELECOM, S.A","CC":"CV","Users":314922,"Percent of CC Pop":80.51,"Percent of Internet":0.0075,"Samples":226308},
+{"rank":2,"AS":37575,"Description":"UNITEL T+ Telecomunicacoes, Sociedade Unipessoal, S.A. - UNITEL T+ Telecomunicacoes, Sociedade Unipessoal, S.A.","CC":"CV","Users":94894,"Percent of CC Pop":24.26,"Percent of Internet":0.0023,"Samples":67926},
 {"rank":3,"AS":174,"Description":"COGENT-174 - Cogent Communications, LLC","CC":"CV","Users":47905,"Percent of CC Pop":12.25,"Percent of Internet":0.0011,"Samples":275},
-{"rank":4,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"CV","Users":44403,"Percent of CC Pop":11.35,"Percent of Internet":0.0011,"Samples":30770},
-{"rank":5,"AS":327862,"Description":"NOSi EPE - NOSi EPE","CC":"CV","Users":2498,"Percent of CC Pop":0.64,"Percent of Internet":0.0001,"Samples":1715},
-{"rank":6,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"CV","Users":1821,"Percent of CC Pop":0.47,"Percent of Internet":0.0000,"Samples":388},
-{"rank":7,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"CV","Users":489,"Percent of CC Pop":0.13,"Percent of Internet":0.0000,"Samples":174},
-{"rank":8,"AS":329138,"Description":"BCN - Banco Caboverdiano de NegA3cios, SA - BCN - Banco Caboverdiano de NegA3cios, SA","CC":"CV","Users":267,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":20},
-{"rank":9,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"CV","Users":176,"Percent of CC Pop":0.04,"Percent of Internet":0.0000,"Samples":20}
+{"rank":4,"AS":14593,"Description":"SPACEX-STARLINK - Space Exploration Technologies Corporation","CC":"CV","Users":42232,"Percent of CC Pop":10.80,"Percent of Internet":0.0010,"Samples":30284},
+{"rank":5,"AS":327862,"Description":"NOSi EPE - NOSi EPE","CC":"CV","Users":2434,"Percent of CC Pop":0.62,"Percent of Internet":0.0001,"Samples":1689},
+{"rank":6,"AS":212238,"Description":"CDNEXT - Datacamp Limited","CC":"CV","Users":885,"Percent of CC Pop":0.23,"Percent of Internet":0.0000,"Samples":228},
+{"rank":7,"AS":13335,"Description":"CLOUDFLARENET - Cloudflare, Inc.","CC":"CV","Users":659,"Percent of CC Pop":0.17,"Percent of Internet":0.0000,"Samples":244},
+{"rank":8,"AS":329138,"Description":"BCN - Banco Caboverdiano de NegA3cios, SA - BCN - Banco Caboverdiano de NegA3cios, SA","CC":"CV","Users":256,"Percent of CC Pop":0.07,"Percent of Internet":0.0000,"Samples":21},
+{"rank":9,"AS":36183,"Description":"AKAMAI-AS - Akamai Technologies, Inc.","CC":"CV","Users":199,"Percent of CC Pop":0.05,"Percent of Internet":0.0000,"Samples":34}
   ]
 }
